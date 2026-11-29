@@ -1,20 +1,14 @@
-name: Telegram video over 20 MB
-# Started by the site editor (Telegram inbox) through the GitHub API. Copies the video of a message
-# the owner forwarded to the bot into media/tg/ (see tools/tg_video.py).
+name: Telegram inbox media
+# Started by the site editor (Telegram inbox) through the GitHub API. Copies the videos and photos of
+# messages the owner forwarded to the bot into media/tg/ (see tools/tg_video.py).
 on:
   workflow_dispatch:
     inputs:
-      message_id:
-        description: message id in the bot's private chat
-        required: true
-      out:
-        description: output path, media/tg/<name>.mp4
+      items:
+        description: "msgid:media/tg/name.mp4;msgid:media/tg/name.jpg"
         required: true
 permissions:
   contents: write
-concurrency:
-  group: tg-video
-  cancel-in-progress: false
 jobs:
   copy:
     runs-on: ubuntu-latest
@@ -38,17 +32,14 @@ jobs:
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
-          MSG_ID: ${{ inputs.message_id }}
-          OUT: ${{ inputs.out }}
+          ITEMS: ${{ inputs.items }}
         run: python3 tools/tg_video.py
       - name: Commit
-        env:
-          OUT: ${{ inputs.out }}
         run: |
           git config user.name "frontlines-bot"
           git config user.email "frontlines-bot@users.noreply.github.com"
-          git add -- "$OUT"
-          git commit -m "Telegram video over 20 MB: $OUT"
+          git add -- media/tg
+          git commit -m "Telegram inbox media: $(git diff --cached --name-only | tr '\n' ' ')"
           for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
             sleep $((i * 5))
