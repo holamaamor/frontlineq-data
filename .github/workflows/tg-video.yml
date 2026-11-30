@@ -1,18 +1,25 @@
 name: Telegram inbox media
-# Started by the site editor (Telegram inbox) through the GitHub API. Copies the videos and photos of
-# messages the owner forwarded to the bot into media/tg/ (see tools/tg_video.py).
+# Copies the photos and videos of messages the owner forwarded to the inbox bot into media/tg/
+# (see tools/tg_video.py). Started by the site editor, and every 30 minutes as a sweep that fills in
+# any media/tg file data.json links to but that is still missing. One run at a time.
 on:
   workflow_dispatch:
     inputs:
       items:
-        description: "msgid:media/tg/name.mp4;msgid:media/tg/name.jpg"
-        required: true
+        description: "msgid:media/tg/name.mp4;msgid:media/tg/name.jpg (optional)"
+        required: false
+        default: ''
+  schedule:
+    - cron: '7,37 * * * *'
 permissions:
   contents: write
+concurrency:
+  group: tg-media
+  cancel-in-progress: false
 jobs:
   copy:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
@@ -20,14 +27,34 @@ jobs:
           sparse-checkout: |
             tools
             media/tg
+            state
+      - name: Anything to do?
+        id: check
+        env:
+          ITEMS: ${{ inputs.items }}
+        run: |
+          n=$(python3 - <<'PY'
+          import os, sys
+          sys.path.insert(0, 'tools')
+          os.environ.setdefault('TG_BOT_TOKEN', 'x')
+          src = open('tools/tg_video.py').read().split('async def main')[0]
+          ns = {}; exec(src, ns)
+          print(len(ns['work_list'](os.environ.get('ITEMS', ''))))
+          PY
+          )
+          echo "todo=$n" >> "$GITHUB_OUTPUT"
+          echo "files to copy: $n"
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.todo != '0'
         with:
           python-version: '3.12'
       - name: Install
+        if: steps.check.outputs.todo != '0'
         run: |
           pip install telethon==1.36.0 cryptg==0.5.0.post0 || pip install telethon==1.36.0
           command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - name: Download and re-encode
+        if: steps.check.outputs.todo != '0'
         env:
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
@@ -35,11 +62,13 @@ jobs:
           ITEMS: ${{ inputs.items }}
         run: python3 tools/tg_video.py
       - name: Commit
+        if: steps.check.outputs.todo != '0'
         run: |
           git config user.name "frontlines-bot"
           git config user.email "frontlines-bot@users.noreply.github.com"
-          git add -- media/tg
-          git commit -m "Telegram inbox media: $(git diff --cached --name-only | tr '\n' ' ')"
+          git add -- media/tg state/tg_session.enc 2>/dev/null || git add -- media/tg
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "Telegram inbox media: $(git diff --cached --name-only -- media/tg | tr '\n' ' ')"
           for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
             sleep $((i * 5))
