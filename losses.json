@@ -1,1 +1,84 @@
-{"date": "2026-12-02", "dateLabel": "2 DEC 2026", "srcDate": "02.12.2026", "via": "via ukrinform.net and newsukraine.rbc.ua (identical; mod.gov.ua and Minfin unavailable).", "bulletin": "2 December bulletin (1,660,339)", "items": [{"label": "PERSONNEL", "value": "1.660.339", "delta": "+1.965"}, {"label": "TANKS", "value": "12.531", "delta": "+2"}, {"label": "ARMOURED FIGHTING VEHICLES", "value": "26.068", "delta": "+9"}, {"label": "ARTILLERY SYSTEMS", "value": "53.110", "delta": "+71"}, {"label": "MLRS", "value": "2.320", "delta": "+2"}, {"label": "AIR DEFENCE SYSTEMS", "value": "1.790", "delta": "+3"}, {"label": "AIRCRAFT", "value": "457", "delta": "+1"}, {"label": "HELICOPTERS", "value": "356", "delta": "+0"}, {"label": "UAVs", "value": "629.958", "delta": "+1.807"}, {"label": "CRUISE MISSILES", "value": "5.278", "delta": "+0"}, {"label": "SHIPS / BOATS", "value": "36", "delta": "+0"}, {"label": "SUBMARINES", "value": "2", "delta": "+0"}, {"label": "VEHICLES & FUEL TANKERS", "value": "183.684", "delta": "+706"}, {"label": "SPECIAL EQUIPMENT", "value": "4.982", "delta": "+3"}, {"label": "UGVs", "value": "3.283", "delta": "+10"}]}
+{
+ "date": "2026-12-06",
+ "dateLabel": "6 DEC 2026",
+ "srcDate": "06.12.2026",
+ "via": "via mod.gov.ua and Minfin (identical).",
+ "bulletin": "6 December bulletin (1,670,117)",
+ "items": [
+  {
+   "label": "PERSONNEL",
+   "value": "1.670.117",
+   "delta": "+2.293"
+  },
+  {
+   "label": "TANKS",
+   "value": "12.543",
+   "delta": "+0"
+  },
+  {
+   "label": "ARMOURED FIGHTING VEHICLES",
+   "value": "26.115",
+   "delta": "+6"
+  },
+  {
+   "label": "ARTILLERY SYSTEMS",
+   "value": "53.327",
+   "delta": "+34"
+  },
+  {
+   "label": "MLRS",
+   "value": "2.335",
+   "delta": "+5"
+  },
+  {
+   "label": "AIR DEFENCE SYSTEMS",
+   "value": "1.797",
+   "delta": "+0"
+  },
+  {
+   "label": "AIRCRAFT",
+   "value": "457",
+   "delta": "+0"
+  },
+  {
+   "label": "HELICOPTERS",
+   "value": "356",
+   "delta": "+0"
+  },
+  {
+   "label": "UAVs",
+   "value": "634.979",
+   "delta": "+1.315"
+  },
+  {
+   "label": "CRUISE MISSILES",
+   "value": "5.326",
+   "delta": "+25"
+  },
+  {
+   "label": "SHIPS / BOATS",
+   "value": "36",
+   "delta": "+0"
+  },
+  {
+   "label": "SUBMARINES",
+   "value": "2",
+   "delta": "+0"
+  },
+  {
+   "label": "VEHICLES & FUEL TANKERS",
+   "value": "185.891",
+   "delta": "+499"
+  },
+  {
+   "label": "SPECIAL EQUIPMENT",
+   "value": "4.997",
+   "delta": "+2"
+  },
+  {
+   "label": "UGVs",
+   "value": "3.311",
+   "delta": "+5"
+  }
+ ]
+}

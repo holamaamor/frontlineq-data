@@ -1,1 +1,62 @@
-[{"id": 90257, "date": "2026-10-31T14:59:51", "title": "170th Reserve Battalion", "link": "https://militaryland.net/ukraine/armed-forces/170th-reserve-battalion/"}, {"id": 90225, "date": "2026-10-29T13:17:07", "title": "2nd Reserve Battalion", "link": "https://militaryland.net/ukraine/national-guard/2nd-reserve-battalion/"}, {"id": 89998, "date": "2026-10-11T10:38:57", "title": "Air Defense Forces", "link": "https://militaryland.net/ukraine/armed-forces/air-defense-forces/"}, {"id": 89891, "date": "2026-10-05T17:19:42", "title": "528th Guard Battalion", "link": "https://militaryland.net/ukraine/armed-forces/528th-guard-battalion/"}, {"id": 89889, "date": "2026-10-05T17:11:37", "title": "529th Guard Battalion", "link": "https://militaryland.net/ukraine/armed-forces/guard-battalion/"}, {"id": 89887, "date": "2026-10-05T16:48:02", "title": "532nd Guard Battalion", "link": "https://militaryland.net/ukraine/armed-forces/532nd-guard-battalion/"}, {"id": 89885, "date": "2026-10-05T16:43:46", "title": "527th Guard Battalion", "link": "https://militaryland.net/ukraine/armed-forces/527th-guard-battalion/"}, {"id": 89724, "date": "2026-09-27T14:58:00", "title": "96th Mechanized Battalion", "link": "https://militaryland.net/ukraine/armed-forces/96th-mechanized-battalion/"}, {"id": 89650, "date": "2026-09-25T19:34:42", "title": "9th International Detachment", "link": "https://militaryland.net/ukraine/national-guard/9th-international-detachment/"}, {"id": 89564, "date": "2026-09-20T15:30:55", "title": "225th Courier & Postal Point", "link": "https://militaryland.net/ukraine/armed-forces/225th-courier-postal-point/"}]
+[
+ {
+  "id": 90257,
+  "date": "2026-10-31T14:59:51",
+  "title": "170th Reserve Battalion",
+  "link": "https://militaryland.net/ukraine/armed-forces/170th-reserve-battalion/"
+ },
+ {
+  "id": 90225,
+  "date": "2026-10-29T13:17:07",
+  "title": "2nd Reserve Battalion",
+  "link": "https://militaryland.net/ukraine/national-guard/2nd-reserve-battalion/"
+ },
+ {
+  "id": 89998,
+  "date": "2026-10-11T10:38:57",
+  "title": "Air Defense Forces",
+  "link": "https://militaryland.net/ukraine/armed-forces/air-defense-forces/"
+ },
+ {
+  "id": 89891,
+  "date": "2026-10-05T17:19:42",
+  "title": "528th Guard Battalion",
+  "link": "https://militaryland.net/ukraine/armed-forces/528th-guard-battalion/"
+ },
+ {
+  "id": 89889,
+  "date": "2026-10-05T17:11:37",
+  "title": "529th Guard Battalion",
+  "link": "https://militaryland.net/ukraine/armed-forces/guard-battalion/"
+ },
+ {
+  "id": 89887,
+  "date": "2026-10-05T16:48:02",
+  "title": "532nd Guard Battalion",
+  "link": "https://militaryland.net/ukraine/armed-forces/532nd-guard-battalion/"
+ },
+ {
+  "id": 89885,
+  "date": "2026-10-05T16:43:46",
+  "title": "527th Guard Battalion",
+  "link": "https://militaryland.net/ukraine/armed-forces/527th-guard-battalion/"
+ },
+ {
+  "id": 89724,
+  "date": "2026-09-27T14:58:00",
+  "title": "96th Mechanized Battalion",
+  "link": "https://militaryland.net/ukraine/armed-forces/96th-mechanized-battalion/"
+ },
+ {
+  "id": 89650,
+  "date": "2026-09-25T19:34:42",
+  "title": "9th International Detachment",
+  "link": "https://militaryland.net/ukraine/national-guard/9th-international-detachment/"
+ },
+ {
+  "id": 89564,
+  "date": "2026-09-20T15:30:55",
+  "title": "225th Courier & Postal Point",
+  "link": "https://militaryland.net/ukraine/armed-forces/225th-courier-postal-point/"
+ }
+]
