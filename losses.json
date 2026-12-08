@@ -1,14 +1,14 @@
 {
- "date": "2026-12-06",
- "dateLabel": "6 DEC 2026",
- "srcDate": "06.12.2026",
- "via": "via mod.gov.ua and Minfin (identical).",
- "bulletin": "6 December bulletin (1,670,117)",
+ "date": "2026-12-07",
+ "dateLabel": "7 DEC 2026",
+ "srcDate": "07.12.2026",
+ "via": "via mod.gov.ua and Ukrinform (identical).",
+ "bulletin": "7 December bulletin (1,672,784)",
  "items": [
   {
    "label": "PERSONNEL",
-   "value": "1.670.117",
-   "delta": "+2.293"
+   "value": "1.672.784",
+   "delta": "+2.667"
   },
   {
    "label": "TANKS",
@@ -17,23 +17,23 @@
   },
   {
    "label": "ARMOURED FIGHTING VEHICLES",
-   "value": "26.115",
-   "delta": "+6"
+   "value": "26.123",
+   "delta": "+8"
   },
   {
    "label": "ARTILLERY SYSTEMS",
-   "value": "53.327",
-   "delta": "+34"
+   "value": "53.368",
+   "delta": "+41"
   },
   {
    "label": "MLRS",
-   "value": "2.335",
-   "delta": "+5"
+   "value": "2.338",
+   "delta": "+3"
   },
   {
    "label": "AIR DEFENCE SYSTEMS",
-   "value": "1.797",
-   "delta": "+0"
+   "value": "1.802",
+   "delta": "+5"
   },
   {
    "label": "AIRCRAFT",
@@ -47,13 +47,13 @@
   },
   {
    "label": "UAVs",
-   "value": "634.979",
-   "delta": "+1.315"
+   "value": "636.621",
+   "delta": "+1.642"
   },
   {
    "label": "CRUISE MISSILES",
    "value": "5.326",
-   "delta": "+25"
+   "delta": "+0"
   },
   {
    "label": "SHIPS / BOATS",
@@ -67,18 +67,18 @@
   },
   {
    "label": "VEHICLES & FUEL TANKERS",
-   "value": "185.891",
-   "delta": "+499"
+   "value": "186.590",
+   "delta": "+699"
   },
   {
    "label": "SPECIAL EQUIPMENT",
-   "value": "4.997",
+   "value": "4.999",
    "delta": "+2"
   },
   {
    "label": "UGVs",
-   "value": "3.311",
-   "delta": "+5"
+   "value": "3.319",
+   "delta": "+8"
   }
  ]
 }
