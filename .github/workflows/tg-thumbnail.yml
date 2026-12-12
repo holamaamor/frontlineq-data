@@ -1,0 +1,77 @@
+name: Telegram thumbnail archive
+on:
+  workflow_dispatch:
+    inputs:
+      post:
+        description: Public Telegram post URL (optional)
+        required: false
+        type: string
+      kind:
+        description: cover or image
+        required: false
+        default: cover
+        type: string
+      slot:
+        description: One-based index of requested media
+        required: false
+        default: '1'
+        type: string
+      video_path:
+        description: Existing media/tg video path (optional)
+        required: false
+        type: string
+      repair_existing:
+        description: Repair existing data.json public Telegram cards and archived videos (optional)
+        required: false
+        default: false
+        type: boolean
+  schedule:
+    - cron: '23 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: telegram-thumbnail-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install requests beautifulsoup4 pillow
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Archive or repair
+        env:
+          POST: ${{ inputs.post }}
+          KIND: ${{ inputs.kind }}
+          SLOT: ${{ inputs.slot }}
+          VIDEO_PATH: ${{ inputs.video_path }}
+          REPAIR: ${{ inputs.repair_existing }}
+        run: |
+          set -euo pipefail
+          if [[ -n "$POST" ]]; then
+            python tools/tg_thumbnail.py --post "$POST" --kind "${KIND:-cover}" --slot "${SLOT:-1}"
+          fi
+          if [[ -n "$VIDEO_PATH" ]]; then
+            python tools/tg_thumbnail.py --video-path "$VIDEO_PATH"
+          fi
+          if [[ "$REPAIR" == 'true' ]]; then
+            python tools/tg_thumbnail.py --repair --apply --limit 20
+          fi
+          if [[ "$GITHUB_EVENT_NAME" == 'schedule' ]]; then
+            python tools/tg_thumbnail.py --pending --limit 15
+          fi
+      - name: Commit archive (never force push)
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- media/tg
+          if [[ '${{ inputs.repair_existing }}' == 'true' ]]; then git add -- data.json; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Archive Telegram thumbnails'
+          git pull --rebase
+          git push
