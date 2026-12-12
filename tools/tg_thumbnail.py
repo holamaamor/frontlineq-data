@@ -11,7 +11,7 @@ from bs4 import BeautifulSoup
 from PIL import Image, ImageOps
 
 ROOT=Path.cwd().resolve(); MEDIA=ROOT/'media/tg'; DATA=ROOT/'data.json'
-POST=re.compile(r'https?://(?:t\.me|telegram\.me)/(?:s/)?([A-Za-z0-9_]+)/([0-9]+)(?:[/?#].*)?$',re.I)
+POST=re.compile(r'https?://(?:t\.me|telegram\.me)/(?:s/)?(?!(?:c|joinchat)/)([A-Za-z0-9_]+)/([0-9]+)(?:[/?#].*)?$',re.I)
 NAME=re.compile(r'link-([a-z0-9_]+)-([0-9]+)-(cover|image)-([0-9]+)\.jpg$',re.I)
 VIDEO=re.compile(r'media/tg/[A-Za-z0-9_-]+\.(mp4|webm|mov|m4v)$',re.I)
 REPO=os.environ.get('GITHUB_REPOSITORY','holamaamor/frontlineq-data')
@@ -22,7 +22,7 @@ Image.MAX_IMAGE_PIXELS=40_000_000
 
 def post_parts(url):
     m=POST.fullmatch(url or '')
-    if not m or m[1].lower()=='c': raise ValueError('Expected a public Telegram post URL')
+    if not m: raise ValueError('Expected a public Telegram post URL')
     return m[1].lower(),m[2]
 
 def allowed(url):
@@ -48,29 +48,47 @@ def get(url, limit):
             if attempt==2: raise
             time.sleep(2**attempt)
 
+def asset_url(value):
+    if not value or not value.strip():return ''
+    url=urljoin('https://t.me/',value.strip())
+    return url if allowed(url) else ''
+
 def bg(el):
     if not el:return ''
     m=re.search(r'url\(\s*([\'\"]?)(.*?)\1\s*\)',el.get('style',''))
-    return urljoin('https://t.me/',m[2]) if m else ''
+    return asset_url(m[2]) if m else ''
 
-def public_url(post, kind, slot):
+def cover_slots(root):
+    # Each player owns a single slot, even without a downloadable video.
+    players=['tgme_widget_message_video_player','tgme_widget_message_roundvideo_player']
+    thumbs=['tgme_widget_message_video_thumb','tgme_widget_message_roundvideo_thumb']
+    selector=', '.join(['.'+c for c in players+thumbs]+['video'])
+    for el in root.select(selector):
+        if el.find_parent(class_=players):continue
+        thumb=el if any(c in el.get('class',[]) for c in thumbs) else el.find(class_=thumbs)
+        video=el if el.name=='video' else el.find('video')
+        yield bg(thumb) or (asset_url(video.get('poster')) if video else '')
+
+def post_images(post, kind):
     ch,mid=post_parts(post); url=f'https://t.me/{ch}/{mid}?embed=1&mode=tme'
     soup=BeautifulSoup(get(url,3_000_000),'html.parser')
     root=soup.select_one('.tgme_widget_message')
     if not root:raise ValueError('Post unavailable or not public')
-    if kind=='image':
-        urls=[bg(x) for x in root.select('.tgme_widget_message_photo_wrap')]
-    else:
-        urls=[]
-        for v in root.select('video'):
-            wrap=v.find_parent(class_=lambda c: c and ('tgme_widget_message_video_player' in c or 'tgme_widget_message_roundvideo_player' in c)) or v.parent
-            el=wrap.select_one('.tgme_widget_message_video_thumb, .tgme_widget_message_roundvideo_thumb') if wrap else None
-            urls.append(bg(el) or (urljoin('https://t.me/',v['poster']) if v.get('poster') else ''))
-        thumbs=[bg(x) for x in root.select('.tgme_widget_message_video_thumb, .tgme_widget_message_roundvideo_thumb')]
-        for i in range(len(urls)): 
-            if not urls[i] and i<len(thumbs):urls[i]=thumbs[i]
-        if not urls:urls=thumbs
-        elif len(thumbs)>len(urls):urls.extend(thumbs[len(urls):])
+    # Match the editor's one-based DOM positions. Empty slots must not shift later photos.
+    photos=[bg(x) for x in root.select('.tgme_widget_message_photo_wrap')]
+    if kind=='image':return photos
+    urls=list(cover_slots(root))
+    # If a single video is missing its thumb, check the public post like the editor.
+    # Do not pick a channel avatar from a text-only post or guess between album items.
+    if (urls==[''] or (not urls and root.select_one('.message_media_not_supported'))) and not any(photos):
+        page=BeautifulSoup(get(f'https://t.me/{ch}/{mid}',3_000_000),'html.parser')
+        og=page.select_one('meta[property="og:image"],meta[name="og:image"]')
+        urls=[asset_url(og.get('content')) if og else '']
+    # If the browser couldn't inspect a photo-only post, its card needs a generic preview.
+    return urls or [next(filter(None,photos),'')]
+
+def public_url(post, kind, slot, urls=None):
+    if urls is None:urls=post_images(post,kind)
     if not 1<=slot<=len(urls) or not urls[slot-1]:raise ValueError('Requested image/cover is unavailable')
     return urls[slot-1]
 
@@ -83,12 +101,30 @@ def write_jpeg(raw,path):
         finally:
             if os.path.exists(tmp):os.unlink(tmp)
 
-def archive(post,kind,slot):
+def archive(post,kind,slot,urls=None):
     ch,mid=post_parts(post)
     if kind not in ('cover','image') or not 1<=slot<=100:raise ValueError('Invalid kind/slot')
     path=MEDIA/f'link-{ch}-{mid}-{kind}-{slot}.jpg'
-    if not path.exists():write_jpeg(get(public_url(post,kind,slot),20_000_000),path)
+    if not path.exists():write_jpeg(get(public_url(post,kind,slot,urls),20_000_000),path)
     print('Ready:',path.relative_to(ROOT));return path
+
+def archive_slots(post,kind,slot_list):
+    """Accept the original numeric input or a comma-separated album in one run."""
+    if not re.fullmatch(r'[0-9]{1,3}(?:,[0-9]{1,3}){0,99}',slot_list):
+        raise ValueError('Invalid slots')
+    slots=list(dict.fromkeys(int(n) for n in slot_list.split(',')))
+    if not all(1<=n<=100 for n in slots):raise ValueError('Invalid slot')
+    if len(slots)==1:return archive(post,kind,slots[0])
+    urls=post_images(post,kind)
+    ready=0
+    for n in slots:
+        try:
+            archive(post,kind,n,urls)
+            ready+=1
+        except (ValueError, OSError, requests.RequestException) as exc:
+            # Keep successful photos. The scheduled scan will retry the missing ones.
+            print('Unavailable:',kind,n,type(exc).__name__)
+    if not ready:raise ValueError('No requested images were available')
 
 def video_cover(rel):
     if not VIDEO.fullmatch(rel):raise ValueError('Invalid archive video path')
@@ -115,7 +151,8 @@ def pending(data,limit):
     for arr in iter_media(data):
         for val in arr:
             if not isinstance(val,str):continue
-            src,sep,frag=val.partition('#flvposter='); p=unquote(frag) if sep else unquote(val.partition('#flposter=')[2]) if '#flposter=' in val else val
+            src,sep,frag=val.partition('#flvposter=')
+            p=unquote(frag if sep else val.split('#flposter=',1)[-1])
             if not p.startswith(RAW+'media/tg/'):continue
             rel=p[len(RAW):]
             if not re.fullmatch(r'media/tg/[A-Za-z0-9_-]+\.jpg',rel) or (ROOT/rel).exists():continue
@@ -140,7 +177,7 @@ def repair(data,limit,apply):
         for i,val in enumerate(arr):
             if not isinstance(val,str):continue
             src=val.split('#flposter=',1)[0]; old=unquote(val.partition('#flposter=')[2]); new=None
-            public=POST.fullmatch(src) and POST.fullmatch(src)[1].lower()!='c'
+            public=POST.fullmatch(src)
             if public and (not old or allowed(old)):
                 if count>=limit:return changed
                 count+=1;print('Repair candidate:',src)
@@ -159,8 +196,8 @@ def repair(data,limit,apply):
     return changed
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--post',default='');ap.add_argument('--kind',choices=['cover','image'],default='cover');ap.add_argument('--slot',type=int,default=1);ap.add_argument('--video-path',default='');ap.add_argument('--pending',action='store_true');ap.add_argument('--repair',action='store_true');ap.add_argument('--apply',action='store_true');ap.add_argument('--limit',type=int,default=20);a=ap.parse_args()
-    if a.post:archive(a.post,a.kind,a.slot)
+    ap=argparse.ArgumentParser();ap.add_argument('--post',default='');ap.add_argument('--kind',choices=['cover','image'],default='cover');ap.add_argument('--slot',default='1');ap.add_argument('--video-path',default='');ap.add_argument('--pending',action='store_true');ap.add_argument('--repair',action='store_true');ap.add_argument('--apply',action='store_true');ap.add_argument('--limit',type=int,default=20);a=ap.parse_args()
+    if a.post:archive_slots(a.post,a.kind,a.slot)
     if a.video_path:
         # Dispatch can arrive before the existing tg-video.yml job. Scheduled scan retries later.
         try:video_cover(a.video_path)

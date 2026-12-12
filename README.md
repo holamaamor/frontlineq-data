@@ -18,6 +18,18 @@ The site reads both files from `https://raw.githubusercontent.com/holamaamor/fro
 Sources: DeepStateMap.live (via cyterat/deepstate-map-data, GPL-3.0), schematic 2022–2024 front frames (longlinecode/russo-ukrainian-front-daily), Ukraine Control Map (owlmaps/map-data),
 Ukrainian General Staff daily briefing (loss counters), Mediazona / BBC Russian named list (CARGO200), Militaryland.net (new unit pages). See `tools/DAILY.md` for the daily procedure.
 
+## Public Telegram link previews
+
+With **keep a permanent copy of images** enabled and a GitHub token configured in PUBLISH,
+the editor can dispatch `tg-thumbnail.yml` for a public post. The token needs **Actions → Read and write**.
+The job receives a public post URL, a kind (`image` or `cover`) and one-based slot numbers.
+For an album, the editor sends a comma-separated list such as `1,2,4` in one job.
+
+The job saves `media/tg/link-<channel>-<post>-<kind>-<slot>.jpg`. Photos reference
+the JPEG directly. A Telegram card stores its encoded cover URL after `#flposter=`,
+and a playable video uses `#flvposter=`. The hourly scan retries missing files
+referenced by published records. It leaves the records and existing images alone.
+
 ## media/tg — Telegram inbox media
 
 Photos and videos the site editor takes from its Telegram inbox. A browser cannot download Telegram files (no CORS on
