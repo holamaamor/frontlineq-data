@@ -39,7 +39,7 @@ jobs:
           os.environ.setdefault('TG_BOT_TOKEN', 'x')
           src = open('tools/tg_video.py').read().split('async def main')[0]
           ns = {}; exec(src, ns)
-          print(len(ns['work_list'](os.environ.get('ITEMS', ''))))
+          print(len(ns['work_list'](os.environ.get('ITEMS', ''))) + len(ns['missing_posters']()))
           PY
           )
           echo "todo=$n" >> "$GITHUB_OUTPUT"
@@ -51,7 +51,7 @@ jobs:
       - name: Install
         if: steps.check.outputs.todo != '0'
         run: |
-          pip install telethon==1.36.0 cryptg==0.5.0.post0 || pip install telethon==1.36.0
+          pip install telethon==1.46.0 cryptg || pip install telethon==1.46.0
           command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - name: Download and re-encode
         if: steps.check.outputs.todo != '0'
