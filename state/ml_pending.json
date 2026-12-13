@@ -118,5 +118,115 @@
   "firstSeen": "2026-11-23",
   "mapMatch": [],
   "status": "pending"
+ },
+ {
+  "id": 89489,
+  "title": "240th Battalion",
+  "group": "main-intelligence-directorate",
+  "link": "https://militaryland.net/ukraine/main-intelligence-directorate/240th-battalion/",
+  "created": "2026-09-07",
+  "firstSeen": "2026-12-13",
+  "mapMatch": [],
+  "status": "pending"
+ },
+ {
+  "id": 89478,
+  "title": "84th Psychological Support Center",
+  "group": "armed-forces",
+  "link": "https://militaryland.net/ukraine/armed-forces/84th-psychological-support-center/",
+  "created": "2026-09-07",
+  "firstSeen": "2026-12-13",
+  "mapMatch": [],
+  "status": "pending"
+ },
+ {
+  "id": 89467,
+  "title": "235th Joint Training Center",
+  "group": "armed-forces",
+  "link": "https://militaryland.net/ukraine/armed-forces/235th-joint-training-center/",
+  "created": "2026-09-07",
+  "firstSeen": "2026-12-13",
+  "mapMatch": [],
+  "status": "pending"
+ },
+ {
+  "id": 89458,
+  "title": "42nd Engineer Company",
+  "group": "air-force",
+  "link": "https://militaryland.net/ukraine/air-force/42nd-engineer-company/",
+  "created": "2026-09-07",
+  "firstSeen": "2026-12-13",
+  "mapMatch": [],
+  "status": "pending"
+ },
+ {
+  "id": 89447,
+  "title": "10th Air Defense Command Post",
+  "group": "armed-forces",
+  "link": "https://militaryland.net/ukraine/armed-forces/10th-air-defense-command-post/",
+  "created": "2026-09-07",
+  "firstSeen": "2026-12-13",
+  "mapMatch": [],
+  "status": "pending"
+ },
+ {
+  "id": 89441,
+  "title": "9th Recruitment Center",
+  "group": "armed-forces",
+  "link": "https://militaryland.net/ukraine/armed-forces/9th-recruitment-center/",
+  "created": "2026-09-07",
+  "firstSeen": "2026-12-13",
+  "mapMatch": [],
+  "status": "pending"
+ },
+ {
+  "id": 89412,
+  "title": "Army Aviation Command",
+  "group": "armed-forces",
+  "link": "https://militaryland.net/ukraine/armed-forces/army-aviation-command/",
+  "created": "2026-09-05",
+  "firstSeen": "2026-12-13",
+  "mapMatch": [],
+  "status": "pending"
+ },
+ {
+  "id": 89372,
+  "title": "7th Recruitment Center",
+  "group": "armed-forces",
+  "link": "https://militaryland.net/ukraine/armed-forces/7th-recruitment-center/",
+  "created": "2026-09-03",
+  "firstSeen": "2026-12-13",
+  "mapMatch": [],
+  "status": "pending"
+ },
+ {
+  "id": 89243,
+  "title": "107th Tactical Aviation Wing",
+  "group": "air-force",
+  "link": "https://militaryland.net/ukraine/air-force/107th-tactical-aviation-wing/",
+  "created": "2026-08-28",
+  "firstSeen": "2026-12-13",
+  "mapMatch": [],
+  "status": "pending"
+ },
+ {
+  "id": 89240,
+  "title": "321st Engineering Battalion",
+  "group": "support-forces",
+  "link": "https://militaryland.net/ukraine/support-forces/321st-engineering-battalion/",
+  "created": "2026-08-28",
+  "firstSeen": "2026-12-13",
+  "mapMatch": [],
+  "status": "pending"
+ },
+ {
+  "id": 89237,
+  "title": "311th Engineering Battalion",
+  "group": "support-forces",
+  "link": "https://militaryland.net/ukraine/support-forces/311th-engineering-battalion/",
+  "created": "2026-08-28",
+  "firstSeen": "2026-12-13",
+  "mapMatch": [],
+  "status": "pending"
  }
 ]
