@@ -27,6 +27,87 @@ def http_json(url):
     with urllib.request.urlopen(req, timeout=90) as r:
         return json.loads(r.read().decode('utf-8'))
 
+# ───────────────────────── DeepState liberated areas (blue / green) ─────────────────────────
+RECENT_DAYS = 14
+LIB_SEED_FROM = ('2026-03-13', '2026-06-13', '2026-09-13', '2026-10-13')
+def deepstate_liberated_step(auto):
+    """DeepState colours land liberated in the last two weeks blue and earlier liberated land green. The archive
+    (cyterat) holds only the occupied area, so both are rebuilt from it: blue = occupied 14 days ago minus occupied now;
+    green = every area that left the occupied zone since tracking began (kept in deepstate.liberated) minus what was
+    re-occupied, minus blue, minus the zones the DeepState baseline already has. Written as deepstate.overlay."""
+    from shapely.geometry import shape, mapping
+    from shapely.ops import unary_union, transform
+    from shapely.validation import make_valid
+    import pyproj
+    ds = auto.get('deepstate') or {}
+    date = ds.get('date')
+    if not date or not ds.get('zones'): raise Refuse('auto.json has no deepstate baseline')
+    proj = pyproj.Transformer.from_crs(4326, 'EPSG:3035', always_xy=True).transform
+    area = lambda g: transform(proj, g).area / 1e6
+    V = lambda g: g if g.is_valid else make_valid(g)
+    def polys(g):
+        if g is None or g.is_empty: return []
+        if g.geom_type == 'Polygon': return [g]
+        if g.geom_type in ('MultiPolygon', 'GeometryCollection'):
+            out = []
+            for x in g.geoms: out += polys(x)
+            return out
+        return []
+    clean = lambda g: unary_union([p for p in polys(g) if area(p) >= EPS]) if polys(g) else None
+    def occ_at(d, back=7):
+        for k in range(back + 1):
+            day = d - dt.timedelta(days=k)
+            try:
+                fc = http_json(CY % day.strftime('%Y%m%d'))
+                return unary_union([V(shape(f['geometry'])) for f in fc['features']]), day.isoformat()
+            except urllib.error.HTTPError as e:
+                if e.code != 404: raise
+        raise Refuse('no DeepState archive file near %s' % d)
+    d0 = dt.date.fromisoformat(date)
+    now, _ = occ_at(d0, 0)
+    ago, ago_d = occ_at(d0 - dt.timedelta(days=RECENT_DAYS))
+    base_other = unary_union([V(shape(f['geometry'])) for f in ds['zones']['features'] if 'status.occupied' not in f['properties'].get('name', '')])
+    recent = clean(ago.difference(now).difference(base_other))
+    if ds.get('liberated'):
+        lib = V(shape(ds['liberated']))
+    else:                                                         # first run: seed from the archive
+        parts = []
+        for d in LIB_SEED_FROM:
+            try:
+                o, _ = occ_at(dt.date.fromisoformat(d), 3); parts.append(o.difference(now))
+            except Refuse:
+                pass
+        lib = unary_union(parts) if parts else None
+    lib = unary_union([g for g in (lib, recent) if g is not None and not g.is_empty]) if (lib is not None or recent is not None) else None
+    lib = clean(lib.difference(now).difference(base_other)) if lib is not None else None
+    green = clean(lib.difference(recent)) if lib is not None and recent is not None else lib
+    r7 = lambda coords: [[round(x, 6), round(y, 6)] for x, y, *_ in coords]
+    def geo(g):
+        ps = polys(g)
+        pc = lambda p: [r7(p.exterior.coords)] + [r7(h.coords) for h in p.interiors]
+        return {"type": "MultiPolygon", "coordinates": [pc(p) for p in ps]}
+    feat = lambda g, name, fill: {"type": "Feature", "properties": {"name": name, "fill": fill, "fill-opacity": 0.30196078431372547,
+                                  "stroke": fill, "stroke-width": 2, "stroke-opacity": 1}, "geometry": geo(g)}
+    feats = []
+    if green is not None and not green.is_empty:
+        feats.append(feat(green, 'Звільнено /// Liberated /// geoJSON.status.dismissed (archive)', '#0f9d58'))
+    if recent is not None and not recent.is_empty:
+        feats.append(feat(recent, 'Звільнено за останні два тижні /// Liberated in the last two weeks /// geoJSON.status.dismissed_recent', '#0288d1'))
+    overlay = {"type": "FeatureCollection", "date": date, "recentFrom": ago_d, "features": feats}
+    def same(o1, o2):                                             # same areas (vertex order may differ between runs)
+        try:
+            g = lambda o: [V(shape(f['geometry'])) for f in o['features']]
+            a1, a2 = g(o1), g(o2)
+            return len(a1) == len(a2) and all(area(x.symmetric_difference(y)) < 0.05 for x, y in zip(a1, a2)) and o1.get('recentFrom') == o2.get('recentFrom')
+        except Exception:
+            return False
+    if ds.get('overlay') and same(ds['overlay'], overlay):
+        return {'skipped': 'blue/green areas unchanged (%s)' % date}
+    ds['overlay'] = overlay
+    ds['liberated'] = mapping(lib) if lib is not None and not lib.is_empty else None
+    return {'blueKm2': round(area(recent), 1) if recent is not None else 0, 'greenKm2': round(area(green), 1) if green is not None else 0,
+            'recentFrom': ago_d, 'to': date}
+
 # ───────────────────────── DeepState ─────────────────────────
 def deepstate_step(auto, today):
     from shapely.geometry import shape
@@ -186,15 +267,17 @@ def main():
     summary, refused = {}, []
     steps = []
     if not a.skip_deepstate: steps.append(('deepstate', lambda: deepstate_step(auto, today)))
+    if not a.skip_deepstate: steps.append(('liberated', lambda: deepstate_liberated_step(auto)))
     if not a.skip_units: steps.append(('units', lambda: units_step(auto)))
     if a.losses: steps.append(('losses', lambda: losses_step(auto, a.losses)))
     for name, fn in steps:
-        snapshot = json.dumps(auto.get(name if name != 'units' else 'ua'), separators=(',', ':'))
+        key = {'units': 'ua', 'liberated': 'deepstate'}.get(name, name)
+        snapshot = json.dumps(auto.get(key), separators=(',', ':'))
         try: summary[name] = fn()
         except Refuse as e: summary[name] = {'refused': str(e)}; refused.append(name)
         except Exception as e:
             summary[name] = {'error': '%s: %s' % (type(e).__name__, e)}; refused.append(name)
-            auto[name if name != 'units' else 'ua'] = json.loads(snapshot) if snapshot != 'null' else None
+            auto[key] = json.loads(snapshot) if snapshot != 'null' else None
     changed = any(isinstance(v, dict) and not (set(v) & {'skipped', 'refused', 'error'}) for v in summary.values())
     if changed:
         auto['updated'] = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')

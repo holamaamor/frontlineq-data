@@ -25,6 +25,9 @@ dates, use the newest date both show. Write `losses.json`:
 `python3 tools/update_auto.py [--losses losses.json] > /tmp/auto_out.json` — one call does all three. It refuses (auto.json untouched, exit 2 only if
 nothing else changed) when a sanity check fails; the refusal text goes into the report.
 
+update_auto.py also rebuilds DeepState's coloured liberated areas (step "liberated"): blue = liberated in the last two weeks,
+green = liberated earlier (kept in auto.json deepstate.liberated), both from the cyterat archive. "skipped … unchanged" is normal.
+
 ### 2b. Front line for the CARGO200 map
 `python3 tools/build_front.py --update` — adds the missing days (up to today, UTC) to `cargo200/front/` from the DeepState archive on GitHub
 (`cyterat/deepstate-map-data`, one file per day). It prints `added N`; `no file for <date>` for today or yesterday is normal (the archive is a day late; the next run
