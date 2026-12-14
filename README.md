@@ -38,3 +38,10 @@ over MTProto (`tools/tg_video.py`, Telethon; any size up to 2 GB), downloads eac
 to at most 720p and photos to at most 1600 px, and commits them here.
 Needs three repository secrets: `TG_API_ID`, `TG_API_HASH` (my.telegram.org → API development tools) and `TG_BOT_TOKEN` (the inbox bot),
 and the PUBLISH token needs "Actions: Read and write". Do not delete or rename these files: events link to them by raw URL.
+
+## klen — KLEN front-line map
+
+`klen/zones.json`: control zones (occupied / liberated / uncertain / RDK raid zones) of the KLEN public map
+@Delibertate (https://klen.website/map/delibertate), read from its public read-only API by `tools/update_klen.py`.
+Refreshed every 3 hours by `.github/workflows/klen.yml` (written only when the map changed). The site's MAP panel
+switches the Frontlines map between DEEPSTATE (default) and KLEN.
