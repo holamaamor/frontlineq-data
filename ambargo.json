@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25 14:30",
+ "updated": "2026-12-15 21:30",
  "records": [
   {
    "h": "pqt1cn",
@@ -60,12 +60,14 @@
      "USF",
      "GUR"
     ],
-    "note": "The Defense Forces strike the Lukoil-Nizhegorodnefteorgsintez (NORSI) oil refinery. The AVT-6 primary oil refining unit is burning. Attribution (Nov 2026 review): SBU + SOF + USF + GUR - the SBU statement of July 2 (card attached) says the SBU struck the refinery and the Starolikeevo pumping station in Kstovo together with SOF, USF and GUR, 850 km from the border, and the SOF statement of July 2 (card attached) says SOF Deep Strike units hit the refinery together with the USF, GUR and SBU. This replaces the earlier citation of the 40-day operation report."
+    "note": "The Defense Forces strike the Lukoil-Nizhegorodnefteorgsintez (NORSI) oil refinery. The AVT-6 primary oil refining unit is burning. Attribution (Nov 2026 review): SBU + SOF + USF + GUR - the SBU statement of July 2 (card attached) says the SBU struck the refinery and the Starolikeevo pumping station in Kstovo together with SOF, USF and GUR, 850 km from the border, and the SOF statement of July 2 (card attached) says SOF Deep Strike units hit the refinery together with the USF, GUR and SBU. This replaces the earlier citation of the 40-day operation report.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24280_v2.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24268_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24280_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24280_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/informnapalm_27968_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/informnapalm_27968_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/ukr_sof_3007_1.jpg",
@@ -374,11 +376,15 @@
    "note": "Attribution (Nov 2026 N/A review, fifth pass): none found. Dnipro Osint (July 9, photo attached) says SBU drones damaged the gas cooling unit of the \"Krasnodarskaya\" compressor station of the Blue Stream pipeline (44.7571N 38.7604E), with repair vehicles and fire aftermath visible; Exilenova+ (July 7, videos attached) and Astra (July 7, video and photos attached, filmed 2.5 km away in the village of Smolenskaya) show the attack, and the regional headquarters said drone debris fell and caused a local fire at one enterprise. The SBU did not list the strike in its statements and weekly reports of July 7-27, so one channel's mention of SBU drones is not enough for an attribution. Stays N/A.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24668_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24668_v2.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_117963_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_117963_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_7832_1.jpg"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24668_v2.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_117963_v1.mp4"
+    ]
+   }
   },
   {
    "h": "6o6xys",
@@ -392,9 +398,13 @@
     "https://t.me/GeneralStaffZSU/40858"
    ],
    "media": [
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24606_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24606_v2.mp4"
-   ]
+    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24606_v1.mp4"
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24606_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1ochupz",
@@ -421,7 +431,6 @@
    "note": "Detail (Nov 2026): Exilenova+ (July 7, video and photo attached) gives the base coordinates (51.3617N 42.1900E) and says Defense Forces strike UAVs probably hit the airfield where Su-34, Su-35 and Su-30SM aircraft are based; Astra (July 7, video and photos attached) geolocated eyewitness footage of the burning airfield; AviVector (July 10, photo attached) says the fuel and lubricants tank farm built in winter 2023 was destroyed; the General Staff statement of July 8 (card attached) records the hit, and its statement of July 11 (card attached) says 28 tanks with aviation kerosene, 1,600 cubic metres in all, caught fire.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24672_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_117971_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24674_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_117971_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/avivector_3504_1.jpg",
@@ -432,7 +441,12 @@
     "https://t.me/GeneralStaffZSU/40901",
     "https://t.me/GeneralStaffZSU/41007",
     "https://t.me/exilenova_plus/24672"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_117971_v1.mp4"
+    ]
+   }
   },
   {
    "h": "1m9mtls",
@@ -490,11 +504,13 @@
    },
    "note": "Detail (Nov 2026): Exilenova+ (July 8, videos and photos attached) posted the attack on Nizhnekamsk and the morning view; its analysis of July 8 (photo attached) records a large fire at the ELOU-AVT-7 unit (7.3 million tonnes a year, 55.6049N 51.9557E) and burning technological racks of the refinery and of the neighbouring ethylene plant, calling it the most effective of the night's hits; the General Staff statement of July 11 (card attached) says the delayed coking unit of TAIF-NK caught fire and cable racks, pipelines and buildings were damaged.",
    "fix": {
-    "note": "Drones attack the \"TAIF-NK\" oil refinery. Fire on the territory of the enterprise. Attribution (Nov 2026 review): SOF - the SOF statement of July 8 (card attached) says SOF Deep Strike units hit two Nizhnekamsk refineries, TANECO and TAIF-NK, several SOF drones reaching their targets."
+    "note": "Drones attack the \"TAIF-NK\" oil refinery. Fire on the territory of the enterprise. Attribution (Nov 2026 review): SOF - the SOF statement of July 8 (card attached) says SOF Deep Strike units hit two Nizhnekamsk refineries, TANECO and TAIF-NK, several SOF drones reaching their targets.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24693_v1.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24695_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24693_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24704_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24695_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24814_1.jpg",
@@ -517,11 +533,13 @@
    },
    "note": "Detail (Nov 2026): Exilenova+ (July 8, videos and photos attached) posted the attack on Nizhnekamsk and the morning view; the SOF statement of July 8 (card attached) says TANECO, a plant with a refining depth of up to 99 percent, was burning after several SOF drones reached their targets. The exact point of impact at TANECO is not shown in the footage.",
    "fix": {
-    "note": "Drones attack the \"TANECO\" oil refinery*. Fire on the territory of the enterprise. * The exact point of impact has not been identified. Attribution (Nov 2026 review): SOF - the SOF statement of July 8 (card attached) says SOF Deep Strike units hit two Nizhnekamsk refineries, TANECO and TAIF-NK, several SOF drones reaching their targets."
+    "note": "Drones attack the \"TANECO\" oil refinery*. Fire on the territory of the enterprise. * The exact point of impact has not been identified. Attribution (Nov 2026 review): SOF - the SOF statement of July 8 (card attached) says SOF Deep Strike units hit two Nizhnekamsk refineries, TANECO and TAIF-NK, several SOF drones reaching their targets.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24693_v1.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24695_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24693_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24704_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_24695_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/ukr_sof_3043_1.jpg"
@@ -882,12 +900,16 @@
    "note": "Attribution (Nov 2026 N/A review, fifth pass): none found. Exilenova+ (July 14, videos attached) says a building of the Military Institute of Material Support in Volsk, Saratov Oblast, the military rear department, was on fire and its roof partly collapsed; the post names no cause; no unit or official claim was found in the General Staff, SBU, SOF and USF posts of July 1-Aug 3 that were checked. Stays N/A.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25329_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25331_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25329_v2.mp4"
    ],
    "sources": [
     "https://t.me/exilenova_plus/25329"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25331_v1.mp4"
+    ]
+   }
   },
   {
    "h": "ueuz1o",
@@ -966,9 +988,13 @@
    },
    "note": "Attribution (Nov 2026 N/A review, fifth pass): none found. Astra (July 17, videos attached), citing Fontanka, says a 16-year-old set fire to a gas station on Nepokorennykh Avenue in Saint Petersburg and was detained; the account says he was lured online, then threatened by people who called themselves \"Ukrainian military employees\" and pushed into the arson; that claim is unverified and no Ukrainian unit statement was found. Stays N/A.",
    "media": [
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_118885_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_118885_v2.mp4"
-   ]
+    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_118885_v1.mp4"
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_118885_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1l32tc0",
@@ -1010,13 +1036,17 @@
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25696_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25850_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25696_v2.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25850_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_41240_1.jpg"
    ],
    "sources": [
     "https://t.me/GeneralStaffZSU/41240"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25696_v2.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25850_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1yd7fuk",
@@ -1051,9 +1081,13 @@
    "note": "Detail (Nov 2026): Exilenova+ (July 17-18, videos attached) says a Wildberries warehouse in Kotovsk, Tambov Oblast, burned after explosions with an evacuation, and a second post says it is highly probable that Russian air defense hit the warehouse and set it on fire; Kiber Boroshno's BDA of July 30 (in sources) counts Kotovsk (a facility opened in May 2025, 142,000 sq m) among the hits with limited effect, the fire less intense than at Elektrostal.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25479_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25615_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25615_v2.mp4"
-   ]
+    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25615_v1.mp4"
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25615_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1uj552v",
@@ -1126,14 +1160,18 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26034_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26034_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26052_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26052_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/kiber_boroshno_13346_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25948_1.jpg"
    ],
    "sources": [
     "https://t.me/exilenova_plus/26034",
     "https://t.me/exilenova_plus/26052"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26052_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1722eqx",
@@ -1172,7 +1210,6 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26002_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25926_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_119218_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_119218_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25922_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25922_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25922_1.jpg",
@@ -1185,7 +1222,12 @@
     "https://t.me/exilenova_plus/25922",
     "https://t.me/exilenova_plus/25926",
     "https://t.me/exilenova_plus/26002"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_119218_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1a069k1",
@@ -1198,7 +1240,6 @@
    "note": "Attribution (Nov 2026 N/A review, fifth pass): none found. Kiber Boroshno (July 20, photo attached) says drones hit the warehouses of the \"Yuzhnye Vrata\" logistics park near Belye Stolby (55.3316N 37.8210E), a large fire started and some warehouses were destroyed; Exilenova+ (July 20, videos and photo attached) shows three fire points, and Astra (July 20, videos attached) quotes the Domodedovo authorities confirming fires after a drone attack on the industrial complex. The park is not a Wildberries hub, so the Wildberries rule does not apply; no unit or official claim was found in the General Staff, SBU, SOF and USF posts of July 1-Aug 3 that were checked. Stays N/A.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25997_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25997_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26041_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26041_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_119231_v1.mp4",
@@ -1213,7 +1254,12 @@
     "https://t.me/astrapress/119273",
     "https://t.me/exilenova_plus/25997",
     "https://t.me/exilenova_plus/26041"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_25997_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1ooiib3",
@@ -1314,10 +1360,14 @@
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26392_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26170_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26170_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/svoboda_radio_47263_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26392_1.jpg"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26170_v2.mp4"
+    ]
+   }
   },
   {
    "h": "8xa9ie",
@@ -1369,16 +1419,18 @@
     "https://t.me/exilenova_plus/26376"
    ],
    "fix": {
-    "note": "Drones attack the Wildberries logistics warehouse. Part of the warehouse complex is destroyed. Attribution (Nov 2026 review): USF - the USF commander (Madyar) lists Nevinnomyssk among the Wildberries hubs hit in his Telegram posts of July 25 (t.me/robert_magyar/2654) and July 30 (t.me/robert_magyar/2676). No formal claim naming a specific unit. Confidence: medium."
+    "note": "Drones attack the Wildberries logistics warehouse. Part of the warehouse complex is destroyed. Attribution (Nov 2026 review): USF - the USF commander (Madyar) lists Nevinnomyssk among the Wildberries hubs hit in his Telegram posts of July 25 (t.me/robert_magyar/2654) and July 30 (t.me/robert_magyar/2676). No formal claim naming a specific unit. Confidence: medium.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26320_v2.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26357_v1.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26320_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26320_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26346_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26376_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_119522_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_119535_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26357_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26357_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_7919_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_7944_1.jpg"
@@ -1407,12 +1459,14 @@
    },
    "note": "Detail (Nov 2026): Exilenova+ (July 23, videos attached) says the NS-Oil liquefied gas base in Novospasskoye, Ulyanovsk Oblast, was attacked, and Militarnyi (July 23, photo attached) says strike drones hit the NS-Oil refinery that morning; the SBU statement of July 24 (card attached) says SBU drones hit the \"Novospassky\" mini-refinery, 900 km from the border, with a fire in the tank farm.",
    "fix": {
-    "note": "Drones attack the \"NS-Oil\" oil refinery. Fire on the territory of the enterprise. Attribution (Nov 2026 review): SBU - the SBU statement of July 24 (card attached) and its weekly report of July 27 (armyinform.com.ua, in sources) say SBU drones hit the \"Novospassky\" mini-refinery in Ulyanovsk Oblast."
+    "note": "Drones attack the \"NS-Oil\" oil refinery. Fire on the territory of the enterprise. Attribution (Nov 2026 review): SBU - the SBU statement of July 24 (card attached) and its weekly report of July 27 (armyinform.com.ua, in sources) say SBU drones hit the \"Novospassky\" mini-refinery in Ulyanovsk Oblast.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26528_v2.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26544_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26528_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26528_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/milinua_55006_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/SBUkr_18187_1.jpg"
    ],
@@ -1608,11 +1662,13 @@
     "https://t.me/exilenova_plus/26983"
    ],
    "fix": {
-    "note": "Drones attack logistics warehouses on the territory of the \"Utkina Zavod\" industrial park. 3 warehouse complexes have been destroyed. Attribution (Nov 2026 review): USF - the USF commander (Madyar) lists \"Utkina Zavod\" among the Wildberries hubs hit in his Telegram posts of July 25 (t.me/robert_magyar/2654) and July 30 (t.me/robert_magyar/2676); the FP-1 comes from Dnipro Osint. No formal claim naming a specific unit. Confidence: medium."
+    "note": "Drones attack logistics warehouses on the territory of the \"Utkina Zavod\" industrial park. 3 warehouse complexes have been destroyed. Attribution (Nov 2026 review): USF - the USF commander (Madyar) lists \"Utkina Zavod\" among the Wildberries hubs hit in his Telegram posts of July 25 (t.me/robert_magyar/2654) and July 30 (t.me/robert_magyar/2676); the FP-1 comes from Dnipro Osint. No formal claim naming a specific unit. Confidence: medium.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26983_v2.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26983_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26983_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_26885_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_7944_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_7933_2.jpg"
@@ -1696,7 +1752,6 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/chernayaiskra2_511_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27126_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27100_v2.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/chernayaiskra2_511_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27126_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27126_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27147_1.jpg",
@@ -1707,7 +1762,12 @@
    "sources": [
     "https://t.me/GeneralStaffZSU/41491",
     "https://t.me/ukr_sof/3118"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/chernayaiskra2_511_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1imo43y",
@@ -1732,7 +1792,6 @@
    "note": "Detail (Nov 2026): Exilenova+ (July 27, photos attached) gives the coordinates of the attacked tank farm of the federal state institution Combine \"Gorizont\" of the state reserve (56.4284N 53.9096E, camera position 56.4766N 53.8216E); the General Staff statement of July 28 (card attached) says Defense Forces units hit the Rosreserve combine \"Prioritet\" in the settlement of Borok, Udmurtia, on July 27, with a fire on site, a closed-type facility serving as a major state oil depot more than 1,300 km from the border. Astra (July 27, video and photo attached) says the combine \"Prioritet\" was formerly known as \"Gorizont\" and stands in Borok, Kambarsky district, so the two names are one facility.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27243_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27243_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_120251_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_120251_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27246_1.jpg",
@@ -1743,7 +1802,12 @@
     "https://t.me/GeneralStaffZSU/41568",
     "https://t.me/astrapress/120251",
     "https://t.me/exilenova_plus/27243"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27243_v2.mp4"
+    ]
+   }
   },
   {
    "h": "7kcymi",
@@ -1756,18 +1820,22 @@
    "note": "Detail (Nov 2026): Exilenova+ (July 27, videos attached) says arrivals hit the port of Rostov; the General Staff statement of July 27 (card attached) says a hit with a fire on site was recorded at an export terminal in Rostov-on-Don.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27224_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27224_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27220_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27220_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27219_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27219_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_41539_1.jpg"
    ],
    "sources": [
     "https://t.me/GeneralStaffZSU/41539",
     "https://t.me/exilenova_plus/27220",
     "https://t.me/exilenova_plus/27224"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27224_v2.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27219_v2.mp4"
+    ]
+   }
   },
   {
    "h": "de4mva",
@@ -1822,12 +1890,14 @@
     "USF"
    ],
    "fix": {
-    "note": "Drones attack the \"LUKOIL-Permnefteorgsintez\" refinery. The AVT-5 unit was hit. Attribution (Nov 2026 review): SBU + USF - the SBU statement of July 29 (card attached) claims the strike on the Lukoil-Permnefteorgsintez refinery, more than 1,500 km from the border, and the USF commander's post of Aug 2 (t.me/robert_magyar/2690) credits it to the Birds of the 1st Separate Center of the USF, dating it July 30 where the SBU and the General Staff say July 29. Both claims are kept; the SBU, with the formal statement, stays primary."
+    "note": "Drones attack the \"LUKOIL-Permnefteorgsintez\" refinery. The AVT-5 unit was hit. Attribution (Nov 2026 review): SBU + USF - the SBU statement of July 29 (card attached) claims the strike on the Lukoil-Permnefteorgsintez refinery, more than 1,500 km from the border, and the USF commander's post of Aug 2 (t.me/robert_magyar/2690) credits it to the Birds of the 1st Separate Center of the USF, dating it July 30 where the SBU and the General Staff say July 29. Both claims are kept; the SBU, with the formal statement, stays primary.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27425_v2.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27425_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27417_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27425_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27417_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27417_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/SBUkr_18221_1.jpg",
@@ -1852,11 +1922,13 @@
     "https://t.me/exilenova_plus/27429"
    ],
    "fix": {
-    "note": "Drones attack the Wildberries logistics complex. Large-scale fire on the premises of the enterprise. Attribution (Nov 2026 review): USF - the USF commander (Madyar) lists Ryazan among the Wildberries hubs hit in his Telegram post of July 30 (t.me/robert_magyar/2676). No formal claim naming a specific unit. Confidence: medium. This replaces the earlier entries based on Zelensky's confirmation of a Defense Forces operation and on the analyst's Wildberries rule."
+    "note": "Drones attack the Wildberries logistics complex. Large-scale fire on the premises of the enterprise. Attribution (Nov 2026 review): USF - the USF commander (Madyar) lists Ryazan among the Wildberries hubs hit in his Telegram post of July 30 (t.me/robert_magyar/2676). No formal claim naming a specific unit. Confidence: medium. This replaces the earlier entries based on Zelensky's confirmation of a Defense Forces operation and on the analyst's Wildberries rule.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27428_v2.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27428_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27428_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27386_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27386_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27409_v1.mp4",
@@ -1920,8 +1992,6 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27429_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27429_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27373_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/chernayaiskra2_521_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27373_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/chernayaiskra2_521_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/ukr_sof_3143_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_41597_1.jpg"
@@ -1931,7 +2001,13 @@
     "https://t.me/exilenova_plus/27409",
     "https://t.me/exilenova_plus/27429",
     "https://t.me/ukr_sof/3143"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/chernayaiskra2_521_v1.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27373_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1s1c35v",
@@ -1965,9 +2041,7 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27491_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_120576_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_120560_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_120560_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27496_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27478_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27478_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_7960_1.jpg"
    ],
@@ -1976,7 +2050,13 @@
     "https://t.me/astrapress/120576",
     "https://t.me/exilenova_plus/27491",
     "https://t.me/exilenova_plus/27496"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_120560_v2.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27478_v1.mp4"
+    ]
+   }
   },
   {
    "h": "184nw1",
@@ -1996,7 +2076,6 @@
    "note": "Detail (Nov 2026): Exilenova+ (July 30, videos and photos attached) says the port of Taman was attacked and burning and shows a panorama of the port from Anapa; Dnipro Osint (July 30, poster card attached) records large fires on the Tamanneftegaz terminal, one of the key oil, oil-product and LPG transshipment points of the south; the SBU statement of July 31 (card attached) says SBU, together with the Defense Forces, hit the infrastructure of the Taman port with a large fire; the USF commander's post of Aug 2 says 12 tanks of 5,000 tonnes each were destroyed and the fire area exceeded 17,000 sq m.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27513_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27513_v2.mp4",
     "https://t.me/DniproOfficial/7966#flposter=https%3A%2F%2Fraw.githubusercontent.com%2Fholamaamor%2Ffrontlineq-data%2Fmain%2Famb%2Fmedia%2FDniproOfficial_7966_poster.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27468_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27468_2.jpg",
@@ -2008,6 +2087,11 @@
    ],
    "set": {
     "operation": "Deep Strike"
+   },
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27513_v2.mp4"
+    ]
    }
   },
   {
@@ -2069,12 +2153,14 @@
     "https://t.me/exilenova_plus/27642"
    ],
    "fix": {
-    "note": "Drones attack the Wildberries logistics complex. Large-scale fire on the premises of the enterprise. Attribution (Nov 2026 review): USF - the USF commander (Madyar) called the Volgograd hub his ninth Wildberries hit in his Telegram post of July 31 (t.me/robert_magyar/2681). No formal claim naming a specific unit. Confidence: medium."
+    "note": "Drones attack the Wildberries logistics complex. Large-scale fire on the premises of the enterprise. Attribution (Nov 2026 review): USF - the USF commander (Madyar) called the Volgograd hub his ninth Wildberries hit in his Telegram post of July 31 (t.me/robert_magyar/2681). No formal claim naming a specific unit. Confidence: medium.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_120727_v2.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27642_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_120727_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_120727_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_120666_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_120666_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27552_v1.mp4",
@@ -2118,13 +2204,17 @@
    "note": "Detail (Nov 2026): Kiber Boroshno (Aug 4, photo attached) and Dnipro Osint (Aug 4, photo attached) say drones hit the site for storing, preparing and launching strike UAVs in the village of Navlya, Bryansk Oblast, and that the FIRMS fire map recorded fires on the site; the General Staff statements of Aug 2 and Aug 3 (card attached) both list the site in the Navlya area, so the first official mention comes a day after the date in the tab.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/kiber_boroshno_13396_1.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_8000_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_41712_1.jpg"
    ],
    "sources": [
     "https://t.me/DniproOfficial/8000",
     "https://t.me/GeneralStaffZSU/41712"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_8000_1.jpg"
+    ]
+   }
   },
   {
    "h": "13tgoi4",
@@ -2302,7 +2392,6 @@
    "note": "Detail (Nov 2026): Exilenova+ (Aug 2, videos attached) says the Wildberries distribution center in Novosemeykino, a complex of 178,600 sq m, was hit and posted the burning warehouse; Astra (Aug 2, videos and photos attached) says its OSINT analysis found the Novosemeykino complex under attack on the morning of Aug 2; Madyar's post of Aug 2 (in sources) counts the Samara hub as the tenth hit of the Wildberries campaign.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27766_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27766_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27775_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_120924_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27775_1.jpg",
@@ -2316,7 +2405,12 @@
     "https://t.me/exilenova_plus/27766",
     "https://t.me/exilenova_plus/27775",
     "https://t.me/astrapress/120924"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27766_v2.mp4"
+    ]
+   }
   },
   {
    "h": "4xtziy",
@@ -2329,16 +2423,20 @@
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27900_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27900_v2.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121039_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_27900_1.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121039_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121039_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121039_3.jpg"
    ],
    "sources": [
     "https://t.me/exilenova_plus/27900",
     "https://t.me/astrapress/121039"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121039_v1.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121039_1.jpg"
+    ]
+   }
   },
   {
    "h": "1ivttwy",
@@ -2378,11 +2476,13 @@
      "USF",
      "GUR"
     ],
-    "note": "Drones attack a refinery. Fire on the premises of the enterprise* * The exact location of the impact has not been identified. Attribution (Nov 2026 review): SBU + SOF + USF + GUR - the SOF statement of Aug 6 (card attached) says SOF Deep Strike units hit the Yaroslavl refinery in cooperation with the USF, SBU and GUR, with a large fire recorded, and the SBU statement of Aug 6 (card attached) says the SBU hit it together with other Defense Forces components, more than 700 km from the border. Both statements claim the operation, so the existing SBU primary is kept and the other three units are added."
+    "note": "Drones attack a refinery. Fire on the premises of the enterprise* * The exact location of the impact has not been identified. Attribution (Nov 2026 review): SBU + SOF + USF + GUR - the SOF statement of Aug 6 (card attached) says SOF Deep Strike units hit the Yaroslavl refinery in cooperation with the USF, SBU and GUR, with a large fire recorded, and the SBU statement of Aug 6 (card attached) says the SBU hit it together with other Defense Forces components, more than 700 km from the border. Both statements claim the operation, so the existing SBU primary is kept and the other three units are added.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28264_v2.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28264_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28264_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_41778_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/SBUkr_18311_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/ukr_sof_3189_1.jpg"
@@ -2525,7 +2625,6 @@
    "note": "Detail (Nov 2026): Exilenova+ (Aug 5, videos attached) says one of the largest Wildberries distribution centers, in Aleksin, Tula Oblast (194,500 sq m, opened in 2022), was hit and posted the aftermath (\"there is no Wildberries in Aleksin any more\"); Astra (Aug 5, videos and photos attached) says its OSINT analysis found the warehouse attacked and burning, with one person hurt; Verstka (in sources) counts it as the eighth of the 15 largest Wildberries warehouses burned.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28099_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28099_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28100_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121230_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121230_1.jpg",
@@ -2537,7 +2636,12 @@
     "https://t.me/exilenova_plus/28099",
     "https://t.me/exilenova_plus/28100",
     "https://t.me/astrapress/121230"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28099_v2.mp4"
+    ]
+   }
   },
   {
    "h": "wvbwa2",
@@ -2563,13 +2667,17 @@
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28188_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28189_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28189_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28187_v1.mp4"
    ],
    "sources": [
     "https://t.me/exilenova_plus/28188",
     "https://t.me/exilenova_plus/28189"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28189_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1ccit78",
@@ -2582,12 +2690,16 @@
    "note": "Attribution (Nov 2026 N/A review, fifth pass): none found. Exilenova+ (Aug 8, videos attached) geolocated an explosion near military unit 2156 and the adjacent range in Gelendzhik (44.5719N 37.9895E) and Astra (Aug 8, photos attached) quotes Dnipro Osint satellite images saying the \"Volna Kupol Garant\" EW complex was destroyed in the attack of Aug 7; Militarnyi (Aug 9, in sources) says nobody claimed this strike, only \"Defense Forces\" are named. Madyar's posts of Aug 8 and 9 list a Pantsir-S1 launch and the S-400 position at Gelendzhik (a separate record) but not this EW system; no unit or official claim was found in the General Staff, SBU, SOF and Madyar (USF) posts of Aug 1-Sep 2 that were checked. Stays N/A.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28423_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28425_1.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121623_1.jpg"
+    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28425_1.jpg"
    ],
    "sources": [
     "https://t.me/exilenova_plus/28423"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121623_1.jpg"
+    ]
+   }
   },
   {
    "h": "rqh9gg",
@@ -2713,7 +2825,6 @@
    "note": "Detail (Nov 2026): Madyar's post of Aug 9 (in sources) says USF birds finally reached the Gelendzhik air-defense missile system that had launched six missiles between 09:25 and 12:51 on Aug 8, the S-400 position on the shore next to the \"catacombs\" burning for three hours, with four more air-defense elements destroyed in the night of Aug 8-9; the General Staff statement of Aug 9 (card attached) lists the S-400 Triumf position in the Gelendzhik area; Falconins (Aug 9, in sources) geolocated the destroyed launcher at 44.5689N 37.9961E and a fire trace near the position; Exilenova+ (Aug 9, video attached) posted the strong explosions in the city during the strike.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28447_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28447_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/Falconins_10418_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/Falconins_10418_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_41814_1.jpg"
@@ -2721,7 +2832,12 @@
    "sources": [
     "https://t.me/exilenova_plus/28447",
     "https://t.me/GeneralStaffZSU/41814"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28447_v2.mp4"
+    ]
+   }
   },
   {
    "h": "9wwmth",
@@ -2750,7 +2866,6 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28476_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121718_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28468_1.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121718_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_41820_1.jpg"
    ],
    "sources": [
@@ -2759,7 +2874,12 @@
     "https://t.me/exilenova_plus/28476",
     "https://t.me/astrapress/121718",
     "https://t.me/GeneralStaffZSU/41820"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121718_1.jpg"
+    ]
+   }
   },
   {
    "h": "132xh6",
@@ -2837,14 +2957,18 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28530_3.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28539_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28539_2.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121802_1.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121802_2.jpg"
+    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121802_1.jpg"
    ],
    "sources": [
     "https://t.me/exilenova_plus/28530",
     "https://t.me/exilenova_plus/28539",
     "https://t.me/astrapress/121802"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121802_2.jpg"
+    ]
+   }
   },
   {
    "h": "1xhs6fa",
@@ -2865,6 +2989,9 @@
     "note": "Drones attack the Project 11356 frigate \"Admiral Makarov\". Attribution (Nov 2026 review): SBU + GUR + GS + USF + SOF - the SBU statement of Aug 12 (card attached) says the SBU, together with the General Staff, GUR, the State Border Guard Service, the Navy and other Defense Forces components, ran the operation with drones, Palianytsia jet drones, Neptune missiles and strike systems from naval platforms; the SOF statement of Aug 12 (card attached) says SOF Deep Strike units took part together with the other components and that SOF drones reached their targets (air defense, port infrastructure and Black Sea Fleet ships); Madyar's post of Aug 12 (in sources) says the USF \"Free Ukrainian Bird\" also visited the naval base, the ships and the port infrastructure. The SBU statement names this frigate among the confirmed hits on two Kalibr carriers. The existing SBU primary is kept and the other units are added.",
     "dropSources": [
      "https://t.me/GeneralStaffZSU/41861,"
+    ],
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/in_factum_46877_1.jpg"
     ]
    },
    "media": [
@@ -2876,7 +3003,6 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/ukr_sof_3233_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_41861_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28697_1.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/in_factum_46877_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28690_1.jpg"
    ],
    "sources": [
@@ -2907,6 +3033,9 @@
     "note": "Drones attack the Project 11356 frigate \"Admiral Essen\". Attribution (Nov 2026 review): SBU + GUR + GS + USF + SOF - the SBU statement of Aug 12 (card attached) says the SBU, together with the General Staff, GUR, the State Border Guard Service, the Navy and other Defense Forces components, ran the operation with drones, Palianytsia jet drones, Neptune missiles and strike systems from naval platforms; the SOF statement of Aug 12 (card attached) says SOF Deep Strike units took part together with the other components and that SOF drones reached their targets (air defense, port infrastructure and Black Sea Fleet ships); Madyar's post of Aug 12 (in sources) says the USF \"Free Ukrainian Bird\" also visited the naval base, the ships and the port infrastructure. The SBU statement names this frigate among the confirmed hits on two Kalibr carriers. The existing SBU primary is kept and the other units are added.",
     "dropSources": [
      "https://t.me/GeneralStaffZSU/41861,"
+    ],
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/in_factum_46877_1.jpg"
     ]
    },
    "media": [
@@ -2914,7 +3043,6 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/ukr_sof_3233_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_41861_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28697_1.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/in_factum_46877_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/in_factum_46877_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28690_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_28690_2.jpg"
@@ -3283,14 +3411,18 @@
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121961_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_122024_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_122024_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121961_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121961_2.jpg"
    ],
    "sources": [
     "https://t.me/astrapress/121961",
     "https://t.me/astrapress/122024"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_122024_v2.mp4"
+    ]
+   }
   },
   {
    "h": "lieucb",
@@ -3567,13 +3699,17 @@
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29228_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29228_v2.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29231_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_122588_v1.mp4"
+    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29231_v1.mp4"
    ],
    "sources": [
     "https://t.me/exilenova_plus/29231",
     "https://t.me/astrapress/122588"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_122588_v1.mp4"
+    ]
+   }
   },
   {
    "h": "1a06lk6",
@@ -3755,13 +3891,15 @@
     "https://t.me/GeneralStaffZSU/41983"
    ],
    "fix": {
-    "note": "Drones are attacking the port. The oil loading complex has been hit. Attribution (Oct 2026 GS review): GS - announced by the General Staff as an operation of Defense Forces units; the executing unit was not named."
+    "note": "Drones are attacking the port. The oil loading complex has been hit. Attribution (Oct 2026 GS review): GS - announced by the General Staff as an operation of Defense Forces units; the executing unit was not named.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_122872_1.jpg",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_122872_2.jpg"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29407_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29407_2.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_122872_1.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_122872_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_41983_1.jpg"
    ]
   },
@@ -3872,13 +4010,17 @@
    "note": "Attribution (Nov 2026 N/A review, fifth pass): none found. Exilenova+ (Aug 23, videos attached) says Defense Forces hit the Kursk linear production department of Gazprom Transgaz Moscow, a main gas pipeline facility, in the Medvensky district and, in an update, the 330 kV \"Kurskaya\" substation; Astra (Aug 23, video attached) relays Pepel's report of an attack on the high-voltage substation. no unit or official claim was found in the General Staff, SBU, SOF and Madyar (USF) posts of Aug 1-Sep 2 that were checked. Stays N/A.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29510_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29510_v2.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123016_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123016_1.jpg"
    ],
    "sources": [
     "https://t.me/astrapress/123016"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29510_v2.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123016_v1.mp4"
+    ]
+   }
   },
   {
    "h": "18gsn61",
@@ -4162,11 +4304,13 @@
    ],
    "fix": {
     "unit": "USF",
-    "note": "Drones are hitting FKP \"Kombinat Kamensky\". A fire on the premises of the enterprise. Attribution (Nov 2026 review): USF - Madyar's Telegram summary of Aug 24 (in sources) lists the \"Kombinat Kamensky\" plant in Kamensk-Shakhtinsky among the results of the 1st Separate Center of the USF in the same list as the MiG-29 hit at Millerovo on Aug 24; the General Staff statement of Aug 24 (card attached) announces the strike as an operation of Defense Forces units without naming the executor, so the earlier GS attribution is replaced by the named USF claim."
+    "note": "Drones are hitting FKP \"Kombinat Kamensky\". A fire on the premises of the enterprise. Attribution (Nov 2026 review): USF - Madyar's Telegram summary of Aug 24 (in sources) lists the \"Kombinat Kamensky\" plant in Kamensk-Shakhtinsky among the results of the 1st Separate Center of the USF in the same list as the MiG-29 hit at Millerovo on Aug 24; the General Staff statement of Aug 24 (card attached) announces the strike as an operation of Defense Forces units without naming the executor, so the earlier GS attribution is replaced by the named USF claim.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123075_1.jpg"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29596_1.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123075_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_42002_1.jpg"
    ]
   },
@@ -4296,13 +4440,15 @@
     "coUnits": [
      "USF"
     ],
-    "note": "Drones are attacking the \"LUKOIL-Nizhegorodnefteorgsintez\" refinery. A large-scale fire on the premises of the enterprise. Attribution (Nov 2026 review): SOF + USF - the SOF statement of Aug 26 (card attached) says SOF Deep Strike units, together with the Unmanned Systems Forces and other Defense Forces components, hit the Kstovo refinery, the fourth largest in Russia; the General Staff statement of Aug 26 (card attached) announces the strike as an operation of Defense Forces units without naming the executor, so the earlier GS attribution is replaced by the named SOF claim with the USF as co-unit."
+    "note": "Drones are attacking the \"LUKOIL-Nizhegorodnefteorgsintez\" refinery. A large-scale fire on the premises of the enterprise. Attribution (Nov 2026 review): SOF + USF - the SOF statement of Aug 26 (card attached) says SOF Deep Strike units, together with the Unmanned Systems Forces and other Defense Forces components, hit the Kstovo refinery, the fourth largest in Russia; the General Staff statement of Aug 26 (card attached) announces the strike as an operation of Defense Forces units without naming the executor, so the earlier GS attribution is replaced by the named SOF claim with the USF as co-unit.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123317_v2.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123388_v1.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123388_v2.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123317_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123317_v2.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123388_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123388_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_42026_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/ukr_sof_3312_1.jpg"
    ],
@@ -4344,13 +4490,15 @@
    },
    "note": "Detail (Nov 2026): Exilenova+ and InformNapalm (Aug 27, videos attached) say the long-range strike company of the 429th Brigade \"Achilles\" hit the Nebo-U radar at the Millerovo airfield in Rostov Oblast and published the footage; Militarnyi and Texty (in sources) report that RAM-2X drones were used. The 429th Brigade is a unit of the Unmanned Systems Forces.",
    "fix": {
-    "note": "Drones are hitting the \"Nebo-U\" radar. Attribution (Nov 2026 review): USF - the InformNapalm post of Aug 27 (claim post attached) relays the report that the long-range strike company of the 429th Brigade \"Achilles\" of the USF hit the Nebo-U radar at the Millerovo airfield."
+    "note": "Drones are hitting the \"Nebo-U\" radar. Attribution (Nov 2026 review): USF - the InformNapalm post of Aug 27 (claim post attached) relays the report that the long-range strike company of the 429th Brigade \"Achilles\" of the USF hit the Nebo-U radar at the Millerovo airfield.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29902_v2.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/informnapalm_28500_v1.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/informnapalm_28500_v2.mp4"
+    ]
    },
    "media": [
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29902_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29902_v2.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/informnapalm_28500_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/informnapalm_28500_v2.mp4"
+    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29902_v1.mp4"
    ],
    "sources": [
     "https://t.me/exilenova_plus/29902"
@@ -4395,7 +4543,6 @@
    "note": "Detail (Nov 2026): Exilenova+ (Aug 28, videos attached) posted the numerous explosions and the air defense working in the Engels area in the night; the SBU statement of Aug 28 (card attached) says long-range SBU drones flew about 800 km and hit a Tu-95MS strategic bomber at the Engels airfield, with an ammunition depot and a fuel depot also hit, the second strategic bomber hit by the SBU in recent months after the one of Jul 17. Dnipro Osint (Aug 28, photo attached) shows a satellite image of a Tu-95 with a badly damaged right wing.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29920_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29920_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29921_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29921_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/SBUkr_18479_1.jpg",
@@ -4406,7 +4553,12 @@
     "https://t.me/exilenova_plus/29921",
     "https://t.me/SBUkr/18479",
     "https://t.me/DniproOfficial/8102"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29920_v2.mp4"
+    ]
+   }
   },
   {
    "h": "z38ptq",
@@ -4479,11 +4631,15 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123647_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123681_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30021_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30021_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123647_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123647_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_123681_1.jpg"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30021_v2.mp4"
+    ]
+   }
   },
   {
    "h": "17s2nyg",
@@ -4504,7 +4660,6 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30092_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30092_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30100_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30100_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_8105_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_42072_1.jpg"
    ],
@@ -4513,7 +4668,12 @@
     "https://t.me/exilenova_plus/30100",
     "https://t.me/DniproOfficial/8105",
     "https://t.me/GeneralStaffZSU/42072"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30100_v2.mp4"
+    ]
+   }
   },
   {
    "h": "ptqcm6",
@@ -4528,7 +4688,6 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30092_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30092_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30100_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30100_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_8105_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_42072_1.jpg"
    ],
@@ -4537,7 +4696,12 @@
     "https://t.me/exilenova_plus/30100",
     "https://t.me/DniproOfficial/8105",
     "https://t.me/GeneralStaffZSU/42072"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30100_v2.mp4"
+    ]
+   }
   },
   {
    "h": "n02l3d",
@@ -4552,7 +4716,6 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30092_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30092_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30100_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30100_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30106_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30106_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_8105_1.jpg"
@@ -4562,7 +4725,12 @@
     "https://t.me/exilenova_plus/30100",
     "https://t.me/exilenova_plus/30106",
     "https://t.me/DniproOfficial/8105"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30100_v2.mp4"
+    ]
+   }
   },
   {
    "h": "zpjjuk",
@@ -4920,14 +5088,18 @@
    "note": "Detail (Nov 2026): Exilenova+ (Sep 3, videos attached) posted the morning raid of naval drones on the Sochi port and the vessel NEFRIT hit at the berth, a multipurpose support vessel under the Russian flag; the Navy post of Sep 3 (photo attached) says the Navy hit the vessel in the Sochi port with a naval drone; Falconins (Sep 3, in sources) places the berth of the vessel at the moment of the hit next to the new passenger terminal of the sea port.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30262_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30262_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30268_v1.mp4",
     "https://t.me/ukrainian_navy/22202#flposter=https%3A%2F%2Fraw.githubusercontent.com%2Fholamaamor%2Ffrontlineq-data%2Fmain%2Famb%2Fmedia%2Fukrainian_navy_22202_poster.jpg"
    ],
    "sources": [
     "https://t.me/exilenova_plus/30262",
     "https://t.me/exilenova_plus/30268"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30262_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1yvfni6",
@@ -4989,12 +5161,16 @@
    "note": "Attribution (Nov 2026 N/A review, fifth pass): none found. Exilenova+ (Sep 6, in sources) says two launchers and a Pantsir short-range system were destroyed at the S-300 position in the Sirius settlement near Sochi, while Kiber Boroshno (Sep 4, in sources) calls the position an S-400 and gives its coordinates; Dnipro Osint (Sep 4, in sources) says FP-1 drones hit a number of objects in Sochi, among them the Sirius oil depot and the Adler airport fuel facility; no unit or official claim was found in the General Staff, SBU, SOF and Madyar (USF) posts of Sep 1-Oct 3 that were checked. Stays N/A.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30309_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30309_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30435_1.jpg"
    ],
    "sources": [
     "https://t.me/exilenova_plus/30309"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30309_v2.mp4"
+    ]
+   }
   },
   {
    "h": "60lc7g",
@@ -5007,12 +5183,16 @@
    "note": "Attribution (Nov 2026 N/A review, fifth pass): none found. Exilenova+ (Sep 6, in sources) says two launchers and a Pantsir short-range system of unknown modification were destroyed at the S-300 position in the Sirius settlement near Sochi; no unit or official claim was found in the General Staff, SBU, SOF and Madyar (USF) posts of Sep 1-Oct 3 that were checked. Stays N/A.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30309_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30309_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30435_1.jpg"
    ],
    "sources": [
     "https://t.me/exilenova_plus/30309"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30309_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1puxr40",
@@ -5043,12 +5223,16 @@
    "note": "Attribution (Nov 2026 N/A review, fifth pass): none found. Dnipro Osint (Sep 4, photo attached) says FP-1 drones hit the LUKOIL oil depot in Sochi, with 12 tanks of a total of over 8,400 cubic metres, and gives its coordinates; Exilenova+ (Sep 4, videos attached) posted the video of the attack on the depot with a Pantsir missile launch visible in the frame; no unit or official claim was found in the General Staff, SBU, SOF and Madyar (USF) posts of Sep 1-Oct 3 that were checked. Stays N/A.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30309_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30309_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_8119_1.jpg"
    ],
    "sources": [
     "https://t.me/exilenova_plus/30309"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30309_v2.mp4"
+    ]
+   }
   },
   {
    "h": "zx3w41",
@@ -5249,9 +5433,13 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_124462_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_124462_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_124462_3.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/Falconins_10788_1.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/Falconins_10788_2.jpg"
-   ]
+    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/Falconins_10788_1.jpg"
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/Falconins_10788_2.jpg"
+    ]
+   }
   },
   {
    "h": "cf5ejc",
@@ -5293,14 +5481,16 @@
      "SBU",
      "USF"
     ],
-    "note": "\"Neptune\" missile strike on the frigate \"Admiral Essen\". Fire on the deck superstructure. Attribution (Nov 2026 review): GUR + SBU + USF - the record keeps its GUR attribution for the Neptune strike. The SBU statement of Sep 9 (card attached) credits the Alpha SBU Center jointly with the Defense Forces (USF, Navy, GUR, State Border Guard) for the whole Novorossiysk operation, and the USF commander's September summary of Sep 26 (in sources) lists the Novorossiysk naval base strike of Sep 9 with the 1st Separate Center of the USF, the SBU and GUR; neither assigns units to the individual ship, so SBU and USF are added as co-units and GUR stays primary."
+    "note": "\"Neptune\" missile strike on the frigate \"Admiral Essen\". Fire on the deck superstructure. Attribution (Nov 2026 review): GUR + SBU + USF - the record keeps its GUR attribution for the Neptune strike. The SBU statement of Sep 9 (card attached) credits the Alpha SBU Center jointly with the Defense Forces (USF, Navy, GUR, State Border Guard) for the whole Novorossiysk operation, and the USF commander's September summary of Sep 26 (in sources) lists the Novorossiysk naval base strike of Sep 9 with the 1st Separate Center of the USF, the SBU and GUR; neither assigns units to the individual ship, so SBU and USF are added as co-units and GUR stays primary.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30675_2.jpg"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30545_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30550_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30670_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30675_1.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30675_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30675_3.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/SBUkr_18567_1.jpg"
    ],
@@ -5326,9 +5516,13 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30671_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30675_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30675_2.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30675_3.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/SBUkr_18567_1.jpg"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30675_3.jpg"
+    ]
+   }
   },
   {
    "h": "ph4o9y",
@@ -5347,12 +5541,16 @@
    ],
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30668_1.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30675_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30675_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30675_3.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_124742_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/SBUkr_18567_1.jpg"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30675_1.jpg"
+    ]
+   }
   },
   {
    "h": "1dbrf6b",
@@ -5388,11 +5586,13 @@
     "dropSources": [
      "https://t.me/SBUkr/18567"
     ],
-    "note": "Drones attack a fuel oil terminal. At least one tank was hit. Attribution (Nov 2026 review): SBU - the SBU statement of Sep 9 (card attached) says the Alpha SBU Center, jointly with the Defense Forces (USF, Navy, GUR, State Border Guard), hit fuel oil storage and the Sheskharis terminal infrastructure, with a fire recorded at the mazut terminal. The General Staff statement of the same day (card attached) reports the fire without naming the executor, so the earlier GS attribution is replaced by the SBU claim, and USF and GUR are added as co-units from the joint statement."
+    "note": "Drones attack a fuel oil terminal. At least one tank was hit. Attribution (Nov 2026 review): SBU - the SBU statement of Sep 9 (card attached) says the Alpha SBU Center, jointly with the Defense Forces (USF, Navy, GUR, State Border Guard), hit fuel oil storage and the Sheskharis terminal infrastructure, with a fire recorded at the mazut terminal. The General Staff statement of the same day (card attached) reports the fire without naming the executor, so the earlier GS attribution is replaced by the SBU claim, and USF and GUR are added as co-units from the joint statement.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_124655_v2.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_124655_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_124655_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/DniproOfficial_8132_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/SBUkr_18567_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_42174_1.jpg"
@@ -5409,7 +5609,6 @@
    "note": "Detail (Nov 2026): Exilenova+ (Sep 9, videos attached) posted the attack on the Novy Urengoy condensate preparation plant as it happened, and Zloy Odessit (Sep 9, video attached) posted the strike with the plant's name; Exilenova+ (Sep 10, video and photo attached) relays the SOF report of the two plants. Falconins (Sep 9, in sources) says NASA FIRMS shows heat anomalies at the plant and several fires at the neighbouring Urengoyskaya compressor station, which is not typical for it. The SOF statement of Sep 9 (card attached) says the Deep Strike units of the Special Operations Forces hit the Novy Urengoy and Purovsky plants, more than 3,000 km from the front, the deepest strike of the war so far. The General Staff statement of Sep 9 (card attached) says Defense Forces units hit the plant, with the damage being assessed.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30586_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30586_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/zloyodessit_28309_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30660_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30660_1.jpg",
@@ -5424,6 +5623,11 @@
    ],
    "set": {
     "operation": "Deep Strike"
+   },
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30586_v2.mp4"
+    ]
    }
   },
   {
@@ -5476,14 +5680,16 @@
     "coUnits": [
      "USF"
     ],
-    "note": "Drones attack port infrastructure. Fire on the territory of the facility. Attribution (Nov 2026 review): SOF + USF - the SOF statement of Sep 10 (card attached) says the Special Operations Forces, together with the Defense Forces, hit the oil infrastructure of the Makhachkala port, and the USF commander's September summary of Sep 26 (in sources) lists the Makhachkala port strike of Sep 10 with the 1st Separate Center of the USF and SOF. The General Staff announcement names no executor, so the earlier GS attribution is replaced by the SOF claim, with USF as co-unit."
+    "note": "Drones attack port infrastructure. Fire on the territory of the facility. Attribution (Nov 2026 review): SOF + USF - the SOF statement of Sep 10 (card attached) says the Special Operations Forces, together with the Defense Forces, hit the oil infrastructure of the Makhachkala port, and the USF commander's September summary of Sep 26 (in sources) lists the Makhachkala port strike of Sep 10 with the 1st Separate Center of the USF and SOF. The General Staff announcement names no executor, so the earlier GS attribution is replaced by the SOF claim, with USF as co-unit.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30650_v2.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30626_1.jpg"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30626_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30626_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30650_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30650_v2.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30626_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/ukr_sof_3367_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_42187_1.jpg"
    ]
@@ -5553,12 +5759,14 @@
      "GUR",
      "USF"
     ],
-    "note": "Drones attack the oil refinery. The AVT-6 unit was hit. Attribution (Nov 2026 review): SBU + GUR + USF - the USF commander's September summary of Sep 26 (in sources) lists the Saratov refinery strike of Sep 11 with the 1st Separate Center of the USF, the SBU and GUR. The existing SBU primary and GUR co-unit are kept and USF is added."
+    "note": "Drones attack the oil refinery. The AVT-6 unit was hit. Attribution (Nov 2026 review): SBU + GUR + USF - the USF commander's September summary of Sep 26 (in sources) lists the Saratov refinery strike of Sep 11 with the 1st Separate Center of the USF, the SBU and GUR. The existing SBU primary and GUR co-unit are kept and USF is added.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_124871_v1.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30698_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30699_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_124871_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_124871_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30694_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_42201_1.jpg"
@@ -5601,12 +5809,14 @@
    ],
    "fix": {
     "unit": "NA",
-    "note": "FP-5 \"Flamingo\" missile strike on the \"Volgogradpromproekt\" plant. Part of the main shop was destroyed."
+    "note": "FP-5 \"Flamingo\" missile strike on the \"Volgogradpromproekt\" plant. Part of the main shop was destroyed.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30711_v1.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30709_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30709_v2.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30711_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_124914_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30784_1.jpg"
    ],
@@ -5625,7 +5835,6 @@
    "note": "Detail (Nov 2026): Exilenova+ (Sep 11, videos attached) posted the chemical plant after the attack and the moment of the strike; Kiber Boroshno (Sep 11, videos attached) says, by triangulation, that an An-196 Liutyi drone hit the chemical water treatment shop. The USF commander's September summary of Sep 26 (in sources) lists the Azot strike of Sep 11 with the 1st Separate Center of the USF and GUR.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30785_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30785_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30777_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/kiber_boroshno_13488_v1.mp4"
    ],
@@ -5633,7 +5842,12 @@
     "https://t.me/exilenova_plus/30785",
     "https://t.me/exilenova_plus/30777",
     "https://t.me/kiber_boroshno/13488"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30785_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1chutl5",
@@ -5662,14 +5876,18 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30889_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30889_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30957_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30957_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30889_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30889_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/SBUkr_18598_1.jpg"
    ],
    "sources": [
     "https://t.me/exilenova_plus/30957"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30957_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1o2ro5a",
@@ -5684,7 +5902,6 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30838_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30838_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30820_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30820_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30993_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/ukr_sof_3375_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_42209_1.jpg"
@@ -5693,7 +5910,12 @@
     "https://t.me/exilenova_plus/30838",
     "https://t.me/exilenova_plus/30820",
     "https://t.me/GeneralStaffZSU/42209"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_30820_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1doh7oj",
@@ -5857,9 +6079,13 @@
     "https://t.me/robert_magyar/2829"
    ],
    "media": [
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/informnapalm_28661_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/informnapalm_28661_v2.mp4"
-   ]
+    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/informnapalm_28661_v1.mp4"
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/informnapalm_28661_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1qc0e40",
@@ -6068,15 +6294,19 @@
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31200_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31200_v2.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_125697_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_125697_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_125697_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_125697_2.jpg"
    ],
    "sources": [
     "https://t.me/exilenova_plus/31200",
     "https://t.me/astrapress/125697"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_125697_v1.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_125697_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1quy80k",
@@ -6098,12 +6328,14 @@
    ],
    "fix": {
     "unit": "GS",
-    "note": "Drones attack the logistics complex \"Sovremennye Skladskie Tekhnologii\". As a result of the attack, the complex was completely destroyed. Attribution (Nov 2026 review): GS - Zelensky's statement of Sep 20 (relayed by Astra, in sources) says Ukrainian long-range assets hit one of the key oil enterprises of Russia and a logistics facility in the Moscow region in the night of Sep 20. Astra reads the second as the Sofyino warehouse complex, so the match is by place and date. Fire Point, the maker of the FP-1, said its FP-1 drones destroyed the warehouse complex (NV, in sources), and Dnipro Osint says Defense Forces units attacked it; no unit or General Staff statement names this site (the General Staff weekly summary of Sep 21 does not list it), so it is attributed to GS as an operation of Defense Forces units. Confidence: medium."
+    "note": "Drones attack the logistics complex \"Sovremennye Skladskie Tekhnologii\". As a result of the attack, the complex was completely destroyed. Attribution (Nov 2026 review): GS - Zelensky's statement of Sep 20 (relayed by Astra, in sources) says Ukrainian long-range assets hit one of the key oil enterprises of Russia and a logistics facility in the Moscow region in the night of Sep 20. Astra reads the second as the Sofyino warehouse complex, so the match is by place and date. Fire Point, the maker of the FP-1, said its FP-1 drones destroyed the warehouse complex (NV, in sources), and Dnipro Osint says Defense Forces units attacked it; no unit or General Staff statement names this site (the General Staff weekly summary of Sep 21 does not list it), so it is attributed to GS as an operation of Defense Forces units. Confidence: medium.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31189_v1.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31182_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31182_v2.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31189_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31311_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_125683_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_125683_2.jpg",
@@ -6236,7 +6468,10 @@
      "USF",
      "GUR"
     ],
-    "note": "Drones attack the oil refinery. Three tanks were destroyed, and a pumping station and pipelines were hit. Attribution (Nov 2026 review): SOF + USF + GUR - the SOF statement of Sep 22 (card attached) says the SOF Deep Strike units hit the Kuibyshev refinery together with the USF and GUR, and the USF commander's September summary of Sep 26 (in sources) lists the Kuibyshev refinery strike of Sep 22 with the 1st Separate Center of the USF, SOF and GUR. The General Staff statement of the same day announces the strike as an operation of Defense Forces units without naming the executor, so the earlier GS attribution is replaced by the named SOF claim."
+    "note": "Drones attack the oil refinery. Three tanks were destroyed, and a pumping station and pipelines were hit. Attribution (Nov 2026 review): SOF + USF + GUR - the SOF statement of Sep 22 (card attached) says the SOF Deep Strike units hit the Kuibyshev refinery together with the USF and GUR, and the USF commander's September summary of Sep 26 (in sources) lists the Kuibyshev refinery strike of Sep 22 with the 1st Separate Center of the USF, SOF and GUR. The General Staff statement of the same day announces the strike as an operation of Defense Forces units without naming the executor, so the earlier GS attribution is replaced by the named SOF claim.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_125904_1.jpg"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_125904_v1.mp4",
@@ -6245,7 +6480,6 @@
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31456_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31422_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31422_2.jpg",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_125904_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_125904_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31456_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/absolutely_reliable_125_1.jpg",
@@ -6357,9 +6591,7 @@
    "note": "Detail (Nov 2026): Exilenova+ (Sep 25, videos and photo attached) says Defense Forces drones attacked the Novoshakhtinsk refinery, and Astra (Sep 25, videos attached) relays Zelensky's statement of strikes on enterprises in Ulyanovsk, Perm and Novoshakhtinsk. The General Staff statement of Sep 25 (card attached) says Defense Forces units hit the refinery, with a fire on the site, and also the 64L6 Gamma-S1 and 39N6 Kasta-2E2 radars in the Novoshakhtinsk area.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31641_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31641_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_126292_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_126292_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31629_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_42368_1.jpg"
    ],
@@ -6367,7 +6599,13 @@
     "https://t.me/astrapress/126292",
     "https://t.me/exilenova_plus/31629",
     "https://t.me/GeneralStaffZSU/42368"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31641_v2.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_126292_v2.mp4"
+    ]
+   }
   },
   {
    "h": "9k6bkx",
@@ -6494,7 +6732,6 @@
    "note": "Detail (Nov 2026): Exilenova+ (Sep 26, videos attached) says reactive drones or cruise missiles were used on Azov in the night and posted the work of the air defence, and Zloy Odessit (Sep 26, video attached) posted the strike on the plant; Absolutely Reliable (Sep 27, photo attached) says satellite images show hits on at least five production shops (six buildings). The General Staff statement of Sep 26 (card attached) says Defense Forces units hit the plant, with a fire in the foundry and damage in five production buildings; the SBU statement of the same day (card attached) says the Alpha SBU Center, together with the Navy, hit the plant, with Neptune cruise missiles and Ruta, Palianytsia and Bars jet drone-missiles used, and that rail tank cars with fuel were also hit in Azov.",
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31683_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/zloyodessit_28431_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31685_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/absolutely_reliable_133_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/absolutely_reliable_133_2.jpg",
@@ -6510,6 +6747,11 @@
    ],
    "set": {
     "operation": "Deep Strike"
+   },
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/zloyodessit_28431_v1.mp4"
+    ]
    }
   },
   {
@@ -6547,7 +6789,6 @@
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_126549_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_126591_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_126591_v2.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_126549_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_126549_2.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/SBUkr_18690_1.jpg"
@@ -6556,7 +6797,12 @@
     "https://t.me/astrapress/126549",
     "https://t.me/astrapress/126591",
     "https://t.me/SBUkr/18690"
-   ]
+   ],
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_126591_v2.mp4"
+    ]
+   }
   },
   {
    "h": "1ep77k6",
@@ -6615,11 +6861,13 @@
     "coUnits": [
      "GUR"
     ],
-    "note": "Drones hit the \"Lukoil-Volgogradneftepererabotka\" oil refinery*. Fire on the territory of the enterprise. * The exact point of impact has not been identified. Detail (Nov 2026): Exilenova+ (Oct 2, videos attached) posted clips of explosions that were heard for a long time in the city and in the industrial zone of the refinery; the General Staff statement of Oct 2 (card attached) says Defense Forces units hit the Lukoil refinery in Volgograd, with explosions and a fire on the site; the SBU post of Oct 2 (card attached) says the refinery was hit together with the GUR, and that NASA FIRMS recorded fire seats near the delayed coking unit and the ELOU-AVT-1 and ELOU-AVT-5 units, which are key capacities of the plant. Attribution (Nov 2026 review): SBU - the SBU post names the SBU together with the GUR as the executing side for the Volgograd refinery (for the Samara facilities the same post names the SBU Alpha center with the USF, SOF and GUR); GUR is listed as a co-unit. It replaces the earlier GS attribution, which only reflected the General Staff summary where the executing unit was not named."
+    "note": "Drones hit the \"Lukoil-Volgogradneftepererabotka\" oil refinery*. Fire on the territory of the enterprise. * The exact point of impact has not been identified. Detail (Nov 2026): Exilenova+ (Oct 2, videos attached) posted clips of explosions that were heard for a long time in the city and in the industrial zone of the refinery; the General Staff statement of Oct 2 (card attached) says Defense Forces units hit the Lukoil refinery in Volgograd, with explosions and a fire on the site; the SBU post of Oct 2 (card attached) says the refinery was hit together with the GUR, and that NASA FIRMS recorded fire seats near the delayed coking unit and the ELOU-AVT-1 and ELOU-AVT-5 units, which are key capacities of the plant. Attribution (Nov 2026 review): SBU - the SBU post names the SBU together with the GUR as the executing side for the Volgograd refinery (for the Samara facilities the same post names the SBU Alpha center with the USF, SOF and GUR); GUR is listed as a co-unit. It replaces the earlier GS attribution, which only reflected the General Staff summary where the executing unit was not named.",
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31831_v1.mp4"
+    ]
    },
    "media": [
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31830_v1.mp4",
-    "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_31831_v1.mp4",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/sbukr_18730_1.jpg",
     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/GeneralStaffZSU_42444_1.jpg"
    ],
@@ -6706,6 +6954,366 @@
     "https://t.me/exilenova_plus/32038",
     "https://t.me/exilenova_plus/32045"
    ]
+  },
+  {
+   "h": "12gaj7l",
+   "name": "100th GRAU ammunition warehouse hit",
+   "date": "2026-01-06",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_15433_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "1tjomfb",
+   "name": "Drone attack on refinery in Ilsky",
+   "date": "2026-01-01",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_100968_v2.mp4",
+     "https://video.twimg.com/amplify_video/2006497559842275328/vid/avc1/352x640/XahS4X4SviqfTOJ-.mp4?tag=21"
+    ]
+   }
+  },
+  {
+   "h": "15lkjpv",
+   "name": "Drone attack on Tatneft tank farm in Almetyevsk",
+   "date": "2026-01-01",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_15232_v2.mp4",
+     "https://video.twimg.com/amplify_video/2006625554468925440/vid/avc1/720x1280/bRZyxETJNXSP4C1b.mp4?tag=21"
+    ]
+   }
+  },
+  {
+   "h": "v2eczt",
+   "name": "Drone attack and fire at Energiya plant in Yelets",
+   "date": "2026-01-04",
+   "fix": {
+    "dropMedia": [
+     "https://video.twimg.com/amplify_video/2007910892260769792/vid/avc1/464x848/q-wGcxulZoBfuF-9.mp4?tag=21"
+    ]
+   }
+  },
+  {
+   "h": "wzz78j",
+   "name": "Drone attack on oil depot in Stary Oskol",
+   "date": "2026-01-06",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_15431_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "sqkavc",
+   "name": "Drone attack on Gerkon Plyus oil depot",
+   "date": "2026-01-06",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_15409_v2.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_101332_v1.mp4",
+     "https://video.twimg.com/ext_tw_video/2008570217102725121/pu/vid/avc1/352x640/XvZksMcm4D4vs8Bo.mp4?tag=19"
+    ]
+   }
+  },
+  {
+   "h": "lzcodw",
+   "name": "Drone attack and fire at Biosintez plant in Penza",
+   "date": "2026-01-06",
+   "fix": {
+    "dropMedia": [
+     "https://video.twimg.com/amplify_video/2008325775070818304/vid/avc1/720x1280/rv8Xeix_K93QKewc.mp4?tag=21",
+     "https://video.twimg.com/amplify_video/2008325775062429697/vid/avc1/400x400/jsEVNqEx6xJzxsEL.mp4?tag=21",
+     "https://video.twimg.com/amplify_video/2008320301780652032/vid/avc1/1080x1440/31AdoRscFIeKkEao.mp4?tag=21"
+    ]
+   }
+  },
+  {
+   "h": "1mpmzkj",
+   "name": "Fire at ODK-Salyut plant in Moscow",
+   "date": "2026-01-07",
+   "fix": {
+    "dropMedia": [
+     "https://video.twimg.com/ext_tw_video/2008980619536064512/pu/vid/avc1/368x384/S2Zl4o9EBDEYlMbb.mp4?tag=12",
+     "https://video.twimg.com/amplify_video/2008965346426839040/vid/avc1/720x1280/UPTp9iRzGZKfpMXf.mp4?tag=21"
+    ]
+   }
+  },
+  {
+   "h": "c5wxkk",
+   "name": "SSO drones attack LSP-1 platform at Filanovsky field",
+   "date": "2026-01-11",
+   "fix": {
+    "dropMedia": [
+     "https://video.twimg.com/amplify_video/2010357574407688192/vid/avc1/640x360/ltsxBf7ifDwfnbvF.mp4?tag=21"
+    ]
+   }
+  },
+  {
+   "h": "1b5x62y",
+   "name": "Drone attack on Novocherkassk district power plant",
+   "date": "2026-01-12",
+   "fix": {
+    "dropMedia": [
+     "https://video.twimg.com/amplify_video/2010629445644668928/vid/avc1/640x640/PWvD7xDD3CY8b1CL.mp4?tag=21"
+    ]
+   }
+  },
+  {
+   "h": "74wvm1",
+   "name": "Drone attack and fire at Oryol CHP plant",
+   "date": "2026-01-12",
+   "fix": {
+    "dropMedia": [
+     "https://video.twimg.com/amplify_video/2010791209527083008/vid/avc1/400x400/fxgvlCqEQrSXOq-U.mp4?tag=21"
+    ]
+   }
+  },
+  {
+   "h": "ujaz5",
+   "name": "Neptune missile strike on Atlant Aero plant in Taganrog",
+   "date": "2026-01-13",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_15573_v2.mp4",
+     "https://video.twimg.com/amplify_video/2011038657373728768/vid/avc1/704x1280/FVxvgwsr76-JjV4Z.mp4?tag=21"
+    ]
+   }
+  },
+  {
+   "h": "vhu83o",
+   "name": "Drone attack on Nevinnomyssky Azot plant",
+   "date": "2026-01-14",
+   "fix": {
+    "dropMedia": [
+     "https://video.twimg.com/ext_tw_video/2011539164735352832/pu/vid/avc1/816x848/51nYyMBqQWWp4CBk.mp4?tag=19"
+    ]
+   }
+  },
+  {
+   "h": "31go62",
+   "name": "Atesh partisans burn substation transformer in Bolshoye Polpino",
+   "date": "2026-01-18",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/atesh_ua_9130_2.jpg"
+    ]
+   }
+  },
+  {
+   "h": "17hzrn",
+   "name": "Atesh partisans burn railway relay cabinet in Yakovlevsky",
+   "date": "2026-01-21",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/atesh_ua_9155_1.jpg",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/atesh_ua_9155_2.jpg"
+    ]
+   }
+  },
+  {
+   "h": "1dfze9u",
+   "name": "HIMARS strike on Belgorod substation, nine municipalities lose power",
+   "date": "2026-02-03",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_16109_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "aply0q",
+   "name": "HIMARS strike on Frunzenskaya substation in Dragunskoye",
+   "date": "2026-02-03",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_16109_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "11aiso6",
+   "name": "Missile strike on Michurinskaya CHP plant, Belgorod",
+   "date": "2026-02-18",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_16513_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "1wceqiz",
+   "name": "Kaleykino oil pumping station hit in Tatarstan",
+   "date": "2026-02-23",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_16679_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "qthkfn",
+   "name": "Drones attack Dorogobuzh chemical plant, chain of explosions",
+   "date": "2026-02-25",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_16766_1.jpg"
+    ]
+   }
+  },
+  {
+   "h": "1afjx49",
+   "name": "Drone attack on Sheskharis oil terminal in Novorossiysk",
+   "date": "2026-04-06",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_18501_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "1s60xi3",
+   "name": "Drones strike Tinguta oil pumping station in Volgograd Oblast",
+   "date": "2026-04-10",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_18656_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "e1c1et",
+   "name": "Fire in workshop at Gagarin aircraft plant in Komsomolsk-on-Amur",
+   "date": "2026-04-11",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/rospartizan_3493_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "lgt7ou",
+   "name": "Explosion at gunpowder plant in Kazan, one killed",
+   "date": "2026-04-14",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_109746_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "1umrrng",
+   "name": "Drones attack Tuapse refinery, at least four tanks burning",
+   "date": "2026-04-28",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_19528_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "agjwqx",
+   "name": "Drones hit two explosives workshops at Sverdlov plant in Dzerzhinsk",
+   "date": "2026-04-30",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_111171_v1.mp4"
+    ]
+   }
+  },
+  {
+   "h": "1j17n2s",
+   "name": "Flamingo strike on VNIIR-Progress institute in Cheboksary",
+   "date": "2026-05-05",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_20136_1.jpg"
+    ]
+   }
+  },
+  {
+   "h": "15jpb2e",
+   "name": "Drones hit AVT-3 unit at Yaroslavl refinery",
+   "date": "2026-05-08",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_20293_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "25mli0",
+   "name": "Drone attack on Progress plant in Michurinsk",
+   "date": "2026-06-03",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_114546_v1.mp4"
+    ]
+   }
+  },
+  {
+   "h": "17j1xfw",
+   "name": "Drone hits UAV center hangar at Prostasovo airfield",
+   "date": "2026-06-08",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/dosye_shpiona_775_v1.mp4"
+    ]
+   }
+  },
+  {
+   "h": "19tq09j",
+   "name": "Chernaya Iskra partisans disable Valdai-Pskov-Riga gas pipeline",
+   "date": "2026-06-08",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/chernayaiskra2_351_v1.mp4"
+    ]
+   }
+  },
+  {
+   "h": "6evvx3",
+   "name": "Flamingo missile strike on the Titan-Barrikady plant in Volgograd",
+   "date": "2026-06-27",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/informnapalm_27957_v1.mp4"
+    ]
+   }
+  },
+  {
+   "h": "1anwy4l",
+   "name": "Atesh partisans burn a railway relay cabinet in Novomoskovsk",
+   "date": "2026-06-29",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/atesh_ua_10550_2.jpg"
+    ]
+   }
+  },
+  {
+   "h": "newfq3",
+   "name": "Drone attack on Gazprom neftekhim Salavat refinery, ELOU-AVT-4 unit on fire",
+   "date": "2026-08-13",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_121956_v2.mp4"
+    ]
+   }
+  },
+  {
+   "h": "1v85dem",
+   "name": "Drone attack on TANECO refinery in Nizhnekamsk, fire on site",
+   "date": "2026-08-20",
+   "fix": {
+    "dropMedia": [
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/exilenova_plus_29268_v2.mp4",
+     "https://raw.githubusercontent.com/holamaamor/frontlineq-data/main/amb/media/astrapress_122636_v1.mp4"
+    ]
+   }
   }
  ]
 }

@@ -16,3 +16,8 @@ Records are enriched through `ambargo.json` (overlay applied by the site at load
    LSR videos are too big for Telegram's public preview: record `https://t.me/<ch>/<id>#flposter=<url-encoded raw poster>` (poster card "WATCH ON TELEGRAM").
    Records that already have media are left alone. Never attach a post that does not describe the record (check text + date).
 5. Delete nothing in `amb/media/`; verify every URL answers 200 after pushing.
+6. No double media: before pushing run `python3 tools/amb_dupes.py --ext --sheet /tmp/dupes.jpg` and look at the sheet.
+   The same clip reaches a record several ways (Telegram's page repeats a video's src → `_v1`/`_v2` of one post, the same clip
+   reposted by Exilenova+/ASTRA/InformNapalm, an X video the record already had, a photo that is a still of the video).
+   Keep the first copy; remove the others from the record's media and list them in that record's `fix.dropMedia` in ambargo.json
+   (editor devices that hold their own copy of the list drop them too). Clean-up of Dec 15 2026: 135 copies in 109 records.

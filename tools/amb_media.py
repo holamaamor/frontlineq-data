@@ -8,7 +8,7 @@ Input tools/amb_jobs.json:
 Output: amb/media/<channel>_<id>_<n>.jpg|mp4 (photos <=1280 px JPEG; videos <=~8 MB), amb/result.json (post text, date, media files)
 Only public posts shown by Telegram's own web preview are read. Polite: honest User-Agent, ~1 request/second.
 """
-import html, io, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+import hashlib, html, io, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from PIL import Image
 
 UA = 'FrontlinesAmbargoMedia/1.0 (personal non-commercial OSINT map; polite, ~1 req/s; contact via github.com/holamaamor)'
@@ -50,6 +50,14 @@ def strip(s):
     s = re.sub(r'<[^>]+>', '', s)
     return re.sub(r'[ \t]+', ' ', html.unescape(s)).strip()
 
+def uniq(xs):
+    """Same link listed twice by Telegram's page (it repeats a video's src) -> keep one, in order."""
+    seen = set(); out = []
+    for x in xs:
+        k = x.split('?')[0]
+        if k not in seen: seen.add(k); out.append(x)
+    return out
+
 def parse_blocks(page):
     """Split a Telegram widget page into messages."""
     out = []
@@ -60,8 +68,8 @@ def parse_blocks(page):
         post = m.group(1)
         d = re.search(r'<time[^>]*datetime="([^"]+)"', b)
         txt = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', b, re.S)
-        photos = [html.unescape(x) for x in re.findall(r'tgme_widget_message_photo_wrap[^>]*background-image:url\(\'([^\']+)\'\)', b)]
-        vids = [html.unescape(x) for x in re.findall(r'<video[^>]*\ssrc="([^"]+)"', b)]
+        photos = uniq([html.unescape(x) for x in re.findall(r'tgme_widget_message_photo_wrap[^>]*background-image:url\(\'([^\']+)\'\)', b)])
+        vids = uniq([html.unescape(x) for x in re.findall(r'<video[^>]*\ssrc="([^"]+)"', b)])
         thumbs = [html.unescape(x) for x in re.findall(r'tgme_widget_message_(?:video|roundvideo)_thumb[^>]*background-image:url\(\'([^\']+)\'\)', b)]
         prev = [html.unescape(x) for x in re.findall(r'link_preview_(?:image|right_image)[^>]*background-image:url\(\'([^\']+)\'\)', b)]
         out.append({'post': post, 'date': d.group(1) if d else '', 'text': strip(txt.group(1)) if txt else '',
@@ -122,12 +130,17 @@ def do_get(url):
     x = embed(ch, pid)
     if not x: res['err'] = 'embed page not readable'; return res
     res.update({'date': x['date'], 'text': x['text'][:1200], 'ok': True, 'files': [], 'poster': None, 'big_video': False})
+    seen = set()
+    def keep(r):                           # the same file twice (byte-identical) is kept once
+        if not r: return
+        h = hashlib.sha1(open(r['file'], 'rb').read()).hexdigest()
+        if h in seen:
+            log('  - duplicate file dropped', r['file']); os.remove(r['file']); return
+        seen.add(h); res['files'].append(r)
     for i, u in enumerate(x['photos'][:6]):
-        r = save_photo(u, '%s_%s_%d' % (ch, pid, i + 1))
-        if r: res['files'].append(r)
+        keep(save_photo(u, '%s_%s_%d' % (ch, pid, i + 1)))
     for i, u in enumerate(x['videos'][:2]):
-        r = save_video(u, '%s_%s_v%d' % (ch, pid, i + 1))
-        if r: res['files'].append(r)
+        keep(save_video(u, '%s_%s_v%d' % (ch, pid, i + 1)))
     if x['has_video'] and not any(f['kind'] == 'video' for f in res['files']):
         res['big_video'] = True            # Telegram does not give the file out: keep a poster picture
         th = (x['thumbs'] or x['preview'] or [None])[0]
