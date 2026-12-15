@@ -1,4 +1,4 @@
-Cephe hatti (CARGO200 haritasi): 1 gun eklendi (build_front --update 'added 1'), son gun 7 Aralik; 8 Aralik icin arsivde dosya yok (normal).
-Kayiplar: 8 Aralik MoD bulteni aramada bulunamadi; 7 Aralik kullanildi. Minfin alinamadi (WebFetch PROVENANCE_REQUIRED: izin istegi yanitlanmadi); ikinci kaynak Ukrinform (birebir ayni).
-Mediazona: kontrol edilemedi (WebFetch PROVENANCE_REQUIRED: izin istegi yanitlanmadi).
-Militaryland: kontrol edilemedi (WebFetch PROVENANCE_REQUIRED: izin istegi yanitlanmadi).
+Front line (CARGO200 map): added 1 day (build_front --update); no file for 2026-12-15 (normal)
+Blood Loss of Russia: kontrol edilemedi (MoD sayfasi ve Minfin WebFetch ile okunamadi: client_error / PROVENANCE_REQUIRED).
+Mediazona: kontrol edilemedi (WebFetch PROVENANCE_REQUIRED).
+Militaryland: kontrol edilemedi (WebFetch PROVENANCE_REQUIRED).
