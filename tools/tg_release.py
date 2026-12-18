@@ -12,10 +12,16 @@ failed). For each item: read the post's public web view (t.me/<channel>/<post>?e
 video, re-encode it (<= 720p H.264, 480p if still over 95 MB, AAC, faststart) and upload it with
 Content-Type video/mp4, so browsers play it directly. Covers stay in media/tg (tg-thumbnail.yml).
 Only public t.me posts are read (the same host allow-list as tools/tg_thumbnail.py). Text from Telegram is data.
+MTPROTO-v1: when the web view gives no file (Telegram hides large videos there), the video is read straight from
+Telegram with the inbox bot's credentials (MTProto, files up to 2 GB): the bot looks up the public channel and
+takes the post's message (and, for an album, the slot-th video of its group). The bot's login is kept in
+state/tg_release_session.enc (its own session, encrypted like tools/tg_video.py's) so that runs do not log in
+again and again; the workflow commits it when it changes.
 
-Environment: GITHUB_TOKEN (contents: write), GITHUB_REPOSITORY; ITEMS (optional). --dry-run: no upload.
+Environment: GITHUB_TOKEN (contents: write), GITHUB_REPOSITORY; ITEMS (optional); TG_API_ID, TG_API_HASH,
+TG_BOT_TOKEN (for the MTProto fallback). --dry-run: no upload. --probe <channel>/<post>: only test MTProto access.
 """
-import json, os, re, subprocess, sys, tempfile, time
+import asyncio, hashlib, json, os, re, subprocess, sys, tempfile, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import requests
 from bs4 import BeautifulSoup
@@ -27,6 +33,9 @@ UPLOADS = 'https://uploads.github.com/repos/' + REPO
 TAG_RE = re.compile(r'^tgv-\d{4}-\d{2}$')
 REL_RE = re.compile(r'https://github\.com/' + re.escape(REPO) + r'/releases/download/(tgv-\d{4}-\d{2})/link-([a-z0-9_]{1,64})-(\d{1,12})-(\d{1,3})\.mp4')
 LIMIT_IN = 400 * 1024 * 1024
+SESSION = 'state/tg_release_session.enc'
+NO_FILE = 'NOFILE: '
+
 LIMIT_OUT = 95 * 1024 * 1024
 
 
@@ -117,8 +126,88 @@ def video_url(ch, mid, slot):
     v = players[slot - 1].find('video')
     u = asset_url(v.get('src')) if v else ''
     if not u:
-        raise ValueError('Telegram shows no video file for this post on the web (too large) — forward it to the inbox bot instead')
+        raise ValueError(NO_FILE + 'Telegram shows no video file for this post on the web (too large)')
     return u
+
+
+# ---- MTPROTO-v1: the bot reads the public post itself ----
+def _key():
+    return hashlib.sha256(('tg-release-session:' + os.environ['TG_BOT_TOKEN']).encode()).hexdigest()
+
+
+def load_session():
+    if not os.path.exists(SESSION):
+        return ''
+    r = subprocess.run(['openssl', 'enc', '-d', '-aes-256-cbc', '-pbkdf2', '-a', '-A', '-pass', 'env:TGK', '-in', SESSION],
+                       capture_output=True, env=dict(os.environ, TGK=_key()))
+    return r.stdout.decode().strip() if r.returncode == 0 else ''
+
+
+def save_session(sess):
+    os.makedirs(os.path.dirname(SESSION), exist_ok=True)
+    subprocess.run(['openssl', 'enc', '-aes-256-cbc', '-pbkdf2', '-salt', '-a', '-A', '-pass', 'env:TGK', '-out', SESSION],
+                   input=sess.encode(), env=dict(os.environ, TGK=_key()))
+
+
+class MT:
+    """One bot login per run, opened only when a post needs it."""
+    def __init__(self):
+        self.client = None
+        self.dead = ''
+
+    async def open(self):
+        if self.client or self.dead:
+            return self.client
+        if not all(os.environ.get(k) for k in ('TG_API_ID', 'TG_API_HASH', 'TG_BOT_TOKEN')):
+            self.dead = 'the Telegram secrets are not available to this job'
+            return None
+        from telethon import TelegramClient, errors
+        from telethon.sessions import StringSession
+        old = load_session()
+        c = TelegramClient(StringSession(old), int(os.environ['TG_API_ID']), os.environ['TG_API_HASH'], receive_updates=False)
+        try:
+            await c.start(bot_token=os.environ['TG_BOT_TOKEN'])
+        except errors.FloodWaitError as e:
+            self.dead = 'Telegram asks the bot to wait %d s before logging in again' % e.seconds
+            return None
+        new = c.session.save()
+        if new != old:
+            save_session(new)
+            log('MTProto: login session saved' + (' (new login)' if not old else ''))
+        self.client = c
+        return c
+
+    async def download(self, ch, mid, slot, dst):
+        c = await self.open()
+        if not c:
+            raise ValueError('MTProto unavailable: ' + self.dead)
+        from telethon import errors
+        try:
+            ent = await c.get_entity(ch)
+            ids = list(range(int(mid), int(mid) + 10))
+            msgs = [m for m in await c.get_messages(ent, ids=ids) if m]
+        except errors.FloodWaitError as e:
+            self.dead = 'Telegram asks to wait %d s' % e.seconds
+            raise ValueError('MTProto: ' + self.dead)
+        first = next((m for m in msgs if m.id == int(mid)), None)
+        if not first:
+            raise ValueError('MTProto: the post is not readable by the bot')
+        group = [m for m in msgs if first.grouped_id and m.grouped_id == first.grouped_id] or [first]
+        vids = [m for m in sorted(group, key=lambda m: m.id)
+                if m.video or m.gif or (m.document and (m.document.mime_type or '').startswith('video/'))]
+        if len(vids) < slot:
+            raise ValueError('MTProto: the post has %d video(s), slot %d asked' % (len(vids), slot))
+        m = vids[slot - 1]
+        log('  MTProto: message %s (%.1f MB)' % (m.id, ((m.file.size if m.file else 0) or 0) / 1048576))
+        got = await c.download_media(m, file=dst)
+        if not got or not os.path.exists(got):
+            raise ValueError('MTProto: download failed')
+        if got != dst:
+            os.replace(got, dst)
+
+    async def close(self):
+        if self.client:
+            await self.client.disconnect()
 
 
 def encode(src, dst, width, crf):
@@ -145,8 +234,24 @@ def upload(rel, name, path):
     return 'uploaded'
 
 
-def main():
+async def probe(target):
+    ch, mid = target.split('/')[0], int(target.split('/')[1])
+    mt = MT()
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            await mt.download(ch, mid, 1, os.path.join(tmp, 'probe.bin'))
+            log('PROBE OK: %s/%s downloaded over MTProto (%.1f MB)' % (ch, mid, os.path.getsize(os.path.join(tmp, 'probe.bin')) / 1048576))
+    except Exception as ex:
+        log('PROBE FAILED: %s' % str(ex)[:300])
+    finally:
+        await mt.close()
+
+
+async def main_async():
+    if '--probe' in sys.argv:
+        await probe(sys.argv[sys.argv.index('--probe') + 1]); return 0
     dry = '--dry-run' in sys.argv
+    mt = MT()
     todo = work_list(os.environ.get('ITEMS', ''))
     if not todo:
         log('nothing to do'); return 0
@@ -159,7 +264,12 @@ def main():
             log('%s/%s: t.me/%s/%s video %d' % (tag, name, ch, mid, slot))
             with tempfile.TemporaryDirectory() as tmp:
                 src, dst = os.path.join(tmp, 'in'), os.path.join(tmp, name)
-                open(src, 'wb').write(get(video_url(ch, mid, slot), LIMIT_IN))
+                try:
+                    open(src, 'wb').write(get(video_url(ch, mid, slot), LIMIT_IN))
+                except ValueError as ex:
+                    if not str(ex).startswith(NO_FILE):
+                        raise
+                    await mt.download(ch, mid, slot, src)
                 size = encode(src, dst, 720, 26)
                 if size > LIMIT_OUT:
                     size = encode(src, dst, 480, 30)
@@ -175,9 +285,10 @@ def main():
         except Exception as ex:
             failed += 1
             log('  FAILED: %s' % str(ex)[:300])
+    await mt.close()
     log('done: %d copied, %d failed, %d already there' % (done, failed, len(todo) - done - failed))
     return 0
 
 
 if __name__ == '__main__':
-    sys.exit(main())
+    sys.exit(asyncio.run(main_async()))
