@@ -39,7 +39,14 @@ def num(v):
 
 
 def norm(u):
-    u = (u or '').strip().lower()
+    raw = (u or '').strip()
+    m = re.search(r'(?:youtube\.com/(?:watch\?(?:[^#]*&)?v=|shorts/|live/|embed/)|youtu\.be/)([\w-]{6,})', raw, re.I)
+    if m:
+        return 'yt:' + m.group(1).lower()
+    m = re.search(r'facebook\.com/(?:watch/?\?(?:[^#]*&)?v=|[^?#]*/videos/(?:[^/?#]+/)?|reel/)(\d+)', raw, re.I)
+    if m:
+        return 'fb:' + m.group(1)
+    u = raw.lower()
     u = re.sub(r'^https?://', '', u).replace('www.', '').replace('mobile.', '').replace('twitter.com', 'x.com')
     m = re.match(r'x\.com/[^/]+/status/(\d+)', u)
     if m:
