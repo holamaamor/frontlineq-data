@@ -5,6 +5,7 @@ own data service answers plain HTTPS requests.
 
 Usage (repo root):
   python3 -I tools/gc_fetch.py /tmp/geo_new.json [--days 10] [--from YYYY-MM-DD] [--to YYYY-MM-DD] [--workers 3]
+  python3 -I tools/gc_fetch.py /tmp/geo_new.json --refresh    # re-read every stored GeoConfirmed entry (new fields)
   python3 -I tools/geo_store.py /tmp/geo_new.json
 Then commit geo/found.json and geo/gc_seen.json.
 
@@ -103,6 +104,7 @@ def entry(r):
         'coords_text': '' if lat is None else '%s, %s' % (lat, lon), 'plus': plus,
         'geolocator': handle, 'links': (t_me + others)[:8] + [page], 'side': 'ua',
         'desc': (r.get('description') or '').strip(),
+        'src': src[:5],
     }
 
 
@@ -140,6 +142,8 @@ def main():
                     ids.append((d, p['id']))
     ids.sort()
     todo = [i for d, i in ids if i not in seen and i not in stored]
+    if '--refresh' in a:
+        todo = sorted(x for x in stored if x and UUID.match(x))
     workers = max(1, min(4, int(a[a.index('--workers') + 1]) if '--workers' in a else 3))
 
     def one(i):

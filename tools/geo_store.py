@@ -6,7 +6,8 @@ Usage (repo root):  python3 tools/geo_store.py /tmp/geo_new.json [--report-date 
 Input: a JSON list, one object per geolocation:
   {"url": "https://x.com/<handle>/status/<id>", "date": "YYYY-MM-DD", "time": "", "unit": "", "unit_tr": "",
    "place": "", "oblast": "", "lat": 48.1 | null, "lon": 37.2 | null, "coords_text": "", "plus": "",
-   "geolocator": "", "links": ["…"], "side": "ua" | "unclear", "desc": "", "gc": "<GeoConfirmed placemark id>"}
+   "geolocator": "", "links": ["…"], "side": "ua" | "unclear", "desc": "", "gc": "<GeoConfirmed placemark id>",
+   "src": ["<the footage's own post: GeoConfirmed's original source, e.g. a t.me link>"]}
 Only what a post says goes in: nothing is computed except a full Plus Code (e.g. 8GXJ9GQX+2Q) turned into
 coordinates. An entry already stored (same post, or sharing a link) is merged; entries older than 60 days go.
 GeoConfirmed entries (tools/gc_fetch.py) carry "gc": one post can hold several placemarks (several clips or
@@ -108,6 +109,13 @@ def clean(e, rdate):
     desc = s(e.get('desc'), 400)
     if desc:
         out['desc'] = desc
+    src = []
+    for u in (e.get('src') or [])[:5]:
+        u = s(u, 300)
+        if re.match(r'^https?://\S+$', u) and u not in src:
+            src.append(u)
+    if src:
+        out['src'] = src
     return out
 
 
@@ -165,7 +173,7 @@ def main():
             for u in [c['url']] + c['links']:
                 if norm(u) != norm(hit['url']) and u not in hit.setdefault('links', []):
                     hit['links'].append(u)
-            for k in ('unit', 'unit_tr', 'place', 'oblast', 'coords_text', 'plus', 'geolocator', 'time', 'desc', 'gc'):
+            for k in ('unit', 'unit_tr', 'place', 'oblast', 'coords_text', 'plus', 'geolocator', 'time', 'desc', 'gc', 'src'):
                 if not hit.get(k) and c.get(k):
                     hit[k] = c[k]
             if hit.get('lat') is None and c.get('lat') is not None:
