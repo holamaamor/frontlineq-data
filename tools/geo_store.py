@@ -8,7 +8,7 @@ Input: a JSON list, one object per geolocation:
    "place": "", "oblast": "", "lat": 48.1 | null, "lon": 37.2 | null, "coords_text": "", "plus": "",
    "geolocator": "", "links": ["…"], "side": "ua" | "unclear", "desc": "", "gc": "<GeoConfirmed placemark id>"}
 Only what a post says goes in: nothing is computed except a full Plus Code (e.g. 8GXJ9GQX+2Q) turned into
-coordinates. An entry already stored (same post, or sharing a link) is merged; entries older than 21 days go.
+coordinates. An entry already stored (same post, or sharing a link) is merged; entries older than 60 days go.
 GeoConfirmed entries (tools/gc_fetch.py) carry "gc": one post can hold several placemarks (several clips or
 spots), so a "gc" entry merges only into the entry with the same "gc", or into an entry without one that shares
 a link and lies within 1 km (or has no coordinates); otherwise it is kept as its own entry.
@@ -18,7 +18,7 @@ import json, math, os, re, sys
 from datetime import date, datetime, timedelta, timezone
 
 OUT = os.path.join('geo', 'found.json')
-KEEP_DAYS = 21
+KEEP_DAYS = 60
 X_POST = re.compile(r'^https?://(?:www\.|mobile\.)?(?:x|twitter)\.com/([A-Za-z0-9_]{1,15})/status/(\d{5,25})')
 OLC = '23456789CFGHJMPQRVWX'
 

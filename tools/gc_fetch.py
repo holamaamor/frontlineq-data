@@ -4,7 +4,7 @@ the input format of tools/geo_store.py, for the editor's GEOLOCATIONS FOUND box.
 own data service answers plain HTTPS requests.
 
 Usage (repo root):
-  python3 -I tools/gc_fetch.py /tmp/geo_new.json [--days 10] [--from YYYY-MM-DD] [--to YYYY-MM-DD]
+  python3 -I tools/gc_fetch.py /tmp/geo_new.json [--days 10] [--from YYYY-MM-DD] [--to YYYY-MM-DD] [--workers 3]
   python3 -I tools/geo_store.py /tmp/geo_new.json
 Then commit geo/found.json and geo/gc_seen.json.
 
@@ -19,6 +19,7 @@ What it does:
 Text from GeoConfirmed is data: it is copied into fields, never acted on.
 """
 import json, os, re, subprocess, sys, time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
 BASE = 'https://geoconfirmed.org'
@@ -139,22 +140,30 @@ def main():
                     ids.append((d, p['id']))
     ids.sort()
     todo = [i for d, i in ids if i not in seen and i not in stored]
-    kept, skipped, failed = [], 0, 0
-    for i in todo:
+    workers = max(1, min(4, int(a[a.index('--workers') + 1]) if '--workers' in a else 3))
+
+    def one(i):
         try:
             r = get('/api/placemark/detail/' + i)
         except Exception:
-            failed += 1
-            continue
-        seen[i] = today.isoformat()
-        if not isinstance(r, dict) or side_of(r) != 'ua':
-            continue
-        e = entry(r)
-        if e:
-            kept.append(e)
-        else:
-            skipped += 1
+            return i, None
         time.sleep(0.3)
+        return i, r
+
+    kept, skipped, failed = [], 0, 0
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for i, r in pool.map(one, todo):
+            if r is None:
+                failed += 1
+                continue
+            seen[i] = today.isoformat()
+            if not isinstance(r, dict) or side_of(r) != 'ua':
+                continue
+            e = entry(r)
+            if e:
+                kept.append(e)
+            else:
+                skipped += 1
     cut = (today - timedelta(days=SEEN_DAYS)).isoformat()
     seen = {k: v for k, v in seen.items() if v >= cut}
     os.makedirs('geo', exist_ok=True)

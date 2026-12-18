@@ -16,7 +16,7 @@ date is the incident date, so a 10-day window catches late additions.
 Entries from an X scan (a JSON list in the same format, without "gc") can still be stored the same way.
 
 `geo/found.json` = `{ "updated": "…Z", "items": [ {id, url, date, time, unit, unit_tr, place, oblast, lat, lon,
-coords_text, plus, geolocator, links[], side, added, fromPlus?, desc?, gc?} ] }`, newest first, 21 days kept.
+coords_text, plus, geolocator, links[], side, added, fromPlus?, desc?, gc?} ] }`, newest first, 60 days kept.
 `gc` = GeoConfirmed placemark id (its page: geoconfirmed.org/ukraine/<gc>, also in links); one post with several
 placemarks gives several entries (id `g<gc>`); `desc` = GeoConfirmed's description of what the footage shows.
 Only what a post says is stored; the one computation is a full Plus Code turned into coordinates.
