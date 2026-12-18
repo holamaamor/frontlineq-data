@@ -1,0 +1,3945 @@
+{
+ "updated": "2026-12-18T20:41:17Z",
+ "note": "Prepared drafts for GEO BOX entries that are not in Frontlines. c: E = Frontlines event (t title, y event type), A = strike inside Russia for Ambargo (t name, y Ambargo type), R = Russian-side footage, X = skip (t reason). m: the footage post (main source), v: the post has video, ids: the geo/found.json entries it covers.",
+ "groups": [
+  {
+   "k": "tg:BBpS_28_1191",
+   "c": "E",
+   "t": "Working non-stop against enemy infantry on our axis",
+   "ids": [
+    "gd7d8320e-7c41-4cfc-a88d-988575cde2e2",
+    "gd300c2c8-2fb3-4920-bf8a-46bc84e62430",
+    "g6b32d23d-cbe9-4852-a26b-d9419caa3243"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/BBpS_28/1191",
+   "v": 1
+  },
+  {
+   "k": "tg:Lubart_Brigade_1657",
+   "c": "E",
+   "t": "One-way road: how the 20th Brigade \"Lyubart\" holds the line on the Dobropillia axis",
+   "ids": [
+    "g937c1b89-52a7-4a70-a664-871a53f509b5",
+    "g5643c9b4-af16-49c2-b415-193c9dfaa464"
+   ],
+   "y": "personnel hit",
+   "m": "https://t.me/Lubart_Brigade/1657",
+   "v": 1
+  },
+  {
+   "k": "tg:ombr43_4158",
+   "c": "E",
+   "t": "Artillery and drones of the 43rd Brigade work as a flawless machine of retribution",
+   "ids": [
+    "gec856cde-1538-4ca9-8f7a-fe7d509f382e",
+    "gc3be63e6-5206-4d1f-be6a-b9f8e2dd5494",
+    "ga7d61e7c-23d4-49be-be85-6d53bfb0d4e1",
+    "g9180e7c9-574a-406c-879f-60d10b3c18fc"
+   ],
+   "y": "artillery",
+   "m": "https://t.me/ombr43/4158",
+   "v": 1
+  },
+  {
+   "k": "tg:ombr65_864",
+   "c": "E",
+   "t": "Failed Russian morning assault on the Orikhiv axis on 17 October",
+   "ids": [
+    "gc85ee86b-e2d9-41c0-96a0-a251c1a1af04",
+    "g59594737-bdac-4c25-9575-2c96c62cad01"
+   ],
+   "y": "advance stopped",
+   "m": "https://t.me/ombr65/864",
+   "v": 1
+  },
+  {
+   "k": "x:2112157146104135722",
+   "c": "E",
+   "t": "UAS platoon \"Eros Pista\" drops an explosive on a Russian soldier hiding under a bridge near Stepnohirsk",
+   "ids": [
+    "g3d9f92f0-d90d-478d-baec-33523eca170e"
+   ],
+   "y": "drone bombing",
+   "m": "https://x.com/Bielitzling/status/2112157146104135722",
+   "v": 1
+  },
+  {
+   "k": "x:2112230737902436635",
+   "c": "E",
+   "t": "3rd SOF Regiment hits Russian logistics along the land corridor to occupied Crimea",
+   "ids": [
+    "g8574ffe8-46c6-4ea1-9c57-68b5dd233a1f",
+    "g332feeb6-8340-4cac-91d6-7d2750e406df"
+   ],
+   "y": "logistics hit",
+   "m": "https://x.com/bayraktar_1love/status/2112230737902436635",
+   "v": 1
+  },
+  {
+   "k": "tg:WarArchive_ua_39047",
+   "c": "E",
+   "t": "MiG-29 destroys a Russian drone operators' base in a school building in Terebreno with AASM Hammer bombs",
+   "ids": [
+    "gfdb65ffa-835f-4ad9-b0db-d97d22e1982e"
+   ],
+   "y": "airstrike",
+   "m": "https://t.me/WarArchive_ua/39047",
+   "v": 1
+  },
+  {
+   "k": "tg:polk_210_7322",
+   "c": "E",
+   "t": "210th Regiment drone operators keep the enemy from digging into buildings in Donetsk region",
+   "ids": [
+    "ged7232e8-34c3-47ec-8e55-eaa5d00bb346",
+    "gc6a4e7df-2a4f-40bc-a867-80b9b78f32b0"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/polk_210/7322",
+   "v": 1
+  },
+  {
+   "k": "tg:ukrainian_navy_22813",
+   "c": "E",
+   "t": "Crimea. The beach is closed",
+   "ids": [
+    "g79ada6af-b865-4afb-a6e0-e1231f576988",
+    "g29107542-fae5-4962-8085-32dfefd3a731"
+   ],
+   "y": "mid-range strike",
+   "m": "https://t.me/ukrainian_navy/22813",
+   "v": 1
+  },
+  {
+   "k": "x:2114371637412037022",
+   "c": "E",
+   "t": "9th Unmanned Systems Brigade destroys a Russian Kozerog-1 rocket launcher on the Kupiansk axis",
+   "ids": [
+    "gab617c43-fdd1-413d-b25a-4f3a0b88b657"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/NOELreports/status/2114371637412037022",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33032",
+   "c": "A",
+   "t": "Drone attack on the Nikolskoye oil pumping station near Michurinsk",
+   "ids": [
+    "gb414d266-93fa-4721-9789-7f3823b82aff"
+   ],
+   "y": "pipeline",
+   "m": "https://t.me/exilenova_plus/33032"
+  },
+  {
+   "k": "tg:exilenova_plus_33123",
+   "c": "X",
+   "t": "Su-30SM crash in Kaliningrad region, not a Ukrainian action",
+   "ids": [
+    "g1267f9dd-f389-4ec9-8701-c93577b1e0b0"
+   ],
+   "m": "https://t.me/exilenova_plus/33123",
+   "v": 1
+  },
+  {
+   "k": "tg:khartiia_4842",
+   "c": "E",
+   "t": "Three Russian invaders on motorcycles drove through the kill zone toward our positions. It was a mistake",
+   "ids": [
+    "g5c25d06d-1fcf-41b8-ac8a-94edb67d6f97"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/khartiia/4842",
+   "v": 1
+  },
+  {
+   "k": "tg:umftteam_1148",
+   "c": "E",
+   "t": "\"Russian warship, is that you?\" SIGNUM mid-range drones hit a boat in Berdiansk",
+   "ids": [
+    "g17e158df-0fe3-4086-a172-ee68615ea26e"
+   ],
+   "y": "mid-range strike",
+   "m": "https://t.me/umftteam/1148",
+   "v": 1
+  },
+  {
+   "k": "x:2112840995305910593",
+   "c": "X",
+   "t": "SBU arrest in Kyiv, not a combat event",
+   "ids": [
+    "g71dff7ea-e1c3-467e-bf84-1810b837dbd8"
+   ],
+   "m": "https://x.com/ServiceSsu/status/2112840995305910593",
+   "v": 1
+  },
+  {
+   "k": "x:2112936957533905143",
+   "c": "E",
+   "t": "Fresh compilation of strikes from the 413th \"Raid\" Regiment",
+   "ids": [
+    "g7e538e7e-9afd-4638-aa4f-79c7f0740610"
+   ],
+   "y": "uav attack",
+   "m": "https://x.com/Raid_413/status/2112936957533905143",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33178",
+   "c": "A",
+   "t": "Reported missile and jet-drone attack on Serpukhov",
+   "ids": [
+    "gdcc729e5-9cfa-4e6e-9bac-2e38dc56847a"
+   ],
+   "y": "other",
+   "m": "https://t.me/exilenova_plus/33178",
+   "v": 1
+  },
+  {
+   "k": "tg:icpbtrubicon_2951",
+   "c": "R",
+   "t": "Russian Geran-4 strike on a Ukrainian radar",
+   "ids": [
+    "g8ce8071e-d4f0-4069-bf11-915381e94753"
+   ],
+   "m": "https://t.me/icpbtrubicon/2951",
+   "v": 1
+  },
+  {
+   "k": "tg:ombr41_3381",
+   "c": "E",
+   "t": "Combat work of the 41st Brigade's UAV company \"Pryvid\" in Kupiansk",
+   "ids": [
+    "gb9e4b920-c034-4fa5-ad9e-e32d51377e0a"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/ombr41/3381",
+   "v": 1
+  },
+  {
+   "k": "tg:ompbr57_2546",
+   "c": "E",
+   "t": "Checklist of targets destroyed on the Vovchansk axis by the 57th Brigade's \"Murchiki\" drone operators",
+   "ids": [
+    "gd8cb31ec-cba7-4835-a0bf-7fd22879eb8f"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ompbr57/2546",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_61768",
+   "c": "X",
+   "t": "Drone flying over Shebantsevo, no hit shown",
+   "ids": [
+    "gf4566fd0-f85c-4044-8efc-8caf24f7aaf3"
+   ],
+   "m": "https://t.me/supernova_plus/61768",
+   "v": 1
+  },
+  {
+   "k": "tg:tro119ua_166",
+   "c": "E",
+   "t": "Did the occupiers order tickets to Kobzon? Delivery at our expense",
+   "ids": [
+    "g56047024-8aaa-4a09-a04e-5a24b469dc2f"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/tro119ua/166",
+   "v": 1
+  },
+  {
+   "k": "x:2113066041366688020",
+   "c": "A",
+   "t": "Reported missile and jet-drone attack on Serpukhov",
+   "ids": [
+    "gc5ff5922-3c38-4aac-88ab-c090f1947457"
+   ],
+   "y": "other",
+   "m": "https://x.com/Exilenova_plus/status/2113066041366688020",
+   "v": 1
+  },
+  {
+   "k": "x:2113321973748994471",
+   "c": "E",
+   "t": "MiG-29 bombs Russian positions in Bilytske with GBU-62",
+   "ids": [
+    "g4eb33a66-a550-48d7-80aa-683be8e925cc"
+   ],
+   "y": "airstrike",
+   "m": "https://x.com/PuenteUribarri/status/2113321973748994471",
+   "v": 1
+  },
+  {
+   "k": "tg:BatalionOfficial_1274",
+   "c": "E",
+   "t": "We eliminate enemy forces and destroy the occupiers' shelters",
+   "ids": [
+    "g9fa5f34a-236d-4ab6-aca9-c2e1ce680777",
+    "g7e5f5706-e1d3-4e0c-95b9-cd2ba95fb52b"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/BatalionOfficial/1274",
+   "v": 1
+  },
+  {
+   "k": "tg:ab3army_7610",
+   "c": "E",
+   "t": "Unloading enemy logistics on the move",
+   "ids": [
+    "g1911db42-5f72-4fea-96bf-df00a5864303"
+   ],
+   "y": "logistics hit",
+   "m": "https://t.me/ab3army/7610",
+   "v": 1
+  },
+  {
+   "k": "tg:btr80_42280",
+   "c": "R",
+   "t": "Russian drone strike on a claimed Ukrainian position",
+   "ids": [
+    "gb9aa1cc3-a616-4732-951a-984b734421a7"
+   ],
+   "m": "https://t.me/btr80/42280",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33217",
+   "c": "A",
+   "t": "Drone attack on the Azot chemical plant in Berezniki",
+   "ids": [
+    "g170628d3-1672-4202-8a39-2b7ded03cff3"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/exilenova_plus/33217",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33225",
+   "c": "A",
+   "t": "Drone strike on the Federal Tax Service data center in Gorodets",
+   "ids": [
+    "gc73216fc-340b-430b-8916-314fdadf7c15"
+   ],
+   "y": "facility",
+   "m": "https://t.me/exilenova_plus/33225",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33249",
+   "c": "X",
+   "t": "Drone wreckage at Sheremetyevo airport, no hit shown",
+   "ids": [
+    "g9a370bfb-b089-4ce5-a357-7d4f4c4f7a68"
+   ],
+   "m": "https://t.me/exilenova_plus/33249"
+  },
+  {
+   "k": "tg:exilenova_plus_33264",
+   "c": "A",
+   "t": "Storm Shadow strike on the Proton plant in Oryol",
+   "ids": [
+    "g1590e84e-3600-4983-ae92-f6b781eb29a7"
+   ],
+   "y": "defense",
+   "m": "https://t.me/exilenova_plus/33264",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33271",
+   "c": "A",
+   "t": "Storm Shadow strike on the Proton plant in Oryol",
+   "ids": [
+    "gb477f4ca-f5ce-43a5-a4e0-b6222df2c334"
+   ],
+   "y": "defense",
+   "m": "https://t.me/exilenova_plus/33271",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33274",
+   "c": "A",
+   "t": "Storm Shadow strike on the Proton plant in Oryol",
+   "ids": [
+    "gb739292d-d934-400f-89a9-f14664675918"
+   ],
+   "y": "defense",
+   "m": "https://t.me/exilenova_plus/33274",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33282",
+   "c": "A",
+   "t": "Storm Shadow strike on the Proton plant in Oryol",
+   "ids": [
+    "gf4e079f5-3df2-4d8d-b9fa-568f6d9cf259"
+   ],
+   "y": "defense",
+   "m": "https://t.me/exilenova_plus/33282",
+   "v": 1
+  },
+  {
+   "k": "tg:official55oabr_340",
+   "c": "E",
+   "t": "Every day we destroy Russian assault troops on the move or while they gather in shelters",
+   "ids": [
+    "gc28d790b-ec56-43b7-b1af-6d449a805bdd"
+   ],
+   "y": "personnel hit",
+   "m": "https://t.me/official55oabr/340",
+   "v": 1
+  },
+  {
+   "k": "tg:patrolpolice_ua_14761",
+   "c": "R",
+   "t": "Russian FPV strike on a police evacuation pickup in Slovyansk",
+   "ids": [
+    "g1e4df451-ae07-47b6-8fb1-0667df67052d"
+   ],
+   "m": "https://t.me/patrolpolice_ua/14761",
+   "v": 1
+  },
+  {
+   "k": "tg:region_22ua_68522",
+   "c": "E",
+   "t": "SIGNUM battalion drone destroys a Russian Ural truck in occupied Donetsk region",
+   "ids": [
+    "g539f14cd-9972-45ca-ab21-116179f66573"
+   ],
+   "y": "logistics hit",
+   "m": "https://t.me/region_22ua/68522",
+   "v": 1
+  },
+  {
+   "k": "tg:soniah_hub_18823",
+   "c": "E",
+   "t": "MiG-29 delivers two AASM Hammer strikes on Russian positions in Bilytske",
+   "ids": [
+    "g1c1c1e32-e5c9-4c78-8f0c-d01f5b3a410e"
+   ],
+   "y": "airstrike",
+   "m": "https://t.me/soniah_hub/18823",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_61843",
+   "c": "A",
+   "t": "Storm Shadow strike on the Proton plant in Oryol",
+   "ids": [
+    "g0097abde-dbd7-4e31-acb7-bb467336fd31"
+   ],
+   "y": "defense",
+   "m": "https://t.me/supernova_plus/61843"
+  },
+  {
+   "k": "tg:exilenova_plus_33322",
+   "c": "A",
+   "t": "Drone attack on the Tolyattikauchuk chemical plant in Tolyatti",
+   "ids": [
+    "gb2ee014a-679f-4789-9274-27ff4e0c3d7c"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/exilenova_plus/33322",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33332",
+   "c": "A",
+   "t": "Drone attack on the Tolyattikauchuk chemical plant in Tolyatti",
+   "ids": [
+    "gc8918ee8-3247-4658-b383-0df315185c10"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/exilenova_plus/33332",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33362",
+   "c": "A",
+   "t": "Drone strike on the Omsk chemical plant",
+   "ids": [
+    "gdca8b16d-43fc-4a4e-97f3-18752c3dffd1"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/exilenova_plus/33362"
+  },
+  {
+   "k": "tg:supernova_plus_61895",
+   "c": "A",
+   "t": "Drone attack on the Tolyattikauchuk chemical plant in Tolyatti",
+   "ids": [
+    "gd58399f3-4971-4e19-8939-2178385e34fa"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/supernova_plus/61895",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_61925",
+   "c": "A",
+   "t": "Drone attack on the Tolyattikauchuk chemical plant in Tolyatti",
+   "ids": [
+    "gbf99a8f1-596f-42ee-9429-500e9fc05aa5"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/supernova_plus/61925",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_61928",
+   "c": "A",
+   "t": "Drone strike on the Omsk chemical plant",
+   "ids": [
+    "g7f23f331-1ef9-43fa-8db2-323f3ec0c2e2"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/supernova_plus/61928",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_61944",
+   "c": "A",
+   "t": "Drone strike on an Ozon warehouse in Omsk",
+   "ids": [
+    "gfd5bc2e0-8475-4581-99c8-d93751a776e6"
+   ],
+   "y": "warehouse",
+   "m": "https://t.me/supernova_plus/61944",
+   "v": 1
+  },
+  {
+   "k": "tg:umftteam_1152",
+   "c": "E",
+   "t": "SIGNUM burns enemy logistics to scrap",
+   "ids": [
+    "gb210539e-9097-4b7b-9954-ba05a9dd65e4"
+   ],
+   "y": "logistics hit",
+   "m": "https://t.me/umftteam/1152",
+   "v": 1
+  },
+  {
+   "k": "tg:belpepel_26210",
+   "c": "X",
+   "t": "Drone strike in central Belgorod, target unclear",
+   "ids": [
+    "ga0c0ba8f-d4e6-4e9b-b9dd-ff003d4324df"
+   ],
+   "m": "https://t.me/belpepel/26210"
+  },
+  {
+   "k": "tg:exilenova_plus_33427",
+   "c": "A",
+   "t": "Storm Shadow strike on the Proton plant in Oryol",
+   "ids": [
+    "gad582bea-8668-49df-a0a0-7eef8241e645"
+   ],
+   "y": "defense",
+   "m": "https://t.me/exilenova_plus/33427",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33430",
+   "c": "A",
+   "t": "Missile strike on the Energiya battery plant in Yelets",
+   "ids": [
+    "g68285fb0-092a-462c-a55a-e499c95aef44"
+   ],
+   "y": "defense",
+   "m": "https://t.me/exilenova_plus/33430",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33433",
+   "c": "A",
+   "t": "Missile strike on the Energiya battery plant in Yelets",
+   "ids": [
+    "g31d3d3d2-c214-48d2-ba27-76670a700251",
+    "g08ab0562-9bfa-4e16-8906-9404034b7e46"
+   ],
+   "y": "defense",
+   "m": "https://t.me/exilenova_plus/33433"
+  },
+  {
+   "k": "tg:exilenova_plus_33437",
+   "c": "A",
+   "t": "Missile strike on the Energiya battery plant in Yelets",
+   "ids": [
+    "g6f6130f1-118c-457a-9f11-658ce834bda6"
+   ],
+   "y": "defense",
+   "m": "https://t.me/exilenova_plus/33437",
+   "v": 1
+  },
+  {
+   "k": "tg:pidrozdilshadowoficial_832",
+   "c": "E",
+   "t": "Shadow crews carry out an operation to destroy Russian infantry",
+   "ids": [
+    "gb6635375-a621-48e3-a201-851bd279304f",
+    "g8bf2ff22-df8c-4a0c-bb0d-b69c14d8d742"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/pidrozdilshadowoficial/832",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_61968",
+   "c": "X",
+   "t": "Debris in Belgorod after a drone attack, target unclear",
+   "ids": [
+    "g0c83265f-8e80-4cbb-84d3-418fdb9f66e0"
+   ],
+   "m": "https://t.me/supernova_plus/61968",
+   "v": 1
+  },
+  {
+   "k": "x:2114140140952043735",
+   "c": "X",
+   "t": "Fire in Belgorod after a drone attack and air defence, target unclear",
+   "ids": [
+    "gc7dee714-87d3-4990-bee0-fcf4c2ffc964"
+   ],
+   "m": "https://x.com/Maks_NAFO_FELLA/status/2114140140952043735"
+  },
+  {
+   "k": "x:2114329399499575364",
+   "c": "A",
+   "t": "Missile strike on the Energiya battery plant in Yelets",
+   "ids": [
+    "g3487a807-1452-4aa6-8a0f-65b3cc51b0bc"
+   ],
+   "y": "defense",
+   "m": "https://x.com/Maks_NAFO_FELLA/status/2114329399499575364",
+   "v": 1
+  },
+  {
+   "k": "tg:mechanized33_1206",
+   "c": "E",
+   "t": "HIMARS destroys the command post of Russia's 26th Tank Regiment",
+   "ids": [
+    "gc0ca035d-a0f2-482f-b997-6efbf39272ab"
+   ],
+   "y": "command post hit",
+   "m": "https://t.me/mechanized33/1206",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_62047",
+   "c": "A",
+   "t": "Drone strikes on Voronezh",
+   "ids": [
+    "g312e77e2-33ae-4443-80ff-271824f9c9c6"
+   ],
+   "y": "other",
+   "m": "https://t.me/supernova_plus/62047",
+   "v": 1
+  },
+  {
+   "k": "tg:umftteam_1153",
+   "c": "E",
+   "t": "SIGNUM burns fuel that made it to the front line",
+   "ids": [
+    "g794ffd54-2fc3-4ad7-b737-53ccd6d6d664",
+    "g74fd5813-415d-43ea-a8ce-258b533a7800"
+   ],
+   "y": "logistics hit",
+   "m": "https://t.me/umftteam/1153",
+   "v": 1
+  },
+  {
+   "k": "tg:corpsarmy16_4409",
+   "c": "E",
+   "t": "420th Unmanned Systems Regiment \"Astur\" hits a parked Russian truck in Shebekino",
+   "ids": [
+    "g449794c6-2fc6-4a97-b4b8-bee48a899f3a"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/corpsarmy16/4409"
+  },
+  {
+   "k": "tg:region_22ua_68624",
+   "c": "E",
+   "t": "Ukrainian FPV drone targets a minibus in Nova Kakhovka",
+   "ids": [
+    "gd7af0eea-f138-476f-b763-09772b7241fb"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/region_22ua/68624",
+   "v": 1
+  },
+  {
+   "k": "gc:g0b652ace-cdc3-4ee3-87c5-e5773660f364",
+   "c": "E",
+   "t": "1st Corps \"Azov\" drone strikes a locomotive in Debaltseve",
+   "ids": [
+    "g0b652ace-cdc3-4ee3-87c5-e5773660f364"
+   ],
+   "y": "logistics hit",
+   "m": "https://www.youtube.com/watch?v=0Zb7HBOrhBE"
+  },
+  {
+   "k": "tg:Sokill_117_tro_186",
+   "c": "E",
+   "t": "Uninvited guests, with no respect for other people's borders. SoKill is at work",
+   "ids": [
+    "g8c399485-217f-460a-8406-9a65c4298913"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/Sokill_117_tro/186",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33602",
+   "c": "A",
+   "t": "Drone attack on the Azot chemical plant in Novomoskovsk",
+   "ids": [
+    "gbcbd4c6e-c140-4530-9434-74eadff0b1d9"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/exilenova_plus/33602",
+   "v": 1
+  },
+  {
+   "k": "tg:police_su_region_41537",
+   "c": "R",
+   "t": "Russian FPV attack on a tractor in Sumy region; police rescue the driver",
+   "ids": [
+    "geace0976-1628-454a-b313-661221921d07"
+   ],
+   "m": "https://t.me/police_su_region/41537",
+   "v": 1
+  },
+  {
+   "k": "tg:volia_battalion_156",
+   "c": "E",
+   "t": "A captured occupier evacuated our fallen soldier: a Mavic with a loudspeaker took him prisoner near Vovchansk",
+   "ids": [
+    "gae0555a6-feb5-4cd9-80dc-f2a4ddc07bde"
+   ],
+   "y": "pow / surrender",
+   "m": "https://t.me/volia_battalion/156",
+   "v": 1
+  },
+  {
+   "k": "x:2115430931313934405",
+   "c": "E",
+   "t": "DIU \"Ghosts\" keep dismantling Russian military communications infrastructure",
+   "ids": [
+    "g9e1998d5-ab32-493a-a066-f1f83f73cc07",
+    "g3a23fc44-9808-453b-ae15-89edb1247fa2"
+   ],
+   "y": "uav attack",
+   "m": "https://x.com/DI_Ukraine/status/2115430931313934405",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33644",
+   "c": "A",
+   "t": "Drone attack on the Sterlitamak petrochemical plant",
+   "ids": [
+    "g4b502893-7f1d-4561-92c3-91c43a7755be"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/exilenova_plus/33644",
+   "v": 1
+  },
+  {
+   "k": "tg:posipaki2025_400",
+   "c": "E",
+   "t": "Interceptor unit \"Minions\" takes down a Russian Sarych-2 drone",
+   "ids": [
+    "g40e61c0a-ca24-4144-a4aa-d60736a29c36"
+   ],
+   "y": "interceptor",
+   "m": "https://t.me/posipaki2025/400",
+   "v": 1
+  },
+  {
+   "k": "x:2116209964507177016",
+   "c": "A",
+   "t": "Ukrainian Navy strike destroys two Su-34 at Marinovka air base",
+   "ids": [
+    "g8e7ff91f-6c6d-4877-b51e-7ddd0391fed9",
+    "g6173f0a6-3118-448b-b4eb-009d1c61aac6"
+   ],
+   "y": "airfield",
+   "m": "https://x.com/avivector/status/2116209964507177016"
+  },
+  {
+   "k": "tg:Visla3_10216",
+   "c": "R",
+   "t": "Russian footage of a Ukrainian UGV assault near Druzhelyubivka",
+   "ids": [
+    "g28f23a41-1d8e-4551-87d6-91ccdc375a69"
+   ],
+   "m": "https://t.me/Visla3/10216",
+   "v": 1
+  },
+  {
+   "k": "tg:ab3army_7627",
+   "c": "E",
+   "t": "Third Assault Brigade's Hornet drone destroys a Russian Mi-8 helicopter in Luhansk region",
+   "ids": [
+    "g9bb824cb-1157-4667-b090-d28dfaaa2f6d"
+   ],
+   "y": "helicopter shot down",
+   "m": "https://t.me/ab3army/7627",
+   "v": 1
+  },
+  {
+   "k": "tg:bureviy_brigade_5574",
+   "c": "E",
+   "t": "\"Burevii\" on the Dobropillia axis: results of the week",
+   "ids": [
+    "gd88db522-ef93-4d4d-9cb2-3fa1761bb917"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/bureviy_brigade/5574",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33697",
+   "c": "A",
+   "t": "Drone attack on the Novokuibyshevsk oil refinery",
+   "ids": [
+    "g4853d644-8335-4427-bc24-3106bb5398f4"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/33697"
+  },
+  {
+   "k": "tg:exilenova_plus_33716",
+   "c": "A",
+   "t": "Drone attack on the Novokuibyshevsk oil refinery",
+   "ids": [
+    "g9c32b3b9-f95f-4129-810b-77f949d8fe92"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/33716",
+   "v": 1
+  },
+  {
+   "k": "tg:robert_magyar_2941",
+   "c": "E",
+   "t": "\"Yobla of the week\", episode 67, from the pilots of the 414th \"Birds of Magyar\"",
+   "ids": [
+    "g7b638211-4119-422a-b8d4-53ecb9830f32"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/robert_magyar/2941",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_62204",
+   "c": "A",
+   "t": "Drone attack on the Novokuibyshevsk oil refinery",
+   "ids": [
+    "ga0699516-049a-418e-b5b0-0fcbd7867cdb"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/supernova_plus/62204",
+   "v": 1
+  },
+  {
+   "k": "tg:zsu82odshbr_3899",
+   "c": "E",
+   "t": "One, two, three: 82nd Brigade pilots count the occupiers on the Oleksandrivka axis",
+   "ids": [
+    "gb8b2aa1d-52a9-4f7a-851a-1e0cf90177bb"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/zsu82odshbr/3899",
+   "v": 1
+  },
+  {
+   "k": "tg:Khyzhak_brigade_3501",
+   "c": "E",
+   "t": "A tank, mobile fire groups and an EW system: fresh work of the \"Khyzhak\" brigade",
+   "ids": [
+    "g8f01dace-1785-440c-a735-c8310e49c755"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/Khyzhak_brigade/3501",
+   "v": 1
+  },
+  {
+   "k": "tg:Khyzhak_brigade_3502",
+   "c": "E",
+   "t": "\"Stich\", FPV operator of the \"Khyzhak\" brigade, at work on the Kostiantynivka axis",
+   "ids": [
+    "g61df0c95-6bac-4953-8785-10ae0399d945"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/Khyzhak_brigade/3502",
+   "v": 1
+  },
+  {
+   "k": "tg:skyraders_1328",
+   "c": "E",
+   "t": "Weather forecast for Russian invaders: high activity of our birds in the sky",
+   "ids": [
+    "g93de876e-83fb-43cc-9b53-882055b2d144"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/skyraders/1328",
+   "v": 1
+  },
+  {
+   "k": "tg:ssternenko_65501",
+   "c": "E",
+   "t": "STRIX operators strike enemy columns and bases in the buffer zone",
+   "ids": [
+    "ga697496b-16cf-402c-9aa3-ff605f758bdc",
+    "g9c5d7c6c-efe0-448f-9b50-c772cde5cfcb"
+   ],
+   "y": "logistics hit",
+   "m": "https://t.me/ssternenko/65501",
+   "v": 1
+  },
+  {
+   "k": "tg:HolodniyYar_93ombr_3808",
+   "c": "E",
+   "t": "\"War is crap, the main thing is manoeuvres\": a month of Kholodnyi Yar work against Russian infantry",
+   "ids": [
+    "geb462e87-3a29-4812-9d7f-2f8e71a27240"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/HolodniyYar_93ombr/3808",
+   "v": 1
+  },
+  {
+   "k": "tg:blak93_15990",
+   "c": "E",
+   "t": "October is closed: a month of hunting vehicles and infantry",
+   "ids": [
+    "gad77bdd7-0791-4e9a-a77e-6bbfc9e77523"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/blak93/15990",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33815",
+   "c": "A",
+   "t": "Drone attack on the Kstovo oil refinery",
+   "ids": [
+    "gde823697-3cd2-448b-88ba-b0aa77e89aa1",
+    "g82c5b3a1-0112-4fe8-8161-d8fc57b6137d",
+    "g26ae2194-085d-482f-b473-e0823acc9388"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/33815",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33823",
+   "c": "A",
+   "t": "Drone attack on the Kstovo oil refinery",
+   "ids": [
+    "gfb8bf4d8-2df1-46c7-bb38-354761f881ca"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/33823",
+   "v": 1
+  },
+  {
+   "k": "tg:feniksdpsu_2579",
+   "c": "E",
+   "t": "While the enemy tries to hold its positions, the border unit \"Phoenix\" methodically cuts its capabilities",
+   "ids": [
+    "gd4b1a2ff-82bd-431a-b8b3-36f5dd25606f",
+    "g600c6b4d-0bc2-49f3-b3ef-f9c354b166ff",
+    "g3f140f14-600b-4161-aa37-6faf36454005",
+    "g374196bf-4a95-4c73-b3dd-5bb08b21a33c"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/feniksdpsu/2579",
+   "v": 1
+  },
+  {
+   "k": "tg:ombr41_3434",
+   "c": "E",
+   "t": "Russian occupiers hiding in the ruins of Kupiansk give themselves away with a flashlight",
+   "ids": [
+    "g184d14ff-f63a-4241-a520-1e2729695e58"
+   ],
+   "y": "personnel hit",
+   "m": "https://t.me/ombr41/3434",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_62302",
+   "c": "A",
+   "t": "Drone attack on the Kstovo oil refinery",
+   "ids": [
+    "g5c569051-bd69-4e61-92a6-dc6e0d23a83f"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/supernova_plus/62302",
+   "v": 1
+  },
+  {
+   "k": "x:2116717743357780219",
+   "c": "A",
+   "t": "Drone attack on the Kstovo oil refinery",
+   "ids": [
+    "g8703ecaf-5a95-463f-adf4-812ffbc4eaf0"
+   ],
+   "y": "refinery",
+   "m": "https://x.com/Exilenova_plus/status/2116717743357780219",
+   "v": 1
+  },
+  {
+   "k": "x:2117004772847067376",
+   "c": "E",
+   "t": "\"Bambi\" of the 39th Brigade hits a Russian soldier with a drone in Kupiansk",
+   "ids": [
+    "gad815663-4c3b-4313-a16a-7f71fced9cfc"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/Bielitzling/status/2117004772847067376",
+   "v": 1
+  },
+  {
+   "k": "tg:ChervonaKalynaBrigade_4495",
+   "c": "E",
+   "t": "Russian logistics burned, burns and will burn",
+   "ids": [
+    "g7bdb5d44-bd15-4ce7-b78d-6ff40945b151"
+   ],
+   "y": "logistics hit",
+   "m": "https://t.me/ChervonaKalynaBrigade/4495",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33914",
+   "c": "A",
+   "t": "Strike on the Luhansk telephone company (Lugacom)",
+   "ids": [
+    "g30fd813b-c9f8-4021-bb38-68ad71a729ab"
+   ],
+   "y": "infra",
+   "m": "https://t.me/exilenova_plus/33914"
+  },
+  {
+   "k": "tg:forpost_34_427",
+   "c": "E",
+   "t": "The truce is over: 34th Marine Brigade strike drones resume the hunt near Oleshky",
+   "ids": [
+    "gf3e98dd0-4d28-4850-b002-2e6efcd538d3"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/forpost_34/427",
+   "v": 1
+  },
+  {
+   "k": "tg:kharkivnapriamok_5074",
+   "c": "E",
+   "t": "Kill zone in Belgorod region: no riding quads here",
+   "ids": [
+    "gcc937224-2f50-4f2d-8c2a-5037d33c4a17"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/kharkivnapriamok/5074",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_62385",
+   "c": "A",
+   "t": "Strike on the Luhansk telephone company (Lugacom)",
+   "ids": [
+    "g20da3111-2cb5-4135-9b9b-3b573e809e2b"
+   ],
+   "y": "infra",
+   "m": "https://t.me/supernova_plus/62385"
+  },
+  {
+   "k": "tg:svarog_team_35_639",
+   "c": "E",
+   "t": "Minus another enemy BM-21 \"Grad\" on the Sumy axis",
+   "ids": [
+    "g9e18feab-0f69-41fb-9d3b-0e2a0025389f"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/svarog_team_35/639",
+   "v": 1
+  },
+  {
+   "k": "x:2117133860819628403",
+   "c": "A",
+   "t": "Drone attack on the Kstovo oil refinery",
+   "ids": [
+    "g1cdda590-c55c-4c72-82bc-005bdc98da04"
+   ],
+   "y": "refinery",
+   "m": "https://x.com/Magyargeo56/status/2117133860819628403",
+   "v": 1
+  },
+  {
+   "k": "x:2117160705703260190",
+   "c": "A",
+   "t": "Drone attack on the Samara oil pumping station",
+   "ids": [
+    "gf5b7bd2e-16a4-4549-b3a0-7bee14390333"
+   ],
+   "y": "pipeline",
+   "m": "https://x.com/Magyargeo56/status/2117160705703260190"
+  },
+  {
+   "k": "x:2117245343838396730",
+   "c": "E",
+   "t": "Hornet operators of the 3rd SOF Regiment keep destroying enemy logistics in the Crimean direction",
+   "ids": [
+    "gf9199bfe-5062-48c8-8af7-83666c064c4f",
+    "gf25ee340-c8cf-44dc-ba17-a9056cbb78fe",
+    "geb22a05f-7328-4411-b24b-ce88eb979037",
+    "g97aec2d7-4a2a-4912-8f85-bbfeedd4a0ea",
+    "g7218206e-5f90-42e9-a46f-7b2363f5132d",
+    "g59679e11-5ed6-4279-b6c6-3410c5399ec1",
+    "g564806fe-82fa-47a6-835e-141312a4bbc0",
+    "g2bc10ca8-9f17-4a2b-9c16-d4949d85a429",
+    "g25da4ba2-09db-457b-9e70-8cfb0ee2da5d",
+    "g14db3cd1-1421-4c39-a22c-28db80e35071"
+   ],
+   "y": "logistics hit",
+   "m": "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
+   "v": 1
+  },
+  {
+   "k": "x:2117274042319475192",
+   "c": "A",
+   "t": "Drone attack on the Samara oil pumping station",
+   "ids": [
+    "g8d4c0ba6-fcd9-40ca-9031-fd315cb0808b"
+   ],
+   "y": "pipeline",
+   "m": "https://x.com/Magyargeo56/status/2117274042319475192",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33951",
+   "c": "A",
+   "t": "Drone attack on the Yaroslavl oil refinery",
+   "ids": [
+    "g449900fc-aea1-40d0-8376-ae68a0263a0b"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/33951",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_33959",
+   "c": "A",
+   "t": "Drone attack on the Yaroslavl oil refinery",
+   "ids": [
+    "g5e829c2a-5726-483f-bab5-c8ac387c9699"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/33959"
+  },
+  {
+   "k": "tg:supernova_plus_62414",
+   "c": "A",
+   "t": "Drone attack on the Yaroslavl oil refinery",
+   "ids": [
+    "g859afc9c-23d8-497e-8426-dc98678b122b"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/supernova_plus/62414"
+  },
+  {
+   "k": "x:2117726174931742841",
+   "c": "E",
+   "t": "\"Birds of Magyar\" FPV hits a Russian soldier in Uspenivka",
+   "ids": [
+    "g5084d670-6c3d-487a-9061-7714f9b2bc7b"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/meowqai/status/2117726174931742841",
+   "v": 1
+  },
+  {
+   "k": "tg:kuaairbome8_1344",
+   "c": "E",
+   "t": "\"Pantsir\" cracked and burst: 8th Air Assault Corps units hit a Russian Pantsir",
+   "ids": [
+    "g86d32be1-199e-427f-baf6-990d783ca321"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/kuaairbome8/1344",
+   "v": 1
+  },
+  {
+   "k": "tg:warhistoryalconafter_290161",
+   "c": "R",
+   "t": "Russian FPV strike on a Ukrainian XA-180 in Druzhkivka",
+   "ids": [
+    "gb797bba9-7ca1-4fb3-9158-2bc030e987e5"
+   ],
+   "m": "https://t.me/warhistoryalconafter/290161",
+   "v": 1
+  },
+  {
+   "k": "tg:BBpS_28_1197",
+   "c": "E",
+   "t": "The \"Flash\" battalion turns two: a year of results",
+   "ids": [
+    "g1136f728-bd0f-446d-b2a1-d9a04b539fce"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/BBpS_28/1197",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34060",
+   "c": "A",
+   "t": "Drone attack on the Ryazan oil refinery",
+   "ids": [
+    "g2589c67f-8310-4099-a949-72e1dc1efe50"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/34060"
+  },
+  {
+   "k": "tg:exilenova_plus_34063",
+   "c": "A",
+   "t": "Drone attack on the Ryazan oil refinery",
+   "ids": [
+    "gc99fab61-ed00-43b5-892c-6eeeaa78e474"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/34063",
+   "v": 1
+  },
+  {
+   "k": "tg:feniksdpsu_2595",
+   "c": "E",
+   "t": "Dobropillia axis: where every move by enemy infantry can be its last bad decision",
+   "ids": [
+    "gf390476a-278e-4028-85d1-cc892ac7c211",
+    "gbb33d7b9-3014-4525-8ca5-0bfa53abab63"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/feniksdpsu/2595",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_62529",
+   "c": "A",
+   "t": "Drone attack on the Ryazan oil refinery",
+   "ids": [
+    "ge8ea6bd3-1ca8-4af9-9692-f0da57581385"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/supernova_plus/62529",
+   "v": 1
+  },
+  {
+   "k": "x:2118134177270812886",
+   "c": "E",
+   "t": "\"Iron Birds\" intercept a Russian drone with an FPV",
+   "ids": [
+    "g69985a98-a440-4c5e-ba32-9bfbed0d591c"
+   ],
+   "y": "interceptor",
+   "m": "https://x.com/Vlad_23456/status/2118134177270812886",
+   "v": 1
+  },
+  {
+   "k": "x:2118356170427744696",
+   "c": "E",
+   "t": "Luhansk Regiment of the National Police hits a basement near the youth sports school in Kostiantynivka",
+   "ids": [
+    "g8988568a-3b52-491f-8ba2-014e25cf9a90"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/Bielitzling/status/2118356170427744696",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34165",
+   "c": "A",
+   "t": "Missile strike on the Proton-Elektrotex plant in Oryol",
+   "ids": [
+    "g4fa1444a-7fec-4cd0-bbc1-c7de5f1464c3"
+   ],
+   "y": "defense",
+   "m": "https://t.me/exilenova_plus/34165",
+   "v": 1
+  },
+  {
+   "k": "tg:police_kh_region_60022",
+   "c": "R",
+   "t": "Russian drone strike on a police car in Derhachi",
+   "ids": [
+    "g1fe0c120-5ffb-4067-8989-f7570f4ec6b6"
+   ],
+   "m": "https://t.me/police_kh_region/60022"
+  },
+  {
+   "k": "tg:supernova_plus_62621",
+   "c": "A",
+   "t": "Attack on the Afipsky oil refinery",
+   "ids": [
+    "g1c77e12d-1748-4468-856f-db02f288414a"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/supernova_plus/62621",
+   "v": 1
+  },
+  {
+   "k": "x:2118829542651605088",
+   "c": "A",
+   "t": "Missile strike on the Proton-Elektrotex plant in Oryol",
+   "ids": [
+    "gb7a1790c-382f-41a6-9978-de513e0a611f"
+   ],
+   "y": "defense",
+   "m": "https://x.com/Exilenova_plus/status/2118829542651605088",
+   "v": 1
+  },
+  {
+   "k": "gc:gec754166-e4eb-435c-8fae-a31ebd633c46",
+   "c": "E",
+   "t": "Ukrainian marines move by boat near Prydniprovske",
+   "ids": [
+    "gec754166-e4eb-435c-8fae-a31ebd633c46"
+   ],
+   "y": "situation report",
+   "m": "https://www.youtube.com/watch?v=SdaJR9sdO8s"
+  },
+  {
+   "k": "tg:exilenova_plus_34176",
+   "c": "A",
+   "t": "Drone attack on the Saratov oil refinery",
+   "ids": [
+    "gc3b5f744-a261-4b9f-a036-57a5ca905ca9"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/34176",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_62680",
+   "c": "A",
+   "t": "Drone attack on the Saratov oil refinery",
+   "ids": [
+    "gf6815347-a10a-4c4a-b0e8-86134d6cacdd"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/supernova_plus/62680",
+   "v": 1
+  },
+  {
+   "k": "tg:umftteam_1164",
+   "c": "E",
+   "t": "Exclusive footage of \"Hornet\" strike drones, the game changer against Russian logistics",
+   "ids": [
+    "gde65199d-57ea-4a0f-a663-228da509e8a1",
+    "ga68978f5-3305-4be8-b72c-3568e5bc7092",
+    "g69743a48-f2e2-4517-955c-aade114d5d25",
+    "g4c36b396-fd41-4b33-b688-a5df2323afb2",
+    "g3435421f-9578-4176-a53e-e7f0598a179a"
+   ],
+   "y": "logistics hit",
+   "m": "https://t.me/umftteam/1164",
+   "v": 1
+  },
+  {
+   "k": "x:2119435624960889136",
+   "c": "E",
+   "t": "Ukrainian marines move by boat near Prydniprovske",
+   "ids": [
+    "g64cfdc78-da16-449d-a272-0ad22e911c5d"
+   ],
+   "y": "situation report",
+   "m": "https://x.com/Kharkovsky73765/status/2119435624960889136",
+   "v": 1
+  },
+  {
+   "k": "x:2120889684276674935",
+   "c": "E",
+   "t": "Kholodnyi Yar drone drops a grenade on a Russian position near Novohryhorivka",
+   "ids": [
+    "g1f964c26-336d-44e4-885c-5cae93101581"
+   ],
+   "y": "drone bombing",
+   "m": "https://x.com/Bielitzling/status/2120889684276674935",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34256",
+   "c": "A",
+   "t": "FP-2 drone strike on the Mius River bridge on the R-280 highway",
+   "ids": [
+    "g5bfbf62b-b989-4263-82af-1a5648225291"
+   ],
+   "y": "infra",
+   "m": "https://t.me/exilenova_plus/34256",
+   "v": 1
+  },
+  {
+   "k": "tg:luftwaffe422_1257",
+   "c": "E",
+   "t": "422 LUFTWAFFE at work",
+   "ids": [
+    "gf9e56361-2394-4232-a919-2d08b40ced3b",
+    "g1b5f043a-269a-41e3-a196-673c5699c581"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/luftwaffe422/1257",
+   "v": 1
+  },
+  {
+   "k": "tg:BBS_110_780",
+   "c": "E",
+   "t": "One enemy quad led our FPV pilots to a whole motorcycle park",
+   "ids": [
+    "g51c7473b-fd89-45aa-8d2d-3ec6a0ee5189"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/BBS_110/780",
+   "v": 1
+  },
+  {
+   "k": "tg:SJTF_Odes_15564",
+   "c": "E",
+   "t": "The enemy cannot hide even deep in the rear: Defence Forces hit the \"Rubikon\" unit in occupied Berdiansk",
+   "ids": [
+    "gf27168f7-5f1c-4d90-af72-6fd3428e0829"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/SJTF_Odes/15564",
+   "v": 1
+  },
+  {
+   "k": "tg:brigade_53_2094",
+   "c": "E",
+   "t": "Lost? There is a way out: the forests of Lyman welcome their \"guests\"",
+   "ids": [
+    "g9214be71-c9ee-4981-a859-85e145b13d0a"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/brigade_53/2094",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34260",
+   "c": "A",
+   "t": "Drone attack on the Kirishi oil refinery",
+   "ids": [
+    "gc70c9b42-7b9a-4cb8-bee8-59b646f9ffc7"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/34260",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34263",
+   "c": "A",
+   "t": "Drone attack on the Kirishi oil refinery",
+   "ids": [
+    "gfb193560-a2bc-4efb-9c65-b76fde34e0e3"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/34263"
+  },
+  {
+   "k": "tg:exilenova_plus_34270",
+   "c": "A",
+   "t": "Drone attack on the Kirishi oil refinery",
+   "ids": [
+    "g5e8eaf05-20c6-4e01-8cb8-5a504b9d1951"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/34270",
+   "v": 1
+  },
+  {
+   "k": "tg:tenrai_bbs_162",
+   "c": "E",
+   "t": "Targets found, job done, result recorded: enemy minus, TENRAI plus",
+   "ids": [
+    "ga44865de-f2c3-414c-9410-e86b8519e2c7",
+    "g99a5e52f-5ff3-4c19-b8af-ab8565ca02ee"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/tenrai_bbs/162",
+   "v": 1
+  },
+  {
+   "k": "x:2119851258102104509",
+   "c": "E",
+   "t": "Ukrainian soldiers move on foot through Mykolaivka, east of Sloviansk",
+   "ids": [
+    "gdf73b2d9-fe9c-4586-b4eb-7613172d8159"
+   ],
+   "y": "situation report",
+   "m": "https://x.com/TuiteroMartin/status/2119851258102104509",
+   "v": 1
+  },
+  {
+   "k": "x:2119873631186739654",
+   "c": "E",
+   "t": "422nd \"Luftwaffe\" Regiment, the SBU and allied units strike a \"Rubikon\" base in Berdiansk",
+   "ids": [
+    "g53e0508c-b9a1-40f2-aa2e-c4f3565d7c1f"
+   ],
+   "y": "uav attack",
+   "m": "https://x.com/PuenteUribarri/status/2119873631186739654",
+   "v": 1
+  },
+  {
+   "k": "x:2122998886608363968",
+   "c": "E",
+   "t": "\"Torus\" battalion drones strike Russian vehicles, antennas and positions near Kivsharivka",
+   "ids": [
+    "gb43cff60-39d2-49d3-9534-64986a6f2312"
+   ],
+   "y": "drone bombing",
+   "m": "https://x.com/blinzka/status/2122998886608363968",
+   "v": 1
+  },
+  {
+   "k": "tg:Corpsarmy_3007",
+   "c": "E",
+   "t": "For 14th Army Corps drone operators there is no place where a target cannot be found",
+   "ids": [
+    "ge0984fa8-1321-42d9-8488-5f189cc80c24"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/Corpsarmy/3007",
+   "v": 1
+  },
+  {
+   "k": "tg:Phantom_25OPDBr_36",
+   "c": "E",
+   "t": "Meet our second FPV crew, SKYFAAL",
+   "ids": [
+    "g85c5a294-b68d-486c-b4eb-51856c1d19a8"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/Phantom_25OPDBr/36",
+   "v": 1
+  },
+  {
+   "k": "tg:arey253_325",
+   "c": "E",
+   "t": "When a drone hangs overhead and there is only one way out: how an occupier ended up a prisoner",
+   "ids": [
+    "gb6dfa61e-634f-4e84-8baa-fa830c271a3e"
+   ],
+   "y": "pow / surrender",
+   "m": "https://t.me/arey253/325",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34366",
+   "c": "X",
+   "t": "Air defence over Tver, no hit shown",
+   "ids": [
+    "gcbd50274-9142-4fa8-970e-d66b64e57454"
+   ],
+   "m": "https://t.me/exilenova_plus/34366",
+   "v": 1
+  },
+  {
+   "k": "tg:polk_210_7360",
+   "c": "E",
+   "t": "The occupiers hide in tree lines and ruined buildings, but 210th Regiment drone operators find them everywhere",
+   "ids": [
+    "gbb8587cc-77de-4f4f-909b-05ee2cb0233e"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/polk_210/7360",
+   "v": 1
+  },
+  {
+   "k": "x:2119990647876714671",
+   "c": "E",
+   "t": "\"Citadel\" battalion of the \"Kara-Dag\" brigade drops an explosive on a building in Dobropillia",
+   "ids": [
+    "ga57d83a6-ca7b-416f-bde8-2c7e35dd8f89"
+   ],
+   "y": "drone bombing",
+   "m": "https://x.com/Bielitzling/status/2119990647876714671",
+   "v": 1
+  },
+  {
+   "k": "tg:HUNTSMEN71_1869",
+   "c": "E",
+   "t": "As it should be: hot coffee, cold Russians",
+   "ids": [
+    "gd67adffc-2ab4-44d4-a21e-5ed9e9c37e01"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/HUNTSMEN71/1869",
+   "v": 1
+  },
+  {
+   "k": "tg:SBUkr_19036",
+   "c": "A",
+   "t": "SBU and the Defence Forces hit port and oil infrastructure in Ust-Luga and a Buyan-M missile ship",
+   "ids": [
+    "g00b96f16-6b97-43bc-8252-51a7e59291b8"
+   ],
+   "y": "port",
+   "m": "https://t.me/SBUkr/19036"
+  },
+  {
+   "k": "tg:exilenova_plus_34436",
+   "c": "A",
+   "t": "SBU and the Defence Forces hit port and oil infrastructure in Ust-Luga and a Buyan-M missile ship",
+   "ids": [
+    "g12402223-df65-4885-a6ec-4b584776e98c"
+   ],
+   "y": "port",
+   "m": "https://t.me/exilenova_plus/34436",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34446",
+   "c": "A",
+   "t": "Drone attack on the Omsk oil refinery",
+   "ids": [
+    "g31eec49c-bb83-424f-9051-830b39d1f480"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/34446",
+   "v": 1
+  },
+  {
+   "k": "tg:kharkivnapriamok_5171",
+   "c": "E",
+   "t": "Kill zone in Belgorod region: minus another military pickup and two Russians",
+   "ids": [
+    "geeadc3b1-ae13-4e0a-90d8-b6ada26fd065"
+   ],
+   "y": "vehicle hit",
+   "m": "https://t.me/kharkivnapriamok/5171",
+   "v": 1
+  },
+  {
+   "k": "tg:luftwaffe422_1261",
+   "c": "E",
+   "t": "422 LUFTWAFFE finds and destroys a BM-21 \"Grad\" that moved out to strike our artillery",
+   "ids": [
+    "g60e957ba-8d44-4991-8bbc-b2833bb13c25",
+    "g56811b93-36d5-45a4-8c60-a5daac881684",
+    "g31096c0a-1d31-4ef1-8d72-41a97566649f"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/luftwaffe422/1261",
+   "v": 1
+  },
+  {
+   "k": "tg:police_su_region_41844",
+   "c": "R",
+   "t": "Russian drone strike on a truck in Shostka",
+   "ids": [
+    "g6afd5acd-e5c4-4ac7-8ddd-f5825d7b5ac0"
+   ],
+   "m": "https://t.me/police_su_region/41844",
+   "v": 1
+  },
+  {
+   "k": "tg:posipaki2025_409",
+   "c": "E",
+   "t": "\"Minions\" interceptor attacks a Russian Gerbera drone",
+   "ids": [
+    "g76b57281-0179-4931-b275-934de60bb176"
+   ],
+   "y": "interceptor",
+   "m": "https://t.me/posipaki2025/409",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_62821",
+   "c": "A",
+   "t": "SBU and the Defence Forces hit port and oil infrastructure in Ust-Luga and a Buyan-M missile ship",
+   "ids": [
+    "g55a123bf-5db4-4088-bf76-ec98aa2a0afa"
+   ],
+   "y": "port",
+   "m": "https://t.me/supernova_plus/62821"
+  },
+  {
+   "k": "tg:ua_42nd_ombr_1148",
+   "c": "E",
+   "t": "A bit of forest magic: there was a Russian howitzer, then a flash and smoke, and no howitzer",
+   "ids": [
+    "gabc3c962-3f89-4918-b153-d5102ff6cdc9"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ua_42nd_ombr/1148",
+   "v": 1
+  },
+  {
+   "k": "x:2120547104456155618",
+   "c": "E",
+   "t": "Destroying enemy supply routes in the Crimean direction: 3rd SOF Regiment \"Hornet\" operators",
+   "ids": [
+    "gfcfd1b2a-a589-425e-9435-2f36ad345a26",
+    "ga22e2f91-65d6-492a-8dc9-f895ef42c110",
+    "g9141b32c-10b9-4738-bd23-b27af35723b9",
+    "g3a98b35a-f0b9-433b-865b-e332576e5211",
+    "g339a52bb-2f90-47fa-b61b-1778f243a0c0"
+   ],
+   "y": "logistics hit",
+   "m": "https://x.com/3sofua/status/2120547104456155618",
+   "v": 1
+  },
+  {
+   "k": "x:2120597659560120639",
+   "c": "E",
+   "t": "\"White Demons\" fiber-optic FPV hits a Russian position in Yampil",
+   "ids": [
+    "g2774d63c-7321-4709-bbab-e520a29c910f"
+   ],
+   "y": "fiber-optic fpv",
+   "m": "https://x.com/ZoamSc2/status/2120597659560120639",
+   "v": 1
+  },
+  {
+   "k": "tg:Centr_omega_NGU_11161",
+   "c": "E",
+   "t": "\"It burned for three days\": \"Omega\" special forces hit an ammunition depot on the left bank of Kherson region",
+   "ids": [
+    "gdae6cf30-4673-40d0-8922-9ea8cf05647f"
+   ],
+   "y": "ammo depot hit",
+   "m": "https://t.me/Centr_omega_NGU/11161",
+   "v": 1
+  },
+  {
+   "k": "tg:dolya_group_81",
+   "c": "E",
+   "t": "DOLYA is on the hunt again on the Sloviansk axis",
+   "ids": [
+    "gb7d666b0-98e3-4d38-932f-4ed3d3c587ba"
+   ],
+   "y": "fiber-optic fpv",
+   "m": "https://t.me/dolya_group/81",
+   "v": 1
+  },
+  {
+   "k": "tg:posipaki2025_410",
+   "c": "E",
+   "t": "The Zala did not fly for long",
+   "ids": [
+    "g347c257a-2dcf-4cc9-a3c5-7ca4fa408fd8"
+   ],
+   "y": "interceptor",
+   "m": "https://t.me/posipaki2025/410",
+   "v": 1
+  },
+  {
+   "k": "tg:ssternenko_65999",
+   "c": "E",
+   "t": "Cursed Empire operators tear Russian logistics to atoms on the Kostiantynivka axis",
+   "ids": [
+    "gf292e904-c55d-40a7-9733-aecd888d4b35"
+   ],
+   "y": "logistics hit",
+   "m": "https://t.me/ssternenko/65999",
+   "v": 1
+  },
+  {
+   "k": "x:2122445775489900881",
+   "c": "E",
+   "t": "\"Iron Birds\" interceptor hits a Russian Lancet",
+   "ids": [
+    "g44079c2c-bfed-42e5-b241-93f1e6481908"
+   ],
+   "y": "interceptor",
+   "m": "https://x.com/Vlad_23456/status/2122445775489900881",
+   "v": 1
+  },
+  {
+   "k": "tg:DIUkraine_9975",
+   "c": "E",
+   "t": "Communications, fuel, fleet and radars: DIU \"Prymary\" keep demilitarizing the occupiers in Crimea",
+   "ids": [
+    "ga2176920-1a49-4f9d-a9e6-dff427919032"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/DIUkraine/9975",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34535",
+   "c": "A",
+   "t": "Strike on the LUKOIL Volgograd oil refinery",
+   "ids": [
+    "g44ea87ae-939c-44a4-844e-bdcab8c6e9af"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/34535"
+  },
+  {
+   "k": "tg:fatumgroup_752",
+   "c": "E",
+   "t": "Keeping it hot for the enemy even in late autumn: FATUM hits tanks, buggies, cars and UGVs",
+   "ids": [
+    "gb4ddde25-d7c8-432c-85d5-999e07ec5925",
+    "g7cbf5551-eae7-46fd-ad34-ccb37c374d22",
+    "g6270e5ac-efc1-4303-9c7e-3f245d3ea26a"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/fatumgroup/752",
+   "v": 1
+  },
+  {
+   "k": "tg:liut_npu_2087",
+   "c": "E",
+   "t": "\"Tsunami\" fighters of the \"Lyut\" brigade evacuate a civilian from Kindrativka",
+   "ids": [
+    "g30f37fdc-ef45-4cf5-b125-2550d1cbae87"
+   ],
+   "y": "evacuation",
+   "m": "https://t.me/liut_npu/2087",
+   "v": 1
+  },
+  {
+   "k": "tg:polk_210_7367",
+   "c": "E",
+   "t": "210th Regiment drone operators burn a Russian drone operators' position",
+   "ids": [
+    "ge0a01a7d-f4db-4c88-8e18-40f25e09a13b"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/polk_210/7367",
+   "v": 1
+  },
+  {
+   "k": "x:2121224150584807522",
+   "c": "E",
+   "t": "3rd Reconnaissance Battalion assaults a building in Lyman during operation \"Vivaldi\"",
+   "ids": [
+    "g3b143343-da6b-4bb9-979d-47b46a118301"
+   ],
+   "y": "assault",
+   "m": "https://x.com/ab3army/status/2121224150584807522",
+   "v": 1
+  },
+  {
+   "k": "x:2121310671266799802",
+   "c": "E",
+   "t": "93rd Brigade \"Kholodnyi Yar\" repels a mechanized attack of Russian BMP-3s",
+   "ids": [
+    "gf464f08e-9e6e-45f2-9452-4f603b1c4ad3",
+    "ge5be4522-54af-4cad-b29d-825d6efd34f9",
+    "ga1613ff3-1113-4175-99bd-c8cdb346c3a3",
+    "g8b7d053a-52ef-462f-9335-cf010f3a4a99"
+   ],
+   "y": "advance stopped",
+   "m": "https://x.com/moklasen/status/2121310671266799802",
+   "v": 1
+  },
+  {
+   "k": "tg:alligator253arey_77",
+   "c": "E",
+   "t": "Three crocodiles are flying",
+   "ids": [
+    "g1154a22a-f5aa-4722-9c78-fc2c947bd5fd"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/alligator253arey/77",
+   "v": 1
+  },
+  {
+   "k": "x:2121559280230834292",
+   "c": "E",
+   "t": "An enemy column headed for Dobropillia is smashed by \"Darts\" mid-range drones of the 1st Assault Regiment",
+   "ids": [
+    "gc736ede9-3bce-4ff0-a17a-05edbaaa93af",
+    "ga876dc25-5d1a-4232-9232-6a5f9d113477",
+    "g47526686-9047-4a83-8930-da2d6141e7e8",
+    "g20c2e6ba-ed04-4699-8db4-6296ff256f19"
+   ],
+   "y": "mid-range strike",
+   "m": "https://x.com/1unit_army/status/2121559280230834292",
+   "v": 1
+  },
+  {
+   "k": "tg:ab3army_7579",
+   "c": "E",
+   "t": "Blue-and-yellow flags raised over liberated Lypove, Zelena Dolyna and Kolodiazi",
+   "ids": [
+    "ge6ad93bf-2314-4850-8066-e88efa3035fb",
+    "g61e96f41-3d84-46b6-95e9-163fcbfd5313"
+   ],
+   "y": "settlement liberated",
+   "m": "https://t.me/ab3army/7579",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34646",
+   "c": "A",
+   "t": "Drone attack on Nizhnekamskneftekhim in Nizhnekamsk",
+   "ids": [
+    "gea5f85ee-4246-4b3b-ba4b-fbbc3659cff9"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/exilenova_plus/34646",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34653",
+   "c": "A",
+   "t": "Drone attack on Nizhnekamskneftekhim in Nizhnekamsk",
+   "ids": [
+    "g03005c41-318a-4034-9080-70cb254fd18e"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/exilenova_plus/34653",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34664",
+   "c": "A",
+   "t": "Night attack on Akhtubinsk military airfield",
+   "ids": [
+    "g19520b4e-4b2b-4a78-9336-f331a8cb0dbe"
+   ],
+   "y": "airfield",
+   "m": "https://t.me/exilenova_plus/34664",
+   "v": 1
+  },
+  {
+   "k": "tg:ombr66_3192",
+   "c": "E",
+   "t": "One-way route: 66th Brigade FPV crews send Russians crossing the Chornyi Zherebets straight to hell",
+   "ids": [
+    "g97c0d319-2f30-40ed-9146-9d682c44c2cd",
+    "g4f45daa1-a17f-4fcc-9893-1bf60a910563"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ombr66/3192",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63029",
+   "c": "A",
+   "t": "Drone attack on the Taganrog-10 electrical substation",
+   "ids": [
+    "gd7ba611a-eb8d-4a97-b9c4-3310041e8702"
+   ],
+   "y": "infra",
+   "m": "https://t.me/supernova_plus/63029",
+   "v": 1
+  },
+  {
+   "k": "x:2121893435783479800",
+   "c": "A",
+   "t": "Drone attack on Nizhnekamskneftekhim in Nizhnekamsk",
+   "ids": [
+    "g02552976-2e57-4997-b64f-af31601c99eb"
+   ],
+   "y": "chemical",
+   "m": "https://x.com/bayraktar_1love/status/2121893435783479800",
+   "v": 1
+  },
+  {
+   "k": "x:2121937274682126446",
+   "c": "A",
+   "t": "Drone attack on Nizhnekamskneftekhim in Nizhnekamsk",
+   "ids": [
+    "g09b636ba-eb10-4e7b-b184-b3f8a738ef33"
+   ],
+   "y": "chemical",
+   "m": "https://x.com/Magyargeo56/status/2121937274682126446"
+  },
+  {
+   "k": "tg:DPSUkr_36059",
+   "c": "E",
+   "t": "The occupiers lost at hide-and-seek again: border guard drone operators on the Prydniprovskyi axis",
+   "ids": [
+    "g83e767ce-41b4-49ff-b0e6-8c6670d25408"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/DPSUkr/36059",
+   "v": 1
+  },
+  {
+   "k": "tg:SKYWARS47_385",
+   "c": "E",
+   "t": "A race to destroy a \"Molniya\": Sky Wars of the 47th Brigade",
+   "ids": [
+    "g2208a629-33cc-4e8e-8c33-2a77e6631ea2"
+   ],
+   "y": "interceptor",
+   "m": "https://t.me/SKYWARS47/385",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34689",
+   "c": "A",
+   "t": "Fire at the Azov oil depot after a drone attack",
+   "ids": [
+    "g378fff5c-6178-43a9-970e-86df9681ec5d"
+   ],
+   "y": "fuel",
+   "m": "https://t.me/exilenova_plus/34689",
+   "v": 1
+  },
+  {
+   "k": "tg:soniah_hub_19340",
+   "c": "E",
+   "t": "Su-27 with a GBU causes a large-calibre panic for Russian drone operators in Bilytske",
+   "ids": [
+    "gacf68a8f-c4ce-47f7-9be3-a068e8d81a2c"
+   ],
+   "y": "airstrike",
+   "m": "https://t.me/soniah_hub/19340",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34747",
+   "c": "A",
+   "t": "Drone strike on the 330 kV \"Sadovaya\" substation in Kursk",
+   "ids": [
+    "gdaf6a3cf-f0d0-4c3d-8f93-d2ebc8c06d71"
+   ],
+   "y": "infra",
+   "m": "https://t.me/exilenova_plus/34747",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34804",
+   "c": "A",
+   "t": "Strike on the Crimean Bridge",
+   "ids": [
+    "g71a9bd61-c557-4222-9640-04762f2108ae"
+   ],
+   "y": "infra",
+   "m": "https://t.me/exilenova_plus/34804",
+   "v": 1
+  },
+  {
+   "k": "tg:oaembr46_3162",
+   "c": "E",
+   "t": "46th Brigade makes it a hot autumn for the enemy",
+   "ids": [
+    "g3e75e30c-6073-4986-a844-856547134737"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/oaembr46/3162",
+   "v": 1
+  },
+  {
+   "k": "tg:polk_210_7377",
+   "c": "E",
+   "t": "210th Regiment fighters find and destroy the occupiers among buildings, tree lines and hideouts",
+   "ids": [
+    "g860ece8f-ca4d-43b7-8c20-4bbd5995bcb8",
+    "g6f3f6c65-b82e-4a01-b121-b3bebc058a3c"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/polk_210/7377",
+   "v": 1
+  },
+  {
+   "k": "tg:shershni68_1195",
+   "c": "E",
+   "t": "The end crept up unnoticed. Or rather, it flew in: \"Dovbush Hornets\" of the 68th Brigade",
+   "ids": [
+    "gc5587730-e4c3-4236-bce8-c86ad82a7d04",
+    "gb017553e-9e2a-47f9-956d-2ce36c22660d",
+    "g7d1b98b0-0bbe-46b6-967c-3c3f307c01b7"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/shershni68/1195",
+   "v": 1
+  },
+  {
+   "k": "tg:ssternenko_66196",
+   "c": "E",
+   "t": "A very epic shootdown: \"Edelweiss\" brigade interceptor destroys a Shahed",
+   "ids": [
+    "g968e0f8b-e60f-4b78-9410-fc45614a3bc7"
+   ],
+   "y": "interceptor",
+   "m": "https://t.me/ssternenko/66196",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63115",
+   "c": "A",
+   "t": "Drone attack on the Gazprom Neftekhim Salavat petrochemical complex",
+   "ids": [
+    "g820e5d95-2c49-431d-857e-8b030ec7e12b"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/supernova_plus/63115"
+  },
+  {
+   "k": "x:2122556224202010973",
+   "c": "A",
+   "t": "Strike on the Crimean Bridge",
+   "ids": [
+    "g87d515c5-889e-4eab-97dc-7faf0092828a"
+   ],
+   "y": "infra",
+   "m": "https://x.com/Exilenova_plus/status/2122556224202010973",
+   "v": 1
+  },
+  {
+   "k": "x:2122686327300751641",
+   "c": "A",
+   "t": "Drone strike on energy infrastructure around Kursk",
+   "ids": [
+    "g2fa22a6b-b604-41c9-a995-ccec928f7e8b"
+   ],
+   "y": "infra",
+   "m": "https://x.com/JayinKyiv/status/2122686327300751641",
+   "v": 1
+  },
+  {
+   "k": "x:2122816089520226487",
+   "c": "E",
+   "t": "118th Brigade FPV hits a Russian communications antenna in Novokazankuvate",
+   "ids": [
+    "gcb8d73ce-ca09-4069-85a4-9c6db0a9bb66"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/juss_men/status/2122816089520226487",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_34808",
+   "c": "A",
+   "t": "413th \"Raid\" Regiment strike on Akhtubinsk air base",
+   "ids": [
+    "gca6b9fd0-fc7c-4d24-a3fb-4b0dbae595bf"
+   ],
+   "y": "airfield",
+   "m": "https://t.me/exilenova_plus/34808"
+  },
+  {
+   "k": "tg:exilenova_plus_34854",
+   "c": "A",
+   "t": "Drone attack on the Ilsky oil refinery",
+   "ids": [
+    "g344b0d59-8470-433b-a42b-adb3b448fe97"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/34854",
+   "v": 1
+  },
+  {
+   "k": "tg:kharkivnapriamok_5292",
+   "c": "E",
+   "t": "HIMARS strike on a Russian troop concentration at khutor Babka in Belgorod region",
+   "ids": [
+    "ga51af6f6-f79a-4ea1-a04b-8f2cf7562a34"
+   ],
+   "y": "missile strike",
+   "m": "https://t.me/kharkivnapriamok/5292",
+   "v": 1
+  },
+  {
+   "k": "tg:BatalionOfficial_1293",
+   "c": "E",
+   "t": "Behind this footage: the daily combat work of the 2nd Marine Battalion's pilots",
+   "ids": [
+    "gbae24688-92ba-467a-afb6-7ed467d2272c",
+    "g0ebbd2d8-8b10-4050-920d-e23b842b6817"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/BatalionOfficial/1293",
+   "v": 1
+  },
+  {
+   "k": "tg:kuaairbome8_1416",
+   "c": "E",
+   "t": "HIMARS wipes out a Russian battalion command post in Kursk region",
+   "ids": [
+    "gdaf435e5-c71b-459b-bed0-3d7fbb729858"
+   ],
+   "y": "command post hit",
+   "m": "https://t.me/kuaairbome8/1416",
+   "v": 1
+  },
+  {
+   "k": "tg:soniah_hub_19393",
+   "c": "E",
+   "t": "Su-27 with a GBU hits a Russian drone launch point in Bilytske",
+   "ids": [
+    "ge844f7dd-e561-4888-aeea-9a4ef56ec071"
+   ],
+   "y": "airstrike",
+   "m": "https://t.me/soniah_hub/19393",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63223",
+   "c": "A",
+   "t": "Attack on the Kaleykino oil pumping station near Almetyevsk",
+   "ids": [
+    "gce3cc1e4-29ca-4798-939f-378f401d9611"
+   ],
+   "y": "pipeline",
+   "m": "https://t.me/supernova_plus/63223",
+   "v": 1
+  },
+  {
+   "k": "tg:operationalcommandwest_2878",
+   "c": "E",
+   "t": "167th Brigade drone pilots comb every metre of the front for uninvited guests",
+   "ids": [
+    "gf5843aaa-95ff-4503-9fdd-329563f8487a"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/operationalcommandwest/2878",
+   "v": 1
+  },
+  {
+   "k": "tg:polk_210_7386",
+   "c": "E",
+   "t": "The occupiers try in vain to dig into the ruins: 210th Regiment burns out their positions",
+   "ids": [
+    "g0a5e6512-ddba-4b96-86f9-745a4c94cb44"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/polk_210/7386",
+   "v": 1
+  },
+  {
+   "k": "tg:robert_magyar_3003",
+   "c": "E",
+   "t": "\"Yobla of the week\", episode 70, from the pilots of the 414th \"Birds of Magyar\"",
+   "ids": [
+    "gccda41b9-5ca3-4e8c-a513-b73c736a3387"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/robert_magyar/3003",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63264",
+   "c": "A",
+   "t": "Drone attack on the Dorogobuzh chemical plant",
+   "ids": [
+    "g0d76a9f0-6cfb-4856-b2fb-35dc2c0c7fd4"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/supernova_plus/63264",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35011",
+   "c": "A",
+   "t": "Attack on a military base in Krasnodar",
+   "ids": [
+    "gfb7ef705-b102-4a33-92fc-fd17abaed9f4"
+   ],
+   "y": "military",
+   "m": "https://t.me/exilenova_plus/35011",
+   "v": 1
+  },
+  {
+   "k": "x:2124486993275224527",
+   "c": "A",
+   "t": "Corvette \"Merkury\" explodes in the port of Benghazi, Libya",
+   "ids": [
+    "g6ef2fdd0-0564-45a2-bb03-83a5a6c5182f"
+   ],
+   "y": "naval",
+   "m": "https://x.com/bayraktar_1love/status/2124486993275224527",
+   "v": 1
+  },
+  {
+   "k": "x:2124563755518357516",
+   "c": "A",
+   "t": "Corvette \"Merkury\" explodes in the port of Benghazi, Libya",
+   "ids": [
+    "g9e6cbeb4-0605-4e0f-9c86-cd5c0955254f"
+   ],
+   "y": "naval",
+   "m": "https://x.com/owl_insight_/status/2124563755518357516"
+  },
+  {
+   "k": "gc:g28ec0bff-37d9-40ba-822a-a29fd70f13ab",
+   "c": "A",
+   "t": "FP-2 strikes on a Russian headquarters at the \"Krasnaya Polyana\" holiday resort",
+   "ids": [
+    "g28ec0bff-37d9-40ba-822a-a29fd70f13ab"
+   ],
+   "y": "military",
+   "m": "https://www.youtube.com/watch?v=8eP2VG3zqVE"
+  },
+  {
+   "k": "tg:AptiAlaudinovAKHMAT_25198",
+   "c": "R",
+   "t": "Russian \"Akhmat\" footage near Vovchanski Khutory",
+   "ids": [
+    "gb37f4feb-b962-427c-90f9-bde088acbec0"
+   ],
+   "m": "https://t.me/AptiAlaudinovAKHMAT/25198",
+   "v": 1
+  },
+  {
+   "k": "tg:DeepStateUA_24021",
+   "c": "E",
+   "t": "67th Brigade \"Iron Falcons\" hits Russian infantry and drones near Malynivka",
+   "ids": [
+    "gf8def805-b16c-4ad5-9b6e-c52b774443fb"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/DeepStateUA/24021",
+   "v": 1
+  },
+  {
+   "k": "tg:PERUN_42_429",
+   "c": "E",
+   "t": "Some hold talks. Some hold the economic front. Team Perun holds our land",
+   "ids": [
+    "gd8b50ec4-dbcd-426d-92e3-532816029da0"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/PERUN_42/429",
+   "v": 1
+  },
+  {
+   "k": "tg:belpepel_27104",
+   "c": "A",
+   "t": "Drone strike on a cell tower in Maisky near Belgorod",
+   "ids": [
+    "gdda69f88-5961-406d-9808-d5cabad999ab"
+   ],
+   "y": "infra",
+   "m": "https://t.me/belpepel/27104",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35136",
+   "c": "E",
+   "t": "Hitting logistics routes in the occupied territories",
+   "ids": [
+    "g4df389ad-4b86-4fa6-98f4-b6f2291caf57"
+   ],
+   "y": "logistics hit",
+   "m": "https://t.me/exilenova_plus/35136",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35227",
+   "c": "A",
+   "t": "Drone attack on the Syzran oil refinery",
+   "ids": [
+    "g0cfb6f3a-989b-421f-9de6-bf29ebec9e3d"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/35227"
+  },
+  {
+   "k": "x:2124786761679163414",
+   "c": "A",
+   "t": "Drone attack on the Perm oil refinery",
+   "ids": [
+    "g74cb05ad-70ee-495b-950a-8ff6ce9dcce4"
+   ],
+   "y": "refinery",
+   "m": "https://x.com/Magyargeo56/status/2124786761679163414",
+   "v": 1
+  },
+  {
+   "k": "x:2124807239181730119",
+   "c": "A",
+   "t": "Drone attack on the Perm oil refinery",
+   "ids": [
+    "gb1700c25-e72a-41ad-92a4-a9f014865b5c"
+   ],
+   "y": "refinery",
+   "m": "https://x.com/Magyargeo56/status/2124807239181730119",
+   "v": 1
+  },
+  {
+   "k": "x:2125010852612813021",
+   "c": "E",
+   "t": "\"Freedom of Russia\" Legion FPV strikes near Nesteryanka",
+   "ids": [
+    "gf3300a2a-91eb-40ef-ab6b-b55390973a55",
+    "g9e583e71-3308-4d3a-9c1f-932569edfec2"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/Vlad_23456/status/2125010852612813021",
+   "v": 1
+  },
+  {
+   "k": "tg:KrasnolimanskyFront_20545",
+   "c": "R",
+   "t": "Russian \"Varyag\" strike on a claimed Ukrainian drone control point in Raihorodok",
+   "ids": [
+    "g78132e9a-2ccb-443d-958f-b2e031395c5f"
+   ],
+   "m": "https://t.me/KrasnolimanskyFront/20545",
+   "v": 1
+  },
+  {
+   "k": "tg:Skelya_1OSHB_67",
+   "c": "E",
+   "t": "Small groups, quietly: 425th \"Skelia\" pilots catch Russians infiltrating tree lines",
+   "ids": [
+    "g27bf7452-9f85-4526-8656-f4802b9691e6"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/Skelya_1OSHB/67",
+   "v": 1
+  },
+  {
+   "k": "tg:VARTOVI_36_994",
+   "c": "E",
+   "t": "Finding the enemy and turning him into General Staff statistics: \"Vartovi\" of the Mykolaiv marines",
+   "ids": [
+    "ge478f024-f9ce-477a-8c90-473abb64829a",
+    "ga890d94a-7273-42aa-b1e9-701fc023bd8a"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/VARTOVI_36/994",
+   "v": 1
+  },
+  {
+   "k": "tg:actual_energodar_9627",
+   "c": "E",
+   "t": "FPV strike on the occupation city council in Enerhodar",
+   "ids": [
+    "g428f9e3f-734f-4c22-9510-975f2714b55f"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/actual_energodar/9627",
+   "v": 1
+  },
+  {
+   "k": "x:2125311072127336935",
+   "c": "E",
+   "t": "A Ukrainian battalion commander films in Kupiansk-Vuzlovyi",
+   "ids": [
+    "g732f490a-79bd-4e41-a64f-df3ceba1f485"
+   ],
+   "y": "situation report",
+   "m": "https://x.com/99Dominik_/status/2125311072127336935",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35244",
+   "c": "A",
+   "t": "Drone attack on the Novoshakhtinsk oil refinery",
+   "ids": [
+    "gf3468612-3e2f-4370-b17e-cc32325b0129"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/exilenova_plus/35244",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63500",
+   "c": "A",
+   "t": "Drone attack on the Kuibyshev oil refinery in Samara",
+   "ids": [
+    "gaffeb3a9-c0e4-40ac-a209-8a46c583af4d"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/supernova_plus/63500",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63502",
+   "c": "A",
+   "t": "Drone attack on the Kuibyshev oil refinery in Samara",
+   "ids": [
+    "g2d977ee8-cdc0-49ee-ba6b-e1000991e4c8"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/supernova_plus/63502"
+  },
+  {
+   "k": "gc:g9f8c07e2-d42c-479f-9d4d-87e19887da73",
+   "c": "A",
+   "t": "Drone attack on the Slavyansk-on-Kuban oil refinery",
+   "ids": [
+    "g9f8c07e2-d42c-479f-9d4d-87e19887da73"
+   ],
+   "y": "refinery"
+  },
+  {
+   "k": "tg:Brigada_VARYAG_379",
+   "c": "E",
+   "t": "Ukrainian UGV retrieves Russian prisoners near Odarivka",
+   "ids": [
+    "g27dd24c5-e58e-4e70-934d-b59908546153"
+   ],
+   "y": "pow / surrender",
+   "m": "https://t.me/Brigada_VARYAG/379",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35325",
+   "c": "A",
+   "t": "Fire at the Subkhankulovo oil pumping station",
+   "ids": [
+    "gab550fc8-8b8f-45b4-bdba-8a09a1fefefa"
+   ],
+   "y": "pipeline",
+   "m": "https://t.me/exilenova_plus/35325"
+  },
+  {
+   "k": "tg:ombr_28_3532",
+   "c": "E",
+   "t": "From Kostiantynivka to hell: 28th Brigade artillery at work",
+   "ids": [
+    "g9cca2fd2-27b4-41c9-80c5-606eef1844e1",
+    "g2bbab4c7-e766-4088-a9f8-63c6895cf5bd",
+    "g187c0e92-041b-478c-85fa-247fa2dce8d3",
+    "g0917393c-56c3-49b9-a7e0-77f57bd4c472"
+   ],
+   "y": "artillery",
+   "m": "https://t.me/ombr_28/3532",
+   "v": 1
+  },
+  {
+   "k": "tg:soniah_hub_19508",
+   "c": "E",
+   "t": "Mirage jets destroy a Russian drone launch point with AASM Hammer bombs in Mala Tokmachka",
+   "ids": [
+    "g1690fd81-7a3c-4d34-a9de-e2a70ba656f1"
+   ],
+   "y": "airstrike",
+   "m": "https://t.me/soniah_hub/19508",
+   "v": 1
+  },
+  {
+   "k": "tg:MSP1465_1139",
+   "c": "R",
+   "t": "Russian 1465th Regiment drone strikes on Ukrainian soldiers in Kostiantynivka",
+   "ids": [
+    "g8a3a75fe-7ba5-41ff-8c60-c11743487ce8",
+    "g164fa230-52fe-4bf2-8040-0e7db9642204"
+   ],
+   "m": "https://t.me/MSP1465/1139",
+   "v": 1
+  },
+  {
+   "k": "tg:azov_brigade_ngu_2060",
+   "c": "E",
+   "t": "\"Azov\" crews fly the Sokil reconnaissance wing",
+   "ids": [
+    "g43922867-21b7-4f59-858c-e2f3961bf77e"
+   ],
+   "y": "recon",
+   "m": "https://t.me/azov_brigade_ngu/2060",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35348",
+   "c": "A",
+   "t": "Drone attack on the Yefremov synthetic rubber plant",
+   "ids": [
+    "ge9c8247f-ce3d-412c-99c1-7bdac31a3417"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/exilenova_plus/35348",
+   "v": 1
+  },
+  {
+   "k": "tg:polk_210_7396",
+   "c": "E",
+   "t": "210th Regiment waits until a whole Russian group gathers in one building, then strikes",
+   "ids": [
+    "g7e500e1d-a2d2-4722-bc77-b221d5b25fe0"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/polk_210/7396",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63559",
+   "c": "A",
+   "t": "Drone attack on the Yefremov synthetic rubber plant",
+   "ids": [
+    "gfb50fb83-917f-4f45-aa5e-f703bbf739c5"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/supernova_plus/63559",
+   "v": 1
+  },
+  {
+   "k": "tg:voin_dv_22202",
+   "c": "R",
+   "t": "Russian airstrikes on Ukrainian positions near Zhovta Krucha",
+   "ids": [
+    "gc654fccb-0a04-40a1-8b15-3e061b9ce5d9"
+   ],
+   "m": "https://t.me/voin_dv/22202",
+   "v": 1
+  },
+  {
+   "k": "tg:luftwaffe422_1297",
+   "c": "E",
+   "t": "422 LUFTWAFFE mid-range strikes with DIU and SOF burn \"Rubikon\" positions and command posts",
+   "ids": [
+    "g902d1410-8aaf-4988-b6f1-1560da60b7c8"
+   ],
+   "y": "mid-range strike",
+   "m": "https://t.me/luftwaffe422/1297"
+  },
+  {
+   "k": "tg:ombr41_3584",
+   "c": "E",
+   "t": "41st Brigade drone operators find and hit a Russian drone pilots' hideout and \"airfield\"",
+   "ids": [
+    "g039f41da-9b9b-4ce5-a987-967b702a148e"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ombr41/3584",
+   "v": 1
+  },
+  {
+   "k": "tg:rotafavorit_673",
+   "c": "E",
+   "t": "Our drones catch up with enemy UAVs and send them to the ground",
+   "ids": [
+    "gd4651b36-8fcc-4490-999c-be654b9659dc"
+   ],
+   "y": "interceptor",
+   "m": "https://t.me/rotafavorit/673",
+   "v": 1
+  },
+  {
+   "k": "x:2127172390266220644",
+   "c": "E",
+   "t": "\"Vyriy\" unit of the 241st Brigade hits Russian soldiers south of Zaporizhzhia",
+   "ids": [
+    "g83d26f06-f71d-41c1-bccd-e1eea499152b"
+   ],
+   "y": "uav attack",
+   "m": "https://x.com/blinzka/status/2127172390266220644",
+   "v": 1
+  },
+  {
+   "k": "tg:BBpS_28_1198",
+   "c": "E",
+   "t": "A new compilation of November strikes: a hot winter begins",
+   "ids": [
+    "g71d74032-cc5c-486b-8752-7d710b1ac1fb",
+    "g3ad3c6c5-d093-4a7d-869c-7dc0fb5b9da2"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/BBpS_28/1198",
+   "v": 1
+  },
+  {
+   "k": "tg:corps7DSHV_1903",
+   "c": "E",
+   "t": "\"APACHI\" disrupt supplies of Russian units on the Huliaipole axis",
+   "ids": [
+    "gd58564d9-abe8-4814-94ba-d5f48dc113ec"
+   ],
+   "y": "logistics hit",
+   "m": "https://t.me/corps7DSHV/1903",
+   "v": 1
+  },
+  {
+   "k": "tg:ivanfrankogroup_250",
+   "c": "E",
+   "t": "Driving \"skills\" of the Los Svetlodarsk Vagos",
+   "ids": [
+    "gb9461f30-618a-4f42-8fba-96f98a3de5c5"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ivanfrankogroup/250",
+   "v": 1
+  },
+  {
+   "k": "tg:official24ombr_2977",
+   "c": "E",
+   "t": "Chasiv Yar axis, operational situation: the enemy keeps trying to infiltrate",
+   "ids": [
+    "gab8d10b5-8d77-4158-8234-299d411bcb41"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/official24ombr/2977",
+   "v": 1
+  },
+  {
+   "k": "tg:official24ombr_3003",
+   "c": "E",
+   "t": "Chasiv Yar axis, operational situation: the enemy assaults under cover of snowfall",
+   "ids": [
+    "g1d89887b-16a6-4602-a70b-db65ded3af71",
+    "gb223bda3-3911-4ed4-9c70-3911dff82949"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/official24ombr/3003",
+   "v": 1
+  },
+  {
+   "k": "tg:official55oabr_381",
+   "c": "E",
+   "t": "Enemy drone launch points are among the \"fattest\" targets of the war today",
+   "ids": [
+    "g5330c864-6728-497c-8fb2-28ac3b23ee35"
+   ],
+   "y": "artillery",
+   "m": "https://t.me/official55oabr/381",
+   "v": 1
+  },
+  {
+   "k": "tg:soniah_hub_19554",
+   "c": "E",
+   "t": "Ukrainian airstrike on Bilytske",
+   "ids": [
+    "g2f256c91-b5b0-4f34-ae1d-ba3f23fca2e8"
+   ],
+   "y": "airstrike",
+   "m": "https://t.me/soniah_hub/19554",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63664",
+   "c": "X",
+   "t": "Air defence active over Kirovsk, Leningrad region, no hit shown",
+   "ids": [
+    "ga3e6aa41-3655-4470-b736-b874e69ac0e4"
+   ],
+   "m": "https://t.me/supernova_plus/63664",
+   "v": 1
+  },
+  {
+   "k": "x:2128523934740132236",
+   "c": "E",
+   "t": "129th Heavy Mechanized Brigade FPV drones destroy a Russian KamAZ \"Phoenix\" armoured vehicle near Babka",
+   "ids": [
+    "g7b57228f-b60c-4e90-93a0-c683b2be5c39"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/99Dominik_/status/2128523934740132236",
+   "v": 1
+  },
+  {
+   "k": "tg:Wormbusters_891",
+   "c": "E",
+   "t": "\"Wormbusters\" UAV kills three Russian soldiers",
+   "ids": [
+    "g34b84271-0c74-4c38-815a-01c086cc56bd"
+   ],
+   "y": "personnel hit",
+   "m": "https://t.me/Wormbusters/891",
+   "v": 1
+  },
+  {
+   "k": "tg:legion_33_OMBR_178",
+   "c": "E",
+   "t": "One more month together: \"Legion\" of the 33rd Brigade",
+   "ids": [
+    "g874a950a-e1ce-47f7-a005-6da0ec16c23c"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/legion_33_OMBR/178",
+   "v": 1
+  },
+  {
+   "k": "tg:polk_210_7401",
+   "c": "E",
+   "t": "This autumn the 210th Regiment gathered a rich harvest of destroyed occupiers",
+   "ids": [
+    "ge367369e-53c6-4d3a-aa20-18ed1b40c8e2"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/polk_210/7401",
+   "v": 1
+  },
+  {
+   "k": "tg:sunstrike_official_201",
+   "c": "E",
+   "t": "BM-35 drones that never made it: \"Sunstrike\" interceptors",
+   "ids": [
+    "g61b935cb-acb9-4054-aefc-be8e3b6a2716"
+   ],
+   "y": "interceptor",
+   "m": "https://t.me/sunstrike_official/201",
+   "v": 1
+  },
+  {
+   "k": "tg:ua_42nd_ombr_1160",
+   "c": "E",
+   "t": "Minus one more enemy self-propelled gun: 42nd Brigade pilots cannot be stopped",
+   "ids": [
+    "g2ec61bd2-ac8a-4c7b-bd94-974bb7004ab2"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ua_42nd_ombr/1160",
+   "v": 1
+  },
+  {
+   "k": "x:2127609818009452731",
+   "c": "R",
+   "t": "Russian footage of destroyed Ukrainian vehicles near Rodynske",
+   "ids": [
+    "gced0244d-f5f6-4f69-ae2c-326d81991662",
+    "g816f04fa-c104-41ce-84c2-7904b6cadf8a"
+   ],
+   "m": "https://x.com/ug_chelsea/status/2127609818009452731",
+   "v": 1
+  },
+  {
+   "k": "x:2127758674303373486",
+   "c": "E",
+   "t": "\"Eros Pista\" watches a Russian soldier enter a house, then hits it with several FPVs near Prymorske",
+   "ids": [
+    "g51b9af26-161f-46e3-91a2-5f2bdf202d92"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/Bielitzling/status/2127758674303373486",
+   "v": 1
+  },
+  {
+   "k": "x:2128387621734715626",
+   "c": "X",
+   "t": "Destruction in Sloviansk, not a Ukrainian action",
+   "ids": [
+    "gfd6fe413-e5e9-4bdc-aae1-cf3c98805473"
+   ],
+   "m": "https://x.com/TuiteroMartin/status/2128387621734715626",
+   "v": 1
+  },
+  {
+   "k": "tg:Lynx25stories_300",
+   "c": "E",
+   "t": "From assault operations to flying recon drones: \"Botsman\", UAV operator of the 25th \"Lynx\" Regiment",
+   "ids": [
+    "gf77dab44-8016-4ebe-afd8-f96eed157675",
+    "gf6267de4-64dd-41c5-8219-984960d85683"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/Lynx25stories/300",
+   "v": 1
+  },
+  {
+   "k": "tg:VARTOVI_36_998",
+   "c": "E",
+   "t": "A month of our work in numbers and footage: \"Vartovi\" battalion",
+   "ids": [
+    "g86bcff7a-9cf8-4e22-a86b-7b312926a77a"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/VARTOVI_36/998",
+   "v": 1
+  },
+  {
+   "k": "tg:batallionnnn_1340",
+   "c": "E",
+   "t": "The first snow covered Kupiansk, but did not cool our operators",
+   "ids": [
+    "g9e8c14f6-fed1-4270-90de-0006b2e8bd9a"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/batallionnnn/1340",
+   "v": 1
+  },
+  {
+   "k": "tg:official55oabr_399",
+   "c": "E",
+   "t": "First days of December: artillery on shelters, drones on assault troops, and a first KUB-10ME destroyed",
+   "ids": [
+    "g7b4aad2e-821c-42d0-bff9-55017a4a0395",
+    "g667b3a89-77c3-4790-be59-ce99dc3dd09e",
+    "gfa22b8c5-8782-41e6-bda7-d8ee085e5389",
+    "g779ea88e-ca71-4d00-b627-5ef5dc394864",
+    "ge2d1cb42-f5da-44d5-873e-eaddee3a8d90"
+   ],
+   "y": "artillery",
+   "m": "https://t.me/official55oabr/399",
+   "v": 1
+  },
+  {
+   "k": "tg:wardenbatt_87",
+   "c": "E",
+   "t": "BM-27 \"Uragan\" destroyed by FPV strikes near Zavitne Bazhannia",
+   "ids": [
+    "g0b77373c-6a88-44f1-bf5f-cc859f45c8f7"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/wardenbatt/87",
+   "v": 1
+  },
+  {
+   "k": "x:2128181447383027730",
+   "c": "E",
+   "t": "39th Brigade FPVs hit buildings in the Kupiansk area",
+   "ids": [
+    "gf53447d2-fcd6-40f1-a439-fc1816444057",
+    "g7421dd2b-c963-4c80-9d27-60071981e1b9"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/Bielitzling/status/2128181447383027730",
+   "v": 1
+  },
+  {
+   "k": "x:2128571950104449057",
+   "c": "E",
+   "t": "National Guard \"Omega 3\" attacks Russian light vehicles in Bakhmut",
+   "ids": [
+    "gb23ebbbe-3294-480d-8b55-4597b06841ed",
+    "ga594c012-80ab-456b-93a7-6a615aa2108f",
+    "g5057a96f-bce7-4337-9c3e-f063fa17511f"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/meowqai/status/2128571950104449057",
+   "v": 1
+  },
+  {
+   "k": "tg:mapukrdailyupdate_11368",
+   "c": "E",
+   "t": "Masters of fire and steel: \"Dnipro-1\" Fire Support Regiment of the \"Lyut\" brigade",
+   "ids": [
+    "g0916b744-7c92-4392-8b9c-bbe0881e1e49"
+   ],
+   "y": "artillery",
+   "m": "https://t.me/mapukrdailyupdate/11368",
+   "v": 1
+  },
+  {
+   "k": "x:2128994187022389295",
+   "c": "E",
+   "t": "\"Kruk\" unit of the \"Lyut\" brigade drops mines on Russian positions in Kostiantynivka",
+   "ids": [
+    "gda5944e8-2bdb-49e4-bbb1-3874c49eae1f",
+    "g88cf12b3-6e2e-425b-8cc6-fcc014052d5a"
+   ],
+   "y": "drone bombing",
+   "m": "https://x.com/Bielitzling/status/2128994187022389295",
+   "v": 1
+  },
+  {
+   "k": "tg:bureviy_brigade_5623",
+   "c": "E",
+   "t": "Artillery changes with the war but keeps its role: a \"Burevii\" battery commander",
+   "ids": [
+    "gb0b1fcac-ec67-4683-8c5f-05eea0915bf8",
+    "g55309366-b206-4527-8d87-d7a9c5f34f55"
+   ],
+   "y": "artillery",
+   "m": "https://t.me/bureviy_brigade/5623",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35661",
+   "c": "A",
+   "t": "Drone attack on the 53rd GRAU arsenal near Dzerzhinsk",
+   "ids": [
+    "gaa6c8b47-56ec-4f9c-ae29-30abd106ad42"
+   ],
+   "y": "military",
+   "m": "https://t.me/exilenova_plus/35661"
+  },
+  {
+   "k": "tg:glebnikitin_nn_11108",
+   "c": "A",
+   "t": "Drone attack on the Sverdlov plant in Dzerzhinsk",
+   "ids": [
+    "gd557dc28-cc61-4583-9100-4634ad8b556f"
+   ],
+   "y": "defense",
+   "m": "https://t.me/glebnikitin_nn/11108"
+  },
+  {
+   "k": "tg:icpbtrubicon_3325",
+   "c": "R",
+   "t": "Russian \"Rubikon\" heavy-drone strikes on Ukrainian positions",
+   "ids": [
+    "gefa154a5-9f2f-4192-adad-c62e1beaa5f2",
+    "gb65c897f-2a32-4c70-a90f-eae5bae224da"
+   ],
+   "m": "https://t.me/icpbtrubicon/3325",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63744",
+   "c": "A",
+   "t": "Drone attack on the Sverdlov plant in Dzerzhinsk",
+   "ids": [
+    "g0ca2ebcc-bb81-4ec3-b63e-432e75bad922"
+   ],
+   "y": "defense",
+   "m": "https://t.me/supernova_plus/63744",
+   "v": 1
+  },
+  {
+   "k": "tg:zgraya_2bmp_145",
+   "c": "E",
+   "t": "\"Zghraia\" battalion destroys a Russian MT-LB near Novopavlivka",
+   "ids": [
+    "g27d2e1ec-b595-4e7a-8a46-bf25e1e59028"
+   ],
+   "y": "armor hit",
+   "m": "https://t.me/zgraya_2bmp/145",
+   "v": 1
+  },
+  {
+   "k": "x:2128868545316495810",
+   "c": "E",
+   "t": "\"Black Mamba\" watches an explosion at a Russian position north of Dobropillia",
+   "ids": [
+    "g31c1dd0c-92ba-4315-aa1c-b6e87dc63491"
+   ],
+   "y": "uav attack",
+   "m": "https://x.com/Bielitzling/status/2128868545316495810",
+   "v": 1
+  },
+  {
+   "k": "x:2128881092564238437",
+   "c": "E",
+   "t": "UAS unit \"Shadow\" drone drop hits a house in Hannivka",
+   "ids": [
+    "gd3f2f5df-ec5f-4d6b-8342-f74132d64957"
+   ],
+   "y": "drone bombing",
+   "m": "https://x.com/Bielitzling/status/2128881092564238437",
+   "v": 1
+  },
+  {
+   "k": "x:2128980726196633648",
+   "c": "E",
+   "t": "\"Wings of Revenge\" of the 81st Brigade drops explosives on a house in Pyskunivka",
+   "ids": [
+    "gad8e38df-eb97-40ba-8a66-afeb372ebe5c"
+   ],
+   "y": "drone bombing",
+   "m": "https://x.com/Bielitzling/status/2128980726196633648",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35719",
+   "c": "A",
+   "t": "Drone attack on the Redkino Experimental Plant",
+   "ids": [
+    "g51fa0410-c037-403f-ae28-a21a55211ed4"
+   ],
+   "y": "defense",
+   "m": "https://t.me/exilenova_plus/35719",
+   "v": 1
+  },
+  {
+   "k": "tg:ovmbr125_3234",
+   "c": "E",
+   "t": "Destination for the occupiers: in the lens of the 125th Brigade's FPVs",
+   "ids": [
+    "g44908f6c-a4b1-4f33-a643-58095525134c"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ovmbr125/3234",
+   "v": 1
+  },
+  {
+   "k": "tg:rozvidka_noem_27209",
+   "c": "E",
+   "t": "Minus a Molniya, plus a life saved",
+   "ids": [
+    "gffd177f2-553b-4068-a6c3-b057243bed1b"
+   ],
+   "y": "interceptor",
+   "m": "https://t.me/rozvidka_noem/27209",
+   "v": 1
+  },
+  {
+   "k": "tg:rug_international_739",
+   "c": "E",
+   "t": "A fighter keeps evacuating a wounded comrade on a motorcycle after hitting a mine near Monachynivka",
+   "ids": [
+    "gbcbb5668-7792-4af6-82a7-2ad99300431c",
+    "g8e4f5ded-6c26-4747-88c3-298d4a2b4282"
+   ],
+   "y": "evacuation",
+   "m": "https://t.me/rug_international/739",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63789",
+   "c": "A",
+   "t": "Drone attack on the Redkino Experimental Plant",
+   "ids": [
+    "g9a190a2e-8f4f-409f-b73d-ff041a909717"
+   ],
+   "y": "defense",
+   "m": "https://t.me/supernova_plus/63789",
+   "v": 1
+  },
+  {
+   "k": "tg:test428obbps_621",
+   "c": "E",
+   "t": "Working together for results: 428th \"Shadow\" Battalion hits a basement in Kupiansk",
+   "ids": [
+    "g8afc943b-9dc3-4f41-a183-16a94b83a2c0"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/test428obbps/621",
+   "v": 1
+  },
+  {
+   "k": "tg:BBS_110_806",
+   "c": "E",
+   "t": "Illegal parcel delivery? Saint Nicholas does not approve",
+   "ids": [
+    "gf33e6e2a-bb38-44fb-a746-3cfceb662f30"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/BBS_110/806",
+   "v": 1
+  },
+  {
+   "k": "tg:ab3brigade_15801",
+   "c": "E",
+   "t": "The occupiers could not carry this match: \"NC13\" strike UGVs of the Third Assault Brigade",
+   "ids": [
+    "g570386f2-166e-4e49-8638-18c9f44ca213"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/ab3brigade/15801",
+   "v": 1
+  },
+  {
+   "k": "tg:br58ua_3974",
+   "c": "E",
+   "t": "Another bad day for the occupiers on the Kharkiv axis: 58th Brigade",
+   "ids": [
+    "gea81bb3e-a121-45a5-ab71-f68de0b9e157"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/br58ua/3974",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35718",
+   "c": "A",
+   "t": "Drone attack on the Redkino Experimental Plant",
+   "ids": [
+    "g5b2e59bb-c3df-43f8-aea4-b44c83f8c7d2"
+   ],
+   "y": "defense",
+   "m": "https://t.me/exilenova_plus/35718",
+   "v": 1
+  },
+  {
+   "k": "tg:kuaairbome8_1483",
+   "c": "E",
+   "t": "Two Russian Msta-S in a week: HIMARS strike near Opanasivka",
+   "ids": [
+    "g92dfaab9-90b1-4b93-b21d-22690620d611"
+   ],
+   "y": "missile strike",
+   "m": "https://t.me/kuaairbome8/1483",
+   "v": 1
+  },
+  {
+   "k": "tg:ombr160_2045",
+   "c": "E",
+   "t": "Every moving enemy \"tin can\" becomes a target for our pilots: 160th Brigade",
+   "ids": [
+    "g885dcc2f-7f4a-4274-845c-4dc8c52e2adc"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ombr160/2045",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63810",
+   "c": "A",
+   "t": "Drone attack on the Ufa oil refinery",
+   "ids": [
+    "g07b75263-2409-496c-a67b-4b3e6cf8d55c"
+   ],
+   "y": "refinery",
+   "m": "https://t.me/supernova_plus/63810",
+   "v": 1
+  },
+  {
+   "k": "tg:tro119ua_268",
+   "c": "E",
+   "t": "A week in numbers and ruins: results of the 119th Brigade and neighbouring units",
+   "ids": [
+    "gc6e981e3-6aa6-4b4d-b44a-9333e6190ea7",
+    "g6c592307-6747-419e-9d3c-43ed6424fbbf",
+    "g1455b104-23b0-42f4-87d6-f0d2033fc065"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/tro119ua/268",
+   "v": 1
+  },
+  {
+   "k": "tg:Assault_Battalion_1_862",
+   "c": "E",
+   "t": "Teamwork destroys the enemy faster: 92nd Brigade assault battalions in Polohy",
+   "ids": [
+    "gc44fcf6c-0cae-4ca6-a655-a24e8dfbac99",
+    "g9451a7d0-65c6-4ad0-83a7-d35c86e687d7",
+    "g27ebe816-6558-41e8-a576-a9d4fd5569af"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/Assault_Battalion_1/862",
+   "v": 1
+  },
+  {
+   "k": "tg:SJTF_Odes_15711",
+   "c": "E",
+   "t": "Destroying the enemy in the \"South\" operational zone",
+   "ids": [
+    "g473abfff-4f3b-4baf-81b9-c0c85c7556bb"
+   ],
+   "y": "personnel hit",
+   "m": "https://t.me/SJTF_Odes/15711",
+   "v": 1
+  },
+  {
+   "k": "tg:andriyshTime_71513",
+   "c": "E",
+   "t": "Berdiansk: night drone attack on warehouses, ammunition detonations",
+   "ids": [
+    "g6d1eac42-9eb1-4837-8f4f-f771ab38804c"
+   ],
+   "y": "ammo depot hit",
+   "m": "https://t.me/andriyshTime/71513"
+  },
+  {
+   "k": "tg:ombr72_12825",
+   "c": "E",
+   "t": "\"Infiltration\" sounds solid until someone asks to see how it went",
+   "ids": [
+    "g5c14ae61-dfd4-482c-997c-aca00e024187"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ombr72/12825",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63863",
+   "c": "A",
+   "t": "Drone attack on a fuel depot in Dinskaya",
+   "ids": [
+    "g8d2ddf83-5f81-4301-9150-576d257eb926"
+   ],
+   "y": "fuel",
+   "m": "https://t.me/supernova_plus/63863",
+   "v": 1
+  },
+  {
+   "k": "x:2130257240301187561",
+   "c": "E",
+   "t": "DIU \"Ghosts\" keep dismantling Russian military logistics",
+   "ids": [
+    "gf1bceaae-ed2b-4ae9-8205-54ec7f1fbbf2"
+   ],
+   "y": "logistics hit",
+   "m": "https://x.com/DI_Ukraine/status/2130257240301187561",
+   "v": 1
+  },
+  {
+   "k": "tg:Centr_omega_NGU_11437",
+   "c": "E",
+   "t": "Day and night, heavy drones of \"Omega 2\" bring retribution to the enemy",
+   "ids": [
+    "gc090bb9a-6434-4cec-8705-de54f69fb00a",
+    "g63d4728f-c504-4981-83c5-48876a965d07"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/Centr_omega_NGU/11437",
+   "v": 1
+  },
+  {
+   "k": "tg:SJTF_Odes_15716",
+   "c": "E",
+   "t": "General Oleh Honcharuk in Kushuhum: claims that the occupiers are nearing Zaporizhzhia are fake",
+   "ids": [
+    "g3dac5b0b-8b42-43f4-9506-651139c935df",
+    "g0fe1dea3-3555-44f5-8254-6be539206d4d"
+   ],
+   "y": "official statement",
+   "m": "https://t.me/SJTF_Odes/15716",
+   "v": 1
+  },
+  {
+   "k": "tg:ab3army_7733",
+   "c": "E",
+   "t": "Two motorized assaults in two days: 63rd Brigade foils Russian dashes toward Lyman",
+   "ids": [
+    "g7590884f-799b-4013-8695-216ab138a323",
+    "g4b78e37a-fba2-445c-b412-d3c9bd561b29",
+    "g36bfb3c9-a785-41bd-b1a5-31c9d66f7dc3",
+    "g079bf4d9-5969-42d7-a370-27a63e71d46a",
+    "g01be2d26-0d57-49ee-8942-fa9d283a1db1"
+   ],
+   "y": "advance stopped",
+   "m": "https://t.me/ab3army/7733",
+   "v": 1
+  },
+  {
+   "k": "tg:caucasusLegion_1944",
+   "c": "E",
+   "t": "The \"Caucasus Legion\" keeps destroying enemy targets",
+   "ids": [
+    "gad901245-632d-4954-a829-c5cb7ff8a2b1",
+    "g42743083-57a9-42de-bc30-b75111aece96"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/caucasusLegion/1944",
+   "v": 1
+  },
+  {
+   "k": "tg:ghost_of_khortytsia_485",
+   "c": "E",
+   "t": "GHOST DROPS vol. 9: \"Phantom of Khortytsia\" battalion",
+   "ids": [
+    "g326752a6-0fd8-4f6c-97e9-89f264ba4370"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ghost_of_khortytsia/485",
+   "v": 1
+  },
+  {
+   "k": "tg:hyperion63_264",
+   "c": "E",
+   "t": "End of the route: HYPERION FPV crews of the 63rd Brigade on the hunt again",
+   "ids": [
+    "gc85600cc-542e-4f30-a9f0-e42f8cb063e4"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/hyperion63/264",
+   "v": 1
+  },
+  {
+   "k": "tg:kara_nebesna72_95",
+   "c": "E",
+   "t": "Strikes on enemy shelters and personnel near Novaya Tavolzhanka",
+   "ids": [
+    "gb8a9b7bb-2ff0-492b-9e95-ba1a36b34b99",
+    "g5cff496d-73a1-4ea1-96ba-30fa14a377f1"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/kara_nebesna72/95",
+   "v": 1
+  },
+  {
+   "k": "tg:kharkivnapriamok_5595",
+   "c": "E",
+   "t": "\"Kara Nebesna\" drone operators hit enemy shelters on the Liptsy axis",
+   "ids": [
+    "g0cdc7893-8c3e-4f76-8951-1a12e9b398d1"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/kharkivnapriamok/5595",
+   "v": 1
+  },
+  {
+   "k": "tg:ompbr57_2584",
+   "c": "E",
+   "t": "The swamp dwellers crawled into the abandoned buildings of Vovchansk again: 57th Brigade artillery smokes them out",
+   "ids": [
+    "gf1492373-47c8-4da1-a2ac-312e4d0ef836",
+    "gd6a4af2d-ee6c-4485-bacc-f91550ef09fc",
+    "gb2766f31-4919-43b7-ad8b-5bf8f245e3c2",
+    "g50dcff3b-746e-40ef-9c59-bfca5d75e6c7"
+   ],
+   "y": "artillery",
+   "m": "https://t.me/ompbr57/2584",
+   "v": 1
+  },
+  {
+   "k": "tg:soniah_hub_19760",
+   "c": "E",
+   "t": "MiG-29MU strikes a forward Russian command post near Strilecha",
+   "ids": [
+    "g56ab6414-45ee-4206-a906-6d406fb2ee48"
+   ],
+   "y": "airstrike",
+   "m": "https://t.me/soniah_hub/19760",
+   "v": 1
+  },
+  {
+   "k": "tg:talion_army_452",
+   "c": "E",
+   "t": "\"TALION\" hits enemy waiting FPV drones and shelters in Kupiansk",
+   "ids": [
+    "g7c34c850-6f2b-4cee-82ee-f2c16764287e"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/talion_army/452",
+   "v": 1
+  },
+  {
+   "k": "tg:BatalionOfficial_1317",
+   "c": "E",
+   "t": "2nd Battalion of the 36th Marine Brigade pilots track the enemy every day",
+   "ids": [
+    "gb35c2eb5-ff02-45c5-9099-8a817eba4f8e"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/BatalionOfficial/1317",
+   "v": 1
+  },
+  {
+   "k": "tg:corps7DSHV_1949",
+   "c": "E",
+   "t": "25th Airborne Brigade repels a \"banzai attack\" of Russian assault troops on motorcycles",
+   "ids": [
+    "gc8f6b836-eb2b-4f17-96a6-65519d9415f0",
+    "g6236758d-d24b-451a-a7ed-0f3e86189b37"
+   ],
+   "y": "advance stopped",
+   "m": "https://t.me/corps7DSHV/1949",
+   "v": 1
+  },
+  {
+   "k": "tg:forpost_34_444",
+   "c": "E",
+   "t": "34th Marine Brigade strike drones on the left bank of Kherson region",
+   "ids": [
+    "g8aab0d9f-1e1b-4c30-a61a-69e641534463",
+    "g86f859d2-68a5-43d8-bee6-2b5d51b99a5a",
+    "g6f8e49cb-447d-4344-aad7-5ad57f21685b"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/forpost_34/444",
+   "v": 1
+  },
+  {
+   "k": "tg:ombr65_939",
+   "c": "E",
+   "t": "Debunking Russian fakes about the \"capture\" of Orikhiv",
+   "ids": [
+    "g965f175a-c54e-4e61-9578-d9eb07f0227f",
+    "gd6159181-a85a-4a70-89bb-369d424404aa",
+    "g496ed896-8839-465a-8e62-eaa1ad865e7a"
+   ],
+   "y": "position held",
+   "m": "https://t.me/ombr65/939",
+   "v": 1
+  },
+  {
+   "k": "tg:wilddivision82_358",
+   "c": "E",
+   "t": "\"Wild Division\" top strikes of November and early December",
+   "ids": [
+    "g79aea6e4-d396-40a2-8cac-fe46b11d08dc"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/wilddivision82/358",
+   "v": 1
+  },
+  {
+   "k": "tg:zsu82odshbr_4160",
+   "c": "E",
+   "t": "Seven at one blow: an 82nd Brigade pilot hits the jackpot on the snowy front",
+   "ids": [
+    "gda864252-8c3c-44ff-ae54-03754a09407c"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/zsu82odshbr/4160",
+   "v": 1
+  },
+  {
+   "k": "x:2130997726360048113",
+   "c": "E",
+   "t": "Vinnytsia Police Rifle Battalion FPV hits a Russian soldier in Oleksiievo-Druzhkivka",
+   "ids": [
+    "ge638e426-8312-431b-b85b-598474226af0"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/meowqai/status/2130997726360048113",
+   "v": 1
+  },
+  {
+   "k": "x:2131096597333467213",
+   "c": "E",
+   "t": "167th Brigade heavy drone drops hit Russian positions in Danylivka",
+   "ids": [
+    "gdb007f49-f84b-4bf2-9f77-32060e05afe5"
+   ],
+   "y": "drone bombing",
+   "m": "https://x.com/franfran2424/status/2131096597333467213",
+   "v": 1
+  },
+  {
+   "k": "tg:Assault_Battalion_1_863",
+   "c": "E",
+   "t": "For our crews there is no such thing as \"too far\": a Russian checkpoint near Polohy",
+   "ids": [
+    "gad5fd5e9-9c89-4aa6-b288-ec760b8d8684",
+    "g2f27d85a-8260-448e-9fb2-aa734737056b"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/Assault_Battalion_1/863",
+   "v": 1
+  },
+  {
+   "k": "tg:Centr_omega_NGU_11447",
+   "c": "E",
+   "t": "\"Notus\" FPVs of the \"Omega Wings\" take enemy shelters apart",
+   "ids": [
+    "g825340e0-b1ea-4286-b168-c11671d25f97",
+    "g12c6c20d-7348-4ffe-9ad4-5a0368ec17fa"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/Centr_omega_NGU/11447",
+   "v": 1
+  },
+  {
+   "k": "tg:arey253_382",
+   "c": "E",
+   "t": "The Russians \"liberated\" Orikhiv once again, our fighters smile",
+   "ids": [
+    "g86245058-b90c-4628-be35-614e643e5814",
+    "g3f9eaaf7-54a0-4f53-a42c-4743e3875c3c",
+    "g1e920608-037f-4892-9a32-e97bac2bc9af"
+   ],
+   "y": "position held",
+   "m": "https://t.me/arey253/382",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35882",
+   "c": "A",
+   "t": "Drone attack on the port of Ust-Luga",
+   "ids": [
+    "g9a6203e2-fc03-4a46-a6af-1eaedb28f479"
+   ],
+   "y": "port",
+   "m": "https://t.me/exilenova_plus/35882",
+   "v": 1
+  },
+  {
+   "k": "tg:realkiev2_79227",
+   "c": "X",
+   "t": "Car bomb in Kyiv, not a Ukrainian combat action",
+   "ids": [
+    "g489271b6-cede-4d17-9cc8-f7b34835e85a"
+   ],
+   "m": "https://t.me/realkiev2/79227",
+   "v": 1
+  },
+  {
+   "k": "tg:rubaka_77_370",
+   "c": "E",
+   "t": "The front line is not the limit: \"Rubaka\" keeps working deep behind enemy lines",
+   "ids": [
+    "g518a54ee-4990-406f-9a4b-236a1d389264",
+    "g28244469-f6c8-4738-8305-f3fabc1cd40c"
+   ],
+   "y": "uav attack",
+   "m": "https://t.me/rubaka_77/370",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63939",
+   "c": "A",
+   "t": "Drone attack on Vladimir",
+   "ids": [
+    "gc4b0b236-9e69-4bd6-b7c9-f71f7002f4ab"
+   ],
+   "y": "other",
+   "m": "https://t.me/supernova_plus/63939",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_63943",
+   "c": "A",
+   "t": "Drone attack on Veliky Novgorod",
+   "ids": [
+    "g1a0a39bf-3a2f-4f66-9710-790093eaa0ec"
+   ],
+   "y": "other",
+   "m": "https://t.me/supernova_plus/63943",
+   "v": 1
+  },
+  {
+   "k": "x:2131462004925956578",
+   "c": "E",
+   "t": "118th Brigade hits a tent and two Russian soldiers near Bilohiria",
+   "ids": [
+    "g95de17c8-86b1-48ef-bb21-701349629daa"
+   ],
+   "y": "uav attack",
+   "m": "https://x.com/blinzka/status/2131462004925956578",
+   "v": 1
+  },
+  {
+   "k": "tg:official40obrmp_1526",
+   "c": "E",
+   "t": "\"Flying Shark\" drone operators of the 40th Marine Brigade know the occupiers by face",
+   "ids": [
+    "g8181b660-377e-4102-b81e-c87721271ec8",
+    "g20ac7fd5-44f0-42ea-a26c-7b2e8900df1b"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/official40obrmp/1526",
+   "v": 1
+  },
+  {
+   "k": "tg:sylasvobody_350",
+   "c": "E",
+   "t": "\"Force of Freedom\" battalion pilots hit Russian occupiers near Dorozhnie",
+   "ids": [
+    "g5723cef4-0a2e-4185-a0aa-c7f98f6a2259",
+    "g2bb4f37b-355c-4904-bc24-30b8c6ec98b9",
+    "g13ffbacb-8086-4687-be29-735897163037"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/sylasvobody/350",
+   "v": 1
+  },
+  {
+   "k": "gc:g8fb35fec-61ba-4ffe-a213-adfa1cf4de30",
+   "c": "A",
+   "t": "Drone attack on the Voronezhsintezkauchuk plant in Voronezh",
+   "ids": [
+    "g8fb35fec-61ba-4ffe-a213-adfa1cf4de30"
+   ],
+   "y": "chemical",
+   "m": "https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/"
+  },
+  {
+   "k": "tg:Svidky_Spasa_87",
+   "c": "E",
+   "t": "Strike delivery to enemy drone launch zones and operator shelters: \"Apostoly\" crews",
+   "ids": [
+    "gf1a37f29-4e21-4d2c-8003-7d2f21bce425",
+    "gc5519771-3f73-4891-ac73-3600eeedeeb6",
+    "ga6fe3c5f-add9-48bd-b734-3daf83f8e1bb",
+    "g0eac5033-be2d-49fd-bc51-41a32e8ce6cc"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/Svidky_Spasa/87",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35980",
+   "c": "A",
+   "t": "Drone attack on the Voronezhsintezkauchuk plant in Voronezh",
+   "ids": [
+    "g0dced261-ce96-4889-ad79-31ee11f3410f"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/exilenova_plus/35980",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35981",
+   "c": "A",
+   "t": "Drone attack on the Voronezhsintezkauchuk plant in Voronezh",
+   "ids": [
+    "g2f905f0d-c792-4c43-9e07-413dc718ee2c"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/exilenova_plus/35981",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_35982",
+   "c": "A",
+   "t": "Drone attack on the Voronezhsintezkauchuk plant in Voronezh",
+   "ids": [
+    "g10a1fbeb-6cb5-4c1e-9e0c-f9c53848592a"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/exilenova_plus/35982",
+   "v": 1
+  },
+  {
+   "k": "tg:ironfalcons67_630",
+   "c": "E",
+   "t": "Voyage, voyage: no enemy shelter will stand against the \"Iron Falcons\" of the 67th Brigade",
+   "ids": [
+    "gc2f1266e-8052-436a-b41d-3af04955c783",
+    "g39ecf3d5-e504-46df-8d33-2804d3c0c0dc"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/ironfalcons67/630",
+   "v": 1
+  },
+  {
+   "k": "x:2131184699053920553",
+   "c": "E",
+   "t": "63rd Brigade evacuates civilians from Lyman",
+   "ids": [
+    "g9fc753e1-b4ec-4bdd-afa7-89aedb0240f4"
+   ],
+   "y": "evacuation",
+   "m": "https://x.com/ZoamSc2/status/2131184699053920553",
+   "v": 1
+  },
+  {
+   "k": "tg:The_Wrong_Side_32246",
+   "c": "R",
+   "t": "Russian Geran strike on a pickup near Zaporizhzhia",
+   "ids": [
+    "g6c0d4297-702d-4f94-925d-3ab4e024ebb5"
+   ],
+   "m": "https://t.me/The_Wrong_Side/32246",
+   "v": 1
+  },
+  {
+   "k": "tg:dronebomber_43585",
+   "c": "A",
+   "t": "Drone attack on the Voronezhsintezkauchuk plant in Voronezh",
+   "ids": [
+    "g56656470-117c-4e14-848e-dc7b63cb3994"
+   ],
+   "y": "chemical",
+   "m": "https://t.me/dronebomber/43585"
+  },
+  {
+   "k": "tg:exilenova_plus_35989",
+   "c": "A",
+   "t": "Fire near the airfield in Taganrog after a drone attack",
+   "ids": [
+    "g4c4732dc-a248-4e65-aa4c-8f3e49db816e"
+   ],
+   "y": "airfield",
+   "m": "https://t.me/exilenova_plus/35989"
+  },
+  {
+   "k": "x:2133518462018347239",
+   "c": "E",
+   "t": "421st \"SAPSAN\" Battalion FPV hits a light vehicle near Rozdolne",
+   "ids": [
+    "g80b07111-7d7c-47f4-8c29-0f2ecf8b94aa"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/Vlad_23456/status/2133518462018347239",
+   "v": 1
+  },
+  {
+   "k": "tg:Corpsarmy_3393",
+   "c": "E",
+   "t": "50th Artillery Brigade hits the enemy with heavy calibre in Sumy region",
+   "ids": [
+    "g41d4907a-b855-4570-b169-62fc494a5e86"
+   ],
+   "y": "artillery",
+   "m": "https://t.me/Corpsarmy/3393",
+   "v": 1
+  },
+  {
+   "k": "tg:brigade71_2571",
+   "c": "E",
+   "t": "\"Vladimir Vladimirovich\" surrenders and promises to quit the \"SVO\"",
+   "ids": [
+    "gf164917b-3044-4cc4-b7e0-d5b9e5cb700d",
+    "gd7622109-9d9d-482f-ada1-196bcf8cd4c2"
+   ],
+   "y": "pow / surrender",
+   "m": "https://t.me/brigade71/2571",
+   "v": 1
+  },
+  {
+   "k": "tg:ua_42nd_ombr_1168",
+   "c": "E",
+   "t": "42nd Brigade pilots fine Russian quad riders near Dachne",
+   "ids": [
+    "g7895506d-c117-443e-a49e-ae2bb59d3316",
+    "g06bfd962-b8e6-4cb5-b788-9c406902f15f"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ua_42nd_ombr/1168",
+   "v": 1
+  },
+  {
+   "k": "tg:caucasusLegion_1948",
+   "c": "E",
+   "t": "Every dugout where the occupiers may hide will be found and destroyed: \"Caucasus Legion\"",
+   "ids": [
+    "gabb68090-eb8f-4864-8adc-75931ac25dc9"
+   ],
+   "y": "drone bombing",
+   "m": "https://t.me/caucasusLegion/1948",
+   "v": 1
+  },
+  {
+   "k": "tg:exilenova_plus_36071",
+   "c": "A",
+   "t": "Strike on the Perm gunpowder plant",
+   "ids": [
+    "g707f4e34-c1fe-4220-b0b9-c2009da21bed"
+   ],
+   "y": "defense",
+   "m": "https://t.me/exilenova_plus/36071",
+   "v": 1
+  },
+  {
+   "k": "tg:ombr41_3680",
+   "c": "E",
+   "t": "An occupier strolling through winter Kupiansk as if at home is found by 41st Brigade drone operators",
+   "ids": [
+    "g45797630-9e03-4f8b-a360-15e8781fa2bb"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ombr41/3680",
+   "v": 1
+  },
+  {
+   "k": "tg:ombr66_3267",
+   "c": "E",
+   "t": "The great hunt: wherever they run, the Russians die",
+   "ids": [
+    "x2133291270881640878"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/ombr66/3267",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_64031",
+   "c": "A",
+   "t": "Strike on the Perm gunpowder plant",
+   "ids": [
+    "gcd6028fc-5a6b-45c1-9140-ba157afaee50"
+   ],
+   "y": "defense",
+   "m": "https://t.me/supernova_plus/64031",
+   "v": 1
+  },
+  {
+   "k": "gc:x2133629771946803707",
+   "c": "X",
+   "t": "No footage source or description, side unclear",
+   "ids": [
+    "x2133629771946803707"
+   ]
+  },
+  {
+   "k": "gc:x2133710381231354230",
+   "c": "X",
+   "t": "No footage source or description, side unclear",
+   "ids": [
+    "x2133710381231354230"
+   ]
+  },
+  {
+   "k": "tg:SJTF_Odes_15745",
+   "c": "E",
+   "t": "Command posts, shelters and occupiers hit: Ukrainian Air Force in the \"South\" zone",
+   "ids": [
+    "x2133592006983291115",
+    "g302d429c-8632-4408-b8f9-febecf54aa41"
+   ],
+   "y": "airstrike",
+   "m": "https://t.me/SJTF_Odes/15745",
+   "v": 1
+  },
+  {
+   "k": "tg:supernova_plus_64049",
+   "c": "A",
+   "t": "Drone strike on a substation in Ryazan",
+   "ids": [
+    "x2133521385326575874"
+   ],
+   "y": "infra",
+   "m": "https://t.me/supernova_plus/64049",
+   "v": 1
+  },
+  {
+   "k": "x:2133484288045613233",
+   "c": "E",
+   "t": "\"Dnipro-1\" Regiment Msta-B artillery works against the occupiers in Kostiantynivka",
+   "ids": [
+    "gff0de73d-9273-4962-989d-511cbc2aebe3",
+    "gdf463cf5-7f6b-49e5-84b2-cdcc24f09274",
+    "g167a6b1c-cfb9-431f-943a-4ec29a2148f0",
+    "g059950ec-87f4-4f27-b02c-509762f70e3e"
+   ],
+   "y": "artillery",
+   "m": "https://x.com/PuenteUribarri/status/2133484288045613233",
+   "v": 1
+  },
+  {
+   "k": "gc:x2133830718333825157",
+   "c": "X",
+   "t": "No footage source or description, side unclear",
+   "ids": [
+    "x2133830718333825157"
+   ]
+  },
+  {
+   "k": "gc:x2133848379574911179",
+   "c": "E",
+   "t": "\"Perun\" UAV battalion of the 42nd Brigade strikes near Ivanivka",
+   "ids": [
+    "x2133848379574911179"
+   ],
+   "y": "uav attack"
+  },
+  {
+   "k": "gc:x2133848386201846080",
+   "c": "E",
+   "t": "\"Perun\" UAV battalion of the 42nd Brigade strikes near Fedorivske",
+   "ids": [
+    "x2133848386201846080"
+   ],
+   "y": "uav attack"
+  },
+  {
+   "k": "gc:x2133939210478604332",
+   "c": "E",
+   "t": "\"Svoboda\" Unmanned Systems Battalion strikes near Hoptivka",
+   "ids": [
+    "x2133939210478604332"
+   ],
+   "y": "uav attack"
+  },
+  {
+   "k": "gc:x2133942665825980475",
+   "c": "E",
+   "t": "425th Assault Regiment's 1st Battalion strikes near Zelene Pole",
+   "ids": [
+    "x2133942665825980475"
+   ],
+   "y": "uav attack"
+  },
+  {
+   "k": "tg:kharkivnapriamok_5682",
+   "c": "E",
+   "t": "Another Russian attempt to cross the Vovcha river, this time with a ladder",
+   "ids": [
+    "x2133881781720129753"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/kharkivnapriamok/5682",
+   "v": 1
+  },
+  {
+   "k": "tg:obstanovkalnr_92348",
+   "c": "X",
+   "t": "Strike on a minibus in Luhansk with civilian deaths, not a Ukrainian combat event to publish",
+   "ids": [
+    "x2133866746222145934"
+   ],
+   "m": "https://t.me/obstanovkalnr/92348",
+   "v": 1
+  },
+  {
+   "k": "tg:svarog_team_35_772",
+   "c": "E",
+   "t": "Sumy axis: armour is armour, but there is no hiding from Ukrainian drones",
+   "ids": [
+    "x2133858220301263270",
+    "ged6af980-1778-426e-80fa-cf564941eece"
+   ],
+   "y": "fpv strike",
+   "m": "https://t.me/svarog_team_35/772",
+   "v": 1
+  },
+  {
+   "k": "x:2133855170530300038",
+   "c": "E",
+   "t": "\"Da Vinci\" FPVs hit a buggy and a Russian ammunition depot in Pokrovsk",
+   "ids": [
+    "x2133860836628475969",
+    "g6b358e2c-0d56-482a-9e45-d0191328f0fc"
+   ],
+   "y": "fpv strike",
+   "m": "https://x.com/1unit_army/status/2133855170530300038"
+  }
+ ]
+}

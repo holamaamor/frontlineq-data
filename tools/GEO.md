@@ -23,3 +23,14 @@ Only what a post says is stored; the one computation is a full Plus Code turned 
 The site's editor shows it as GEOLOCATIONS FOUND (FRONTLINES — EVENT tab) and matches each entry with the events
 in the browser; ADD GEO / → NEW EVENT write into the editor only — PUBLISH sends them.
 The task writes nothing else in this repository (geo/found.json, geo/gc_seen.json).
+
+## geo/prep.json — prepared drafts for entries not in Frontlines
+
+Written by Claude from each entry's footage post (Telegram embed text / X text) and GeoConfirmed's description.
+`{updated, note, groups:[{k, c, t, y?, m?, v?, ids[]}]}` — one group per footage post (several placemarks of one
+post share a group). `c`: `E` Frontlines event (`t` English title, `y` event type), `A` strike inside Russia for
+Ambargo (`t` name, `y` Ambargo type; the point is where it was filmed from, not the target), `R` Russian-side
+footage, `X` skip (`t` reason). `m`: the footage post (main source), `v`: it has video.
+In the editor's GEO BOX an `E` card shows "READY"; → NEW EVENT (READY) fills the title, type, video flag, main
+source (QUICK ADD reads its media), coordinates, geolocation source and photos, and puts the group's other
+placemarks under MORE GEOLOCATIONS; saving marks every entry of the group as added.
