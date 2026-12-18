@@ -1,0 +1,41 @@
+name: Telegram videos to releases
+# RELEASES-v1: copies the video of a public Telegram post into a GitHub release of this repository
+# (tools/tg_release.py), so videos no longer grow the repository. Started by the site editor for each video,
+# and every 30 minutes as a sweep that fills any release address data.json links to but that is still missing.
+# Runs are not grouped: a newer request never cancels an older one; two runs uploading the same file is harmless.
+on:
+  workflow_dispatch:
+    inputs:
+      items:
+        description: "tag|https://t.me/channel/post|slot;... (optional)"
+        required: false
+        default: ''
+  schedule:
+    - cron: '19,49 * * * *'
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            tools
+          sparse-checkout-cone-mode: true
+      - name: data.json (for the sweep)
+        run: curl -fsS -o data.json "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/data.json" || echo '{}' > data.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: |
+          pip install requests beautifulsoup4 pillow
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Copy videos into releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ITEMS: ${{ inputs.items }}
+        run: python3 tools/tg_release.py

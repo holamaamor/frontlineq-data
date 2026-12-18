@@ -34,3 +34,12 @@ footage, `X` skip (`t` reason). `m`: the footage post (main source), `v`: it has
 In the editor's GEO BOX an `E` card shows "READY"; → NEW EVENT (READY) fills the title, type, video flag, main
 source (QUICK ADD reads its media), coordinates, geolocation source and photos, and puts the group's other
 placemarks under MORE GEOLOCATIONS; saving marks every entry of the group as added.
+
+## Telegram videos → GitHub releases (RELEASES-v1)
+
+The editor no longer uploads public Telegram post videos into media/tg/. It writes
+`https://github.com/holamaamor/frontlineq-data/releases/download/tgv-YYYY-MM/link-<channel>-<post>-<slot>.mp4`
+into the record and starts `.github/workflows/tg-release.yml` (tools/tg_release.py), which downloads the video
+from the post's public web view, re-encodes it (<= 720p) and uploads it to that monthly release with
+Content-Type video/mp4. A sweep every 30 minutes fills any such address in data.json that is still missing.
+Covers stay in media/tg (tg-thumbnail.yml). Inbox bot videos (tg-video.yml) still go to media/tg for now.
