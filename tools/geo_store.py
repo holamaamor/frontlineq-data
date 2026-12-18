@@ -6,12 +6,15 @@ Usage (repo root):  python3 tools/geo_store.py /tmp/geo_new.json [--report-date 
 Input: a JSON list, one object per geolocation:
   {"url": "https://x.com/<handle>/status/<id>", "date": "YYYY-MM-DD", "time": "", "unit": "", "unit_tr": "",
    "place": "", "oblast": "", "lat": 48.1 | null, "lon": 37.2 | null, "coords_text": "", "plus": "",
-   "geolocator": "", "links": ["…"], "side": "ua" | "unclear"}
+   "geolocator": "", "links": ["…"], "side": "ua" | "unclear", "desc": "", "gc": "<GeoConfirmed placemark id>"}
 Only what a post says goes in: nothing is computed except a full Plus Code (e.g. 8GXJ9GQX+2Q) turned into
 coordinates. An entry already stored (same post, or sharing a link) is merged; entries older than 21 days go.
+GeoConfirmed entries (tools/gc_fetch.py) carry "gc": one post can hold several placemarks (several clips or
+spots), so a "gc" entry merges only into the entry with the same "gc", or into an entry without one that shares
+a link and lies within 1 km (or has no coordinates); otherwise it is kept as its own entry.
 Prints "geo/found.json: N new, M merged, K kept"; "refused: …" and exit 1 when the input is not usable.
 """
-import json, os, re, sys
+import json, math, os, re, sys
 from datetime import date, datetime, timedelta, timezone
 
 OUT = os.path.join('geo', 'found.json')
@@ -86,8 +89,10 @@ def clean(e, rdate):
         if re.match(r'^https?://\S+$', u) and norm(u) != 'x:' + m.group(2) and u not in links:
             links.append(u)
     side = s(e.get('side'), 10).lower()
+    gc = s(e.get('gc'), 40).lower()
+    gc = gc if re.match(r'^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$', gc) else ''
     out = {
-        'id': 'x' + m.group(2),
+        'id': ('g' + gc) if gc else ('x' + m.group(2)),
         'url': 'https://x.com/%s/status/%s' % (m.group(1), m.group(2)),
         'date': d, 'time': s(e.get('time'), 25),
         'unit': s(e.get('unit'), 120), 'unit_tr': s(e.get('unit_tr'), 120),
@@ -98,7 +103,34 @@ def clean(e, rdate):
     }
     if from_plus:
         out['fromPlus'] = True
+    if gc:
+        out['gc'] = gc
+    desc = s(e.get('desc'), 400)
+    if desc:
+        out['desc'] = desc
     return out
+
+
+def km(a, b):
+    if a.get('lat') is None or b.get('lat') is None:
+        return 0.0
+    p = math.pi / 180
+    h = (math.sin((b['lat'] - a['lat']) * p / 2) ** 2 + math.cos(a['lat'] * p) * math.cos(b['lat'] * p)
+         * math.sin((b['lon'] - a['lon']) * p / 2) ** 2)
+    return 12742 * math.asin(math.sqrt(h))
+
+
+def find(items, c):
+    keys = {norm(c['url'])} | {norm(u) for u in c['links']}
+    near = [x for x in items if x['id'] == c['id']
+            or keys & ({norm(x['url'])} | {norm(u) for u in x.get('links', [])})]
+    if not c.get('gc'):
+        return near[0] if near else None
+    same = [x for x in near if x.get('gc') == c['gc'] or x['id'] == c['id']]
+    if same:
+        return same[0]
+    free = [x for x in near if not x.get('gc') and km(x, c) <= 1.0]
+    return free[0] if free else None
 
 
 def main():
@@ -128,14 +160,12 @@ def main():
         if not c:
             bad += 1
             continue
-        keys = {norm(c['url'])} | {norm(u) for u in c['links']}
-        hit = next((x for x in items if x['id'] == c['id']
-                    or keys & ({norm(x['url'])} | {norm(u) for u in x.get('links', [])})), None)
+        hit = find(items, c)
         if hit:
             for u in [c['url']] + c['links']:
                 if norm(u) != norm(hit['url']) and u not in hit.setdefault('links', []):
                     hit['links'].append(u)
-            for k in ('unit', 'unit_tr', 'place', 'oblast', 'coords_text', 'plus', 'geolocator', 'time'):
+            for k in ('unit', 'unit_tr', 'place', 'oblast', 'coords_text', 'plus', 'geolocator', 'time', 'desc', 'gc'):
                 if not hit.get(k) and c.get(k):
                     hit[k] = c[k]
             if hit.get('lat') is None and c.get('lat') is not None:

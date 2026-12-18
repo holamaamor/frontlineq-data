@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:31:55Z",
+ "updated": "2026-12-18T16:47:16Z",
  "items": [
   {
    "id": "x2133942665825980475",
@@ -49,13 +49,17 @@
    "lat": 50.292965,
    "lon": 36.90835,
    "coords_text": "50.292965, 36.908350",
-   "plus": "",
+   "plus": "9G2R7WV5+58",
    "geolocator": "MikiValbuena",
    "links": [
-    "https://x.com/PuenteUribarri/status/2133840953098277270"
+    "https://x.com/PuenteUribarri/status/2133840953098277270",
+    "https://t.me/kharkivnapriamok/5682",
+    "https://geoconfirmed.org/ukraine/fdb3f56c-588a-4016-9756-45842ac21c05"
    ],
    "side": "ua",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "desc": "FPV strike on a Ladder deployed to climb up a damaged bridge.",
+   "gc": "fdb3f56c-588a-4016-9756-45842ac21c05"
   },
   {
    "id": "x2133866746222145934",
@@ -69,49 +73,69 @@
    "lat": 48.567837,
    "lon": 39.298664,
    "coords_text": "48.567837, 39.298664",
-   "plus": "",
+   "plus": "8GWXH79X+4F",
    "geolocator": "MikiValbuena",
    "links": [
-    "https://x.com/TuiteroMartin/status/2133815908300730407"
+    "https://x.com/TuiteroMartin/status/2133815908300730407",
+    "https://t.me/obstanovkalnr/92348",
+    "https://t.me/mlnrlive/24822",
+    "https://t.me/glava_lnr_info/5886",
+    "https://x.com/99Dominik_/status/2133868660569878899",
+    "https://x.com/TuiteroMartin/status/2133821268054982676",
+    "https://geoconfirmed.org/ukraine/7a7c2467-54c6-4417-9d59-6a29ec4683cb"
    ],
    "side": "unclear",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "desc": "Drone strike on a Minibus, reportedly 3 civilians died.",
+   "gc": "7a7c2467-54c6-4417-9d59-6a29ec4683cb"
   },
   {
    "id": "x2133860836628475969",
    "url": "https://x.com/99Dominik_/status/2133860836628475969",
    "date": "2026-12-18",
    "time": "2026-12-18T09:44:03Z",
-   "unit": "",
+   "unit": "1st Assault Regiment \"Da Vinci\"",
    "unit_tr": "",
    "place": "Pokrovsk",
    "oblast": "Donetsk Oblast",
    "lat": 48.29842,
    "lon": 37.201995,
    "coords_text": "48.298420, 37.201995",
-   "plus": "",
+   "plus": "8GWV76X2+9Q",
    "geolocator": "99Dominik_",
-   "links": [],
+   "links": [
+    "https://x.com/1unit_army/status/2133855170530300038",
+    "https://www.facebook.com/watch/?v=1170466472017640",
+    "https://geoconfirmed.org/ukraine/d511e729-e3d5-45ff-9a2d-d780d3fa41f6"
+   ],
    "side": "ua",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "desc": "0:06-0:20 - A reported Russian ammunition depot was destroyed by a Ukrainian FPV drone.",
+   "gc": "d511e729-e3d5-45ff-9a2d-d780d3fa41f6"
   },
   {
    "id": "x2133858220301263270",
    "url": "https://x.com/99Dominik_/status/2133858220301263270",
    "date": "2026-12-18",
    "time": "2026-12-18T09:33:39Z",
-   "unit": "",
+   "unit": "UAV Company \"Svarog Team\"",
    "unit_tr": "",
    "place": "Nikolaevo-Darino",
    "oblast": "Kursk Oblast, Russia",
    "lat": 51.231254,
    "lon": 34.964758,
    "coords_text": "51.231254, 34.964758",
-   "plus": "",
+   "plus": "9G3P6XJ8+65",
    "geolocator": "99Dominik_",
-   "links": [],
+   "links": [
+    "https://t.me/svarog_team_35/772",
+    "https://x.com/99Dominik_/status/2133858382637343106",
+    "https://geoconfirmed.org/ukraine/e1cee19e-9e20-491b-981a-d002f5f9fb58"
+   ],
    "side": "ua",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "desc": "0:00 - Destroyed tank visible, presumably Russian",
+   "gc": "e1cee19e-9e20-491b-981a-d002f5f9fb58"
   },
   {
    "id": "x2133848386201846080",
@@ -168,6 +192,54 @@
    "links": [],
    "side": "unclear",
    "added": "2026-12-18"
+  },
+  {
+   "id": "ged6af980-1778-426e-80fa-cf564941eece",
+   "url": "https://x.com/99Dominik_/status/2133858220301263270",
+   "date": "2026-12-18",
+   "time": "",
+   "unit": "UAV Company \"Svarog Team\"",
+   "unit_tr": "",
+   "place": "Nikolaevo-Dar'ino (Russia)",
+   "oblast": "Kursk",
+   "lat": 51.231254,
+   "lon": 34.964758,
+   "coords_text": "51.231254, 34.964758",
+   "plus": "9G3P6XJ7+GW",
+   "geolocator": "99Dominik_",
+   "links": [
+    "https://t.me/svarog_team_35/772",
+    "https://x.com/99Dominik_/status/2133858382637343106",
+    "https://geoconfirmed.org/ukraine/ed6af980-1778-426e-80fa-cf564941eece"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "ed6af980-1778-426e-80fa-cf564941eece",
+   "desc": "An abandoned Russian BTR was hit by a Ukrainian FPV drone."
+  },
+  {
+   "id": "g6b358e2c-0d56-482a-9e45-d0191328f0fc",
+   "url": "https://x.com/klinger66/status/2133864790384595145",
+   "date": "2026-12-18",
+   "time": "",
+   "unit": "1st Assault Regiment \"Da Vinci\"",
+   "unit_tr": "",
+   "place": "Pokrovsk",
+   "oblast": "Donetsk",
+   "lat": 48.297819,
+   "lon": 37.201545,
+   "coords_text": "48.297819, 37.201545",
+   "plus": "8GWV76X2+4J",
+   "geolocator": "klinger66",
+   "links": [
+    "https://x.com/1unit_army/status/2133855170530300038",
+    "https://www.facebook.com/watch/?v=1170466472017640",
+    "https://geoconfirmed.org/ukraine/6b358e2c-0d56-482a-9e45-d0191328f0fc"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "6b358e2c-0d56-482a-9e45-d0191328f0fc",
+   "desc": "0:00-0:05 - FPV Strike on a Buggy"
   },
   {
    "id": "x2133710381231354230",
@@ -228,20 +300,24 @@
    "url": "https://x.com/richardzai38580/status/2133592006983291115",
    "date": "2026-12-17",
    "time": "2026-12-17T15:55:49Z",
-   "unit": "",
+   "unit": "Operation Task Force South",
    "unit_tr": "",
    "place": "Dorozhnianka; Zaliznychne",
-   "oblast": "",
+   "oblast": "Zaporizhia",
    "lat": 47.594744,
    "lon": 36.24822,
    "coords_text": "47.594744,36.248220 (Dorozhnianka); 47.649979,36.150449 (Zal",
-   "plus": "",
+   "plus": "8GVRH6VX+V7",
    "geolocator": "richardzai38580",
    "links": [
-    "https://t.me/SJTF_Odes/15745"
+    "https://t.me/SJTF_Odes/15745",
+    "https://x.com/Itarintama/status/2133829338512683512",
+    "https://geoconfirmed.org/ukraine/5edf1236-9f34-4ff6-bc50-67a7677730c5"
    ],
    "side": "ua",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "desc": "0:33 - Ukrainian Airstrike (date unclaer)",
+   "gc": "5edf1236-9f34-4ff6-bc50-67a7677730c5"
   },
   {
    "id": "x2133521385326575874",
@@ -259,10 +335,207 @@
    "geolocator": "Magyargeo56",
    "links": [
     "https://x.com/GeoConfirmed/status/2133714996555087893",
-    "https://x.com/Magyargeo56/status/2133521388216655982"
+    "https://x.com/Magyargeo56/status/2133521388216655982",
+    "https://t.me/supernova_plus/64049",
+    "https://www.pravda.com.ua/eng/news/2026/12/17/8068139/",
+    "https://geoconfirmed.org/ukraine/1e382865-ffb7-41f8-903d-244c070363d4"
    ],
    "side": "ua",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "desc": "Point of view in west direction - several explosions in a distance during a reported Ukrainian drone attack in Ryazan.",
+   "gc": "1e382865-ffb7-41f8-903d-244c070363d4"
+  },
+  {
+   "id": "gff0de73d-9273-4962-989d-511cbc2aebe3",
+   "url": "https://x.com/MikiValbuena/status/2133498811960217785",
+   "date": "2026-12-17",
+   "time": "",
+   "unit": "Fire Support Regiment \"Dnipro-1\"",
+   "unit_tr": "",
+   "place": "Kostyantynivka",
+   "oblast": "Donetsk",
+   "lat": 48.539803,
+   "lon": 37.68713,
+   "coords_text": "48.539803, 37.68713",
+   "plus": "8GWVGMRP+4R",
+   "geolocator": "MikiValbuena",
+   "links": [
+    "https://x.com/PuenteUribarri/status/2133484288045613233",
+    "https://geoconfirmed.org/ukraine/ff0de73d-9273-4962-989d-511cbc2aebe3"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "ff0de73d-9273-4962-989d-511cbc2aebe3",
+   "desc": "0:28 - Artillery strike of the the \"Dnipro-1\" Regiment of the National Police's \"Lyut\" on a claimed Russian position"
+  },
+  {
+   "id": "gec2fe477-0b44-447b-ad2f-7c9483f8116f",
+   "url": "https://x.com/GeoConfirmed/status/2133579879341760574",
+   "date": "2026-12-17",
+   "time": "",
+   "unit": "225th Assault Regiment, 7th Rapid Response Corps",
+   "unit_tr": "",
+   "place": "Tersyanka",
+   "oblast": "Zaporizhia",
+   "lat": 47.888475,
+   "lon": 35.893002,
+   "coords_text": "47.888475, 35.893002",
+   "plus": "8GVQVVQV+96",
+   "geolocator": "GeoConfirmed",
+   "links": [
+    "https://t.me/corps7DSHV/2012",
+    "https://x.com/ne_kotletka/status/2133518644327883135",
+    "https://x.com/MilitarySummary/status/2133542152521032020",
+    "https://x.com/ne_kotletka/status/2133575708509163777",
+    "https://censor.net/en/n4039241",
+    "https://censor.net/en/news/4037808/gerasimov-reported-to-putin-that-russia-was-2-km-from-outskirts-of-zaporizhzhia-deepstate-data",
+    "https://geoconfirmed.org/ukraine/ec2fe477-0b44-447b-ad2f-7c9483f8116f"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "ec2fe477-0b44-447b-ad2f-7c9483f8116f",
+   "desc": "The commander of the 7th Rapid Response Corps, Brigadier General Yevhen Lasiichuk, and Lieutenant Colonel Oleh Shyriaiev, commander of the 225th Separate Assault Regiment, visited the rear positions of Ukrainian units in the Huliaipole sector and recorded a video in front of the Lutheran Church of Saints Peter and Paul in the village of Tersyanka to disprove Russian claims of capturing the area, w"
+  },
+  {
+   "id": "gdf463cf5-7f6b-49e5-84b2-cdcc24f09274",
+   "url": "https://x.com/MikiValbuena/status/2133498811960217785",
+   "date": "2026-12-17",
+   "time": "",
+   "unit": "Fire Support Regiment \"Dnipro-1\"",
+   "unit_tr": "",
+   "place": "Kostyantynivka",
+   "oblast": "Donetsk",
+   "lat": 48.539348,
+   "lon": 37.687764,
+   "coords_text": "48.539348, 37.687764",
+   "plus": "8GWVGMQQ+P4",
+   "geolocator": "MikiValbuena",
+   "links": [
+    "https://x.com/PuenteUribarri/status/2133484288045613233",
+    "https://geoconfirmed.org/ukraine/df463cf5-7f6b-49e5-84b2-cdcc24f09274"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "df463cf5-7f6b-49e5-84b2-cdcc24f09274",
+   "desc": "0:29 - Artillery strike of the the \"Dnipro-1\" Regiment of the National Police's \"Lyut\" on a claimed Russian position"
+  },
+  {
+   "id": "gb243eba3-0dd0-463c-a650-e4d4a8ab20bb",
+   "url": "https://x.com/moklasen/status/2133273617907777627",
+   "date": "2026-12-17",
+   "time": "",
+   "unit": "237th Separate Unmanned Systems Battalion \"Apachi\" / \"Апачі\"",
+   "unit_tr": "",
+   "place": "Zaliznychne",
+   "oblast": "Zaporizhia",
+   "lat": 47.636238,
+   "lon": 36.147311,
+   "coords_text": "47.636238, 36.147311",
+   "plus": "8GVRJ4PW+FW",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/apachi_fpv/1018",
+    "https://x.com/moklasen/status/2133273302080848169",
+    "https://geoconfirmed.org/ukraine/b243eba3-0dd0-463c-a650-e4d4a8ab20bb"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "b243eba3-0dd0-463c-a650-e4d4a8ab20bb",
+   "desc": "0:59 - Static armoured vehicle, presumably damaged destroyed."
+  },
+  {
+   "id": "g302d429c-8632-4408-b8f9-febecf54aa41",
+   "url": "https://x.com/richardzai38580/status/2133592006983291115",
+   "date": "2026-12-17",
+   "time": "",
+   "unit": "Operation Task Force South",
+   "unit_tr": "",
+   "place": "Zaliznychne",
+   "oblast": "Zaporizhia",
+   "lat": 47.649979,
+   "lon": 36.150449,
+   "coords_text": "47.649979, 36.150449",
+   "plus": "8GVRJ5X2+X5",
+   "geolocator": "richardzai38580",
+   "links": [
+    "https://t.me/SJTF_Odes/15745",
+    "https://x.com/Itarintama/status/2133829338512683512",
+    "https://geoconfirmed.org/ukraine/302d429c-8632-4408-b8f9-febecf54aa41"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "302d429c-8632-4408-b8f9-febecf54aa41",
+   "desc": "0:43 - Ukrainian Airstrike (date unclaer)"
+  },
+  {
+   "id": "g167a6b1c-cfb9-431f-943a-4ec29a2148f0",
+   "url": "https://x.com/MikiValbuena/status/2133498811960217785",
+   "date": "2026-12-17",
+   "time": "",
+   "unit": "Fire Support Regiment \"Dnipro-1\"",
+   "unit_tr": "",
+   "place": "Kostyantynivka",
+   "oblast": "Donetsk",
+   "lat": 48.540277,
+   "lon": 37.687122,
+   "coords_text": "48.540277, 37.687122",
+   "plus": "8GWVGMRP+4R",
+   "geolocator": "MikiValbuena",
+   "links": [
+    "https://x.com/PuenteUribarri/status/2133484288045613233",
+    "https://geoconfirmed.org/ukraine/167a6b1c-cfb9-431f-943a-4ec29a2148f0"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "167a6b1c-cfb9-431f-943a-4ec29a2148f0",
+   "desc": "0:27 - Artillery strike of the the \"Dnipro-1\" Regiment of the National Police's \"Lyut\" on a claimed Russian position"
+  },
+  {
+   "id": "g16053177-4b7f-4349-b8dc-c059a8248710",
+   "url": "https://x.com/moklasen/status/2133273617907777627",
+   "date": "2026-12-17",
+   "time": "",
+   "unit": "237th Separate Unmanned Systems Battalion \"Apachi\" / \"Апачі\"",
+   "unit_tr": "",
+   "place": "Zaliznychne",
+   "oblast": "Zaporizhia",
+   "lat": 47.636296,
+   "lon": 36.147064,
+   "coords_text": "47.636296, 36.147064",
+   "plus": "8GVRJ4PW+GR",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/apachi_fpv/1018",
+    "https://x.com/moklasen/status/2133273302080848169",
+    "https://geoconfirmed.org/ukraine/16053177-4b7f-4349-b8dc-c059a8248710"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "16053177-4b7f-4349-b8dc-c059a8248710",
+   "desc": "0:59 - Static BMP, presumably damaged destroyed."
+  },
+  {
+   "id": "g059950ec-87f4-4f27-b02c-509762f70e3e",
+   "url": "https://x.com/MikiValbuena/status/2133500413299015864",
+   "date": "2026-12-17",
+   "time": "",
+   "unit": "Fire Support Regiment \"Dnipro-1\"",
+   "unit_tr": "",
+   "place": "Kostyantynivka",
+   "oblast": "Donetsk",
+   "lat": 48.531523,
+   "lon": 37.717849,
+   "coords_text": "48.531523, 37.717849",
+   "plus": "8GWVGMQQ+P4",
+   "geolocator": "MikiValbuena",
+   "links": [
+    "https://x.com/PuenteUribarri/status/2133484288045613233",
+    "https://geoconfirmed.org/ukraine/059950ec-87f4-4f27-b02c-509762f70e3e"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "059950ec-87f4-4f27-b02c-509762f70e3e",
+   "desc": "0:19 - Artillery strike of the the \"Dnipro-1\" Regiment of the National Police's \"Lyut\" on a claimed Russian position"
   },
   {
    "id": "x2133291270881640878",
@@ -281,10 +554,145 @@
    "links": [
     "https://x.com/GeoConfirmed/status/2133715170572607921",
     "https://x.com/PuenteUribarri/status/2133167453240729751",
-    "https://t.me/ombr66/3267"
+    "https://t.me/ombr66/3267",
+    "https://geoconfirmed.org/ukraine/c106c8dc-7aaf-453d-a46e-75274fa64457"
    ],
    "side": "ua",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "desc": "Claimed Russian position targeted by a Ukrainian FPV drone of the 66th Mechanized Brigade",
+   "gc": "c106c8dc-7aaf-453d-a46e-75274fa64457"
+  },
+  {
+   "id": "ge014fbb2-6bae-4be9-a4cd-070535b54366",
+   "url": "https://x.com/moklasen/status/2133325117761704214",
+   "date": "2026-12-16",
+   "time": "",
+   "unit": "40th Separate Marine Brigade",
+   "unit_tr": "",
+   "place": "Dachne",
+   "oblast": "Dnipropetrovsk",
+   "lat": 48.048295,
+   "lon": 36.81802,
+   "coords_text": "48.048295, 36.81802",
+   "plus": "8GWR2RX9+86",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/official40obrmp/1528",
+    "https://x.com/moklasen/status/2133325338549629262",
+    "https://geoconfirmed.org/ukraine/e014fbb2-6bae-4be9-a4cd-070535b54366"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "e014fbb2-6bae-4be9-a4cd-070535b54366",
+   "desc": "0:25-0:31 & 1:56-2:05 - Russian motorcycle assault stopped by Ukrainian FPV drones of the 40th Separate Marine Brigade"
+  },
+  {
+   "id": "gcd6028fc-5a6b-45c1-9140-ba157afaee50",
+   "url": "https://x.com/neonhandrail/status/2133057352362590434",
+   "date": "2026-12-16",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Kirovsky City District, Perm (Russia)",
+   "oblast": "",
+   "lat": 57.999562,
+   "lon": 55.952814,
+   "coords_text": "57.999562, 55.952814",
+   "plus": "9H9QXXX3+R4",
+   "geolocator": "neonhandrail",
+   "links": [
+    "https://t.me/supernova_plus/64031",
+    "https://t.me/mahonin59/14000",
+    "https://x.com/neonhandrail/status/2133182746503819691",
+    "https://x.com/NOELreports/status/2133116757829165312",
+    "https://x.com/KyivIndependent/status/2133050787232436676",
+    "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/",
+    "https://x.com/Osinttechnical/status/2133070712294539285",
+    "https://geoconfirmed.org/ukraine/cd6028fc-5a6b-45c1-9140-ba157afaee50"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "cd6028fc-5a6b-45c1-9140-ba157afaee50",
+   "desc": "Point of view in southwest direction: a fire is visible in the distance, reportedly a gunpowder production facility was hit by a missile attack."
+  },
+  {
+   "id": "gabb68090-eb8f-4864-8adc-75931ac25dc9",
+   "url": "https://x.com/Ogyr4_ik/status/2133351235080053050",
+   "date": "2026-12-16",
+   "time": "",
+   "unit": "Caucasus Legion",
+   "unit_tr": "",
+   "place": "Kup'yans'k-Vuzlovyi",
+   "oblast": "Kharkiv",
+   "lat": 49.658797774634984,
+   "lon": 37.670312213874844,
+   "coords_text": "49.658797774634984, 37.670312213874844",
+   "plus": "8GXVMM5C+G4",
+   "geolocator": "Ogyr4_ik",
+   "links": [
+    "https://t.me/caucasusLegion/1948",
+    "https://x.com/Ogyr4_ik/status/2133356045581869214",
+    "https://geoconfirmed.org/ukraine/abb68090-eb8f-4864-8adc-75931ac25dc9"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "abb68090-eb8f-4864-8adc-75931ac25dc9",
+   "desc": "0:02 - A drone dropped a bomb on Russian positions in Kupyansk-Uzlovaya, Kharkiv Oblast."
+  },
+  {
+   "id": "g707f4e34-c1fe-4220-b0b9-c2009da21bed",
+   "url": "https://x.com/neonhandrail/status/2133069649222963366",
+   "date": "2026-12-16",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Kirovsky City District, Perm (Russia)",
+   "oblast": "",
+   "lat": 58.005449,
+   "lon": 55.929346,
+   "coords_text": "58.005449, 55.929346",
+   "plus": "9HCQ2W4H+5P",
+   "geolocator": "neonhandrail",
+   "links": [
+    "https://t.me/exilenova_plus/36071",
+    "https://t.me/mahonin59/14000",
+    "https://t.me/GeneralStaffZSU/43201",
+    "https://x.com/NOELreports/status/2133116757829165312",
+    "https://x.com/neonhandrail/status/2133069812054274479",
+    "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/",
+    "https://x.com/Osinttechnical/status/2133070712294539285",
+    "https://www.ukrinform.net/rubric-ato/4195910-afu-general-staff-confirms-strikes-on-russian-gunpowder-plant-in-perm.html",
+    "https://geoconfirmed.org/ukraine/707f4e34-c1fe-4220-b0b9-c2009da21bed"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "707f4e34-c1fe-4220-b0b9-c2009da21bed",
+   "desc": "Point of view in southwest direction - a smokeplume/fire is visible in the distance, reportedly Perm Gunpowder Plant was hit by a Ukrainian missile attack"
+  },
+  {
+   "id": "g45797630-9e03-4f8b-a360-15e8781fa2bb",
+   "url": "https://x.com/blinzka/status/2133374877881036800",
+   "date": "2026-12-16",
+   "time": "",
+   "unit": "41st Separate Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Kup'yans'k",
+   "oblast": "Kharkiv",
+   "lat": 49.71737,
+   "lon": 37.61104,
+   "coords_text": "49.71737, 37.61104",
+   "plus": "8GXVPJ86+WC",
+   "geolocator": "blinzka",
+   "links": [
+    "https://t.me/ombr41/3680",
+    "https://x.com/PuenteUribarri/status/2133256181892215059",
+    "https://www.facebook.com/watch/?v=1098653389858468",
+    "https://geoconfirmed.org/ukraine/45797630-9e03-4f8b-a360-15e8781fa2bb"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "45797630-9e03-4f8b-a360-15e8781fa2bb",
+   "desc": "0:00-0:03 - A Russian soldier is hit with a drone by the 41st mechanized brigade of Ukraine."
   }
  ]
 }
