@@ -1,4 +1,4 @@
-Front line (CARGO200 map): added 1 day (build_front --update); no file for 2026-12-15 (normal)
-Blood Loss of Russia: kontrol edilemedi (MoD sayfasi ve Minfin WebFetch ile okunamadi: client_error / PROVENANCE_REQUIRED).
-Mediazona: kontrol edilemedi (WebFetch PROVENANCE_REQUIRED).
-Militaryland: kontrol edilemedi (WebFetch PROVENANCE_REQUIRED).
+- Front line (CARGO200 map): added 1 day (no file for 2026-12-18 yet - normal).
+- Blood Loss of Russia: NOT CHECKED - MoD page client error, Minfin fetch refused (PROVENANCE_REQUIRED); losses.json not written.
+- Mediazona: NOT CHECKED - fetch refused (PROVENANCE_REQUIRED). Last known cargo200 date 2026-12-07.
+- Militaryland: NOT CHECKED - fetch refused (PROVENANCE_REQUIRED).
