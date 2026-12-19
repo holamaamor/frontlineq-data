@@ -32,6 +32,10 @@ API = 'https://api.github.com/repos/' + REPO
 UPLOADS = 'https://uploads.github.com/repos/' + REPO
 TAG_RE = re.compile(r'^tgv-\d{4}-\d{2}$')
 REL_RE = re.compile(r'https://github\.com/' + re.escape(REPO) + r'/releases/download/(tgv-\d{4}-\d{2})/link-([a-z0-9_]{1,64})-(\d{1,12})-(\d{1,3})\.mp4')
+# XVIDEO-v1: X posts' videos too (x-<status id>-<slot>.mp4), read through the public fxtwitter API
+X_POST = re.compile(r'^https?://(?:www\.|mobile\.)?(?:x|twitter)\.com/[A-Za-z0-9_]{1,15}/status/(\d{5,25})')
+REL_X = re.compile(r'https://github\.com/' + re.escape(REPO) + r'/releases/download/(tgv-\d{4}-\d{2})/x-(\d{5,25})-(\d{1,3})\.mp4')
+X_HOSTS = ('api.fxtwitter.com', 'video.twimg.com')
 LIMIT_IN = 400 * 1024 * 1024
 SESSION = 'state/tg_release_session.enc'
 NO_FILE = 'NOFILE: '
@@ -70,9 +74,13 @@ def work_list(raw):
         bits = part.split('|')
         try:
             tag, post, slot = bits[0].strip(), bits[1].strip(), int(bits[2])
-            ch, mid = post_parts(post)
             if not TAG_RE.match(tag) or not 1 <= slot <= 100:
                 raise ValueError
+            mx = X_POST.match(post)
+            if mx:
+                todo[(tag, 'x-%s-%d.mp4' % (mx.group(1), slot))] = ('x', mx.group(1), slot)
+                continue
+            ch, mid = post_parts(post)
         except Exception:
             log('WARNING: bad item ignored: ' + part[:80]); continue
         todo[(tag, name_of(ch, mid, slot))] = (ch, mid, slot)
@@ -84,7 +92,40 @@ def work_list(raw):
         tag, ch, mid, slot = m.group(1), m.group(2), m.group(3), int(m.group(4))
         if 1 <= slot <= 100:
             todo.setdefault((tag, name_of(ch, mid, slot)), (ch, mid, slot))
+    for m in REL_X.finditer(text):
+        tag, sid, slot = m.group(1), m.group(2), int(m.group(3))
+        if 1 <= slot <= 100:
+            todo.setdefault((tag, 'x-%s-%d.mp4' % (sid, slot)), ('x', sid, slot))
     return todo
+
+
+def x_video(sid, slot, dst):
+    """XVIDEO-v1: the slot-th video of an X post (largest MP4 variant listed by fxtwitter)."""
+    r = requests.get('https://api.fxtwitter.com/status/' + sid, timeout=40, headers={'User-Agent': 'frontlines-media/1.0'})
+    if not r.ok:
+        raise ValueError('X post not readable (HTTP %s)' % r.status_code)
+    vids = (((r.json() or {}).get('tweet') or {}).get('media') or {}).get('videos') or []
+    if len(vids) < slot:
+        raise ValueError('the X post has %d video(s), slot %d asked' % (len(vids), slot))
+    v = vids[slot - 1]
+    url = v.get('url') or ''
+    best = 0
+    for f in v.get('variants') or v.get('formats') or []:
+        u, br = f.get('url') or '', f.get('bitrate') or 0
+        if '.mp4' in u.split('?')[0] and br > best:
+            best, url = br, u
+    host = re.sub(r'^https://([^/]+)/.*$', r'\1', url)
+    if host not in X_HOSTS:
+        raise ValueError('unexpected video host')
+    with requests.get(url, stream=True, timeout=120, headers={'User-Agent': 'frontlines-media/1.0'}) as d:
+        d.raise_for_status()
+        n = 0
+        with open(dst, 'wb') as fh:
+            for chunk in d.iter_content(1 << 20):
+                n += len(chunk)
+                if n > LIMIT_IN:
+                    raise ValueError('video larger than %d MB' % (LIMIT_IN >> 20))
+                fh.write(chunk)
 
 
 _rel = {}
@@ -256,20 +297,25 @@ async def main_async():
     if not todo:
         log('nothing to do'); return 0
     done = failed = 0
-    for (tag, name), (ch, mid, slot) in sorted(todo.items()):
+    for (tag, name), item in sorted(todo.items()):
         try:
             rel = None if dry else release(tag, create=True)
             if rel and name in rel['assets']:
                 continue
-            log('%s/%s: t.me/%s/%s video %d' % (tag, name, ch, mid, slot))
             with tempfile.TemporaryDirectory() as tmp:
                 src, dst = os.path.join(tmp, 'in'), os.path.join(tmp, name)
-                try:
-                    open(src, 'wb').write(get(video_url(ch, mid, slot), LIMIT_IN))
-                except ValueError as ex:
-                    if not str(ex).startswith(NO_FILE):
-                        raise
-                    await mt.download(ch, mid, slot, src)
+                if item[0] == 'x' and len(item) == 3:
+                    log('%s/%s: X post %s video %d' % (tag, name, item[1], item[2]))
+                    x_video(item[1], item[2], src)
+                else:
+                    ch, mid, slot = item
+                    log('%s/%s: t.me/%s/%s video %d' % (tag, name, ch, mid, slot))
+                    try:
+                        open(src, 'wb').write(get(video_url(ch, mid, slot), LIMIT_IN))
+                    except ValueError as ex:
+                        if not str(ex).startswith(NO_FILE):
+                            raise
+                        await mt.download(ch, mid, slot, src)
                 size = encode(src, dst, 720, 26)
                 if size > LIMIT_OUT:
                     size = encode(src, dst, 480, 30)
