@@ -123,16 +123,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_33032",
-   "c": "A",
-   "t": "Drone attack on the Nikolskoye oil pumping station near Michurinsk",
-   "ids": [
-    "gb414d266-93fa-4721-9789-7f3823b82aff"
-   ],
-   "y": "pipeline",
-   "m": "https://t.me/exilenova_plus/33032"
-  },
-  {
    "k": "tg:exilenova_plus_33123",
    "c": "X",
    "t": "Su-30SM crash in Kaliningrad region, not a Ukrainian action",
@@ -186,27 +176,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_33178",
-   "c": "A",
-   "t": "Reported missile and jet-drone attack on Serpukhov",
-   "ids": [
-    "gdcc729e5-9cfa-4e6e-9bac-2e38dc56847a"
-   ],
-   "y": "other",
-   "m": "https://t.me/exilenova_plus/33178",
-   "v": 1
-  },
-  {
-   "k": "tg:icpbtrubicon_2951",
-   "c": "R",
-   "t": "Russian Geran-4 strike on a Ukrainian radar",
-   "ids": [
-    "g8ce8071e-d4f0-4069-bf11-915381e94753"
-   ],
-   "m": "https://t.me/icpbtrubicon/2951",
-   "v": 1
-  },
-  {
    "k": "tg:ombr41_3381",
    "c": "E",
    "t": "Combat work of the 41st Brigade's UAV company \"Pryvid\" in Kupiansk",
@@ -250,17 +219,6 @@
    "v": 1
   },
   {
-   "k": "x:2113066041366688020",
-   "c": "A",
-   "t": "Reported missile and jet-drone attack on Serpukhov",
-   "ids": [
-    "gc5ff5922-3c38-4aac-88ab-c090f1947457"
-   ],
-   "y": "other",
-   "m": "https://x.com/Exilenova_plus/status/2113066041366688020",
-   "v": 1
-  },
-  {
    "k": "x:2113321973748994471",
    "c": "E",
    "t": "MiG-29 bombs Russian positions in Bilytske with GBU-62",
@@ -295,38 +253,6 @@
    "v": 1
   },
   {
-   "k": "tg:btr80_42280",
-   "c": "R",
-   "t": "Russian drone strike on a claimed Ukrainian position",
-   "ids": [
-    "gb9aa1cc3-a616-4732-951a-984b734421a7"
-   ],
-   "m": "https://t.me/btr80/42280",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33217",
-   "c": "A",
-   "t": "Drone attack on the Azot chemical plant in Berezniki",
-   "ids": [
-    "g170628d3-1672-4202-8a39-2b7ded03cff3"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/exilenova_plus/33217",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33225",
-   "c": "A",
-   "t": "Drone strike on the Federal Tax Service data center in Gorodets",
-   "ids": [
-    "gc73216fc-340b-430b-8916-314fdadf7c15"
-   ],
-   "y": "facility",
-   "m": "https://t.me/exilenova_plus/33225",
-   "v": 1
-  },
-  {
    "k": "tg:exilenova_plus_33249",
    "c": "X",
    "t": "Drone wreckage at Sheremetyevo airport, no hit shown",
@@ -334,50 +260,6 @@
     "g9a370bfb-b089-4ce5-a357-7d4f4c4f7a68"
    ],
    "m": "https://t.me/exilenova_plus/33249"
-  },
-  {
-   "k": "tg:exilenova_plus_33264",
-   "c": "A",
-   "t": "Storm Shadow strike on the Proton plant in Oryol",
-   "ids": [
-    "g1590e84e-3600-4983-ae92-f6b781eb29a7"
-   ],
-   "y": "defense",
-   "m": "https://t.me/exilenova_plus/33264",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33271",
-   "c": "A",
-   "t": "Storm Shadow strike on the Proton plant in Oryol",
-   "ids": [
-    "gb477f4ca-f5ce-43a5-a4e0-b6222df2c334"
-   ],
-   "y": "defense",
-   "m": "https://t.me/exilenova_plus/33271",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33274",
-   "c": "A",
-   "t": "Storm Shadow strike on the Proton plant in Oryol",
-   "ids": [
-    "gb739292d-d934-400f-89a9-f14664675918"
-   ],
-   "y": "defense",
-   "m": "https://t.me/exilenova_plus/33274",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33282",
-   "c": "A",
-   "t": "Storm Shadow strike on the Proton plant in Oryol",
-   "ids": [
-    "gf4e079f5-3df2-4d8d-b9fa-568f6d9cf259"
-   ],
-   "y": "defense",
-   "m": "https://t.me/exilenova_plus/33282",
-   "v": 1
   },
   {
    "k": "tg:official55oabr_340",
@@ -388,16 +270,6 @@
    ],
    "y": "personnel hit",
    "m": "https://t.me/official55oabr/340",
-   "v": 1
-  },
-  {
-   "k": "tg:patrolpolice_ua_14761",
-   "c": "R",
-   "t": "Russian FPV strike on a police evacuation pickup in Slovyansk",
-   "ids": [
-    "g1e4df451-ae07-47b6-8fb1-0667df67052d"
-   ],
-   "m": "https://t.me/patrolpolice_ua/14761",
    "v": 1
   },
   {
@@ -423,92 +295,6 @@
    "v": 1
   },
   {
-   "k": "tg:supernova_plus_61843",
-   "c": "A",
-   "t": "Storm Shadow strike on the Proton plant in Oryol",
-   "ids": [
-    "g0097abde-dbd7-4e31-acb7-bb467336fd31"
-   ],
-   "y": "defense",
-   "m": "https://t.me/supernova_plus/61843"
-  },
-  {
-   "k": "tg:exilenova_plus_33322",
-   "c": "A",
-   "t": "Drone attack on the Tolyattikauchuk chemical plant in Tolyatti",
-   "ids": [
-    "gb2ee014a-679f-4789-9274-27ff4e0c3d7c"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/exilenova_plus/33322",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33332",
-   "c": "A",
-   "t": "Drone attack on the Tolyattikauchuk chemical plant in Tolyatti",
-   "ids": [
-    "gc8918ee8-3247-4658-b383-0df315185c10"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/exilenova_plus/33332",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33362",
-   "c": "A",
-   "t": "Drone strike on the Omsk chemical plant",
-   "ids": [
-    "gdca8b16d-43fc-4a4e-97f3-18752c3dffd1"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/exilenova_plus/33362"
-  },
-  {
-   "k": "tg:supernova_plus_61895",
-   "c": "A",
-   "t": "Drone attack on the Tolyattikauchuk chemical plant in Tolyatti",
-   "ids": [
-    "gd58399f3-4971-4e19-8939-2178385e34fa"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/supernova_plus/61895",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_61925",
-   "c": "A",
-   "t": "Drone attack on the Tolyattikauchuk chemical plant in Tolyatti",
-   "ids": [
-    "gbf99a8f1-596f-42ee-9429-500e9fc05aa5"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/supernova_plus/61925",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_61928",
-   "c": "A",
-   "t": "Drone strike on the Omsk chemical plant",
-   "ids": [
-    "g7f23f331-1ef9-43fa-8db2-323f3ec0c2e2"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/supernova_plus/61928",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_61944",
-   "c": "A",
-   "t": "Drone strike on an Ozon warehouse in Omsk",
-   "ids": [
-    "gfd5bc2e0-8475-4581-99c8-d93751a776e6"
-   ],
-   "y": "warehouse",
-   "m": "https://t.me/supernova_plus/61944",
-   "v": 1
-  },
-  {
    "k": "tg:umftteam_1152",
    "c": "E",
    "t": "SIGNUM burns enemy logistics to scrap",
@@ -527,50 +313,6 @@
     "ga0c0ba8f-d4e6-4e9b-b9dd-ff003d4324df"
    ],
    "m": "https://t.me/belpepel/26210"
-  },
-  {
-   "k": "tg:exilenova_plus_33427",
-   "c": "A",
-   "t": "Storm Shadow strike on the Proton plant in Oryol",
-   "ids": [
-    "gad582bea-8668-49df-a0a0-7eef8241e645"
-   ],
-   "y": "defense",
-   "m": "https://t.me/exilenova_plus/33427",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33430",
-   "c": "A",
-   "t": "Missile strike on the Energiya battery plant in Yelets",
-   "ids": [
-    "g68285fb0-092a-462c-a55a-e499c95aef44"
-   ],
-   "y": "defense",
-   "m": "https://t.me/exilenova_plus/33430",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33433",
-   "c": "A",
-   "t": "Missile strike on the Energiya battery plant in Yelets",
-   "ids": [
-    "g31d3d3d2-c214-48d2-ba27-76670a700251",
-    "g08ab0562-9bfa-4e16-8906-9404034b7e46"
-   ],
-   "y": "defense",
-   "m": "https://t.me/exilenova_plus/33433"
-  },
-  {
-   "k": "tg:exilenova_plus_33437",
-   "c": "A",
-   "t": "Missile strike on the Energiya battery plant in Yelets",
-   "ids": [
-    "g6f6130f1-118c-457a-9f11-658ce834bda6"
-   ],
-   "y": "defense",
-   "m": "https://t.me/exilenova_plus/33437",
-   "v": 1
   },
   {
    "k": "tg:pidrozdilshadowoficial_832",
@@ -604,17 +346,6 @@
    "m": "https://x.com/Maks_NAFO_FELLA/status/2114140140952043735"
   },
   {
-   "k": "x:2114329399499575364",
-   "c": "A",
-   "t": "Missile strike on the Energiya battery plant in Yelets",
-   "ids": [
-    "g3487a807-1452-4aa6-8a0f-65b3cc51b0bc"
-   ],
-   "y": "defense",
-   "m": "https://x.com/Maks_NAFO_FELLA/status/2114329399499575364",
-   "v": 1
-  },
-  {
    "k": "tg:mechanized33_1206",
    "c": "E",
    "t": "HIMARS destroys the command post of Russia's 26th Tank Regiment",
@@ -623,17 +354,6 @@
    ],
    "y": "command post hit",
    "m": "https://t.me/mechanized33/1206",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_62047",
-   "c": "A",
-   "t": "Drone strikes on Voronezh",
-   "ids": [
-    "g312e77e2-33ae-4443-80ff-271824f9c9c6"
-   ],
-   "y": "other",
-   "m": "https://t.me/supernova_plus/62047",
    "v": 1
   },
   {
@@ -691,27 +411,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_33602",
-   "c": "A",
-   "t": "Drone attack on the Azot chemical plant in Novomoskovsk",
-   "ids": [
-    "gbcbd4c6e-c140-4530-9434-74eadff0b1d9"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/exilenova_plus/33602",
-   "v": 1
-  },
-  {
-   "k": "tg:police_su_region_41537",
-   "c": "R",
-   "t": "Russian FPV attack on a tractor in Sumy region; police rescue the driver",
-   "ids": [
-    "geace0976-1628-454a-b313-661221921d07"
-   ],
-   "m": "https://t.me/police_su_region/41537",
-   "v": 1
-  },
-  {
    "k": "tg:volia_battalion_156",
    "c": "E",
    "t": "A captured occupier evacuated our fallen soldier: a Mavic with a loudspeaker took him prisoner near Vovchansk",
@@ -735,17 +434,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_33644",
-   "c": "A",
-   "t": "Drone attack on the Sterlitamak petrochemical plant",
-   "ids": [
-    "g4b502893-7f1d-4561-92c3-91c43a7755be"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/exilenova_plus/33644",
-   "v": 1
-  },
-  {
    "k": "tg:posipaki2025_400",
    "c": "E",
    "t": "Interceptor unit \"Minions\" takes down a Russian Sarych-2 drone",
@@ -754,27 +442,6 @@
    ],
    "y": "interceptor",
    "m": "https://t.me/posipaki2025/400",
-   "v": 1
-  },
-  {
-   "k": "x:2116209964507177016",
-   "c": "A",
-   "t": "Ukrainian Navy strike destroys two Su-34 at Marinovka air base",
-   "ids": [
-    "g8e7ff91f-6c6d-4877-b51e-7ddd0391fed9",
-    "g6173f0a6-3118-448b-b4eb-009d1c61aac6"
-   ],
-   "y": "airfield",
-   "m": "https://x.com/avivector/status/2116209964507177016"
-  },
-  {
-   "k": "tg:Visla3_10216",
-   "c": "R",
-   "t": "Russian footage of a Ukrainian UGV assault near Druzhelyubivka",
-   "ids": [
-    "g28f23a41-1d8e-4551-87d6-91ccdc375a69"
-   ],
-   "m": "https://t.me/Visla3/10216",
    "v": 1
   },
   {
@@ -800,27 +467,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_33697",
-   "c": "A",
-   "t": "Drone attack on the Novokuibyshevsk oil refinery",
-   "ids": [
-    "g4853d644-8335-4427-bc24-3106bb5398f4"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/33697"
-  },
-  {
-   "k": "tg:exilenova_plus_33716",
-   "c": "A",
-   "t": "Drone attack on the Novokuibyshevsk oil refinery",
-   "ids": [
-    "g9c32b3b9-f95f-4129-810b-77f949d8fe92"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/33716",
-   "v": 1
-  },
-  {
    "k": "tg:robert_magyar_2941",
    "c": "E",
    "t": "\"Yobla of the week\", episode 67, from the pilots of the 414th \"Birds of Magyar\"",
@@ -829,17 +475,6 @@
    ],
    "y": "fpv strike",
    "m": "https://t.me/robert_magyar/2941",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_62204",
-   "c": "A",
-   "t": "Drone attack on the Novokuibyshevsk oil refinery",
-   "ids": [
-    "ga0699516-049a-418e-b5b0-0fcbd7867cdb"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/supernova_plus/62204",
    "v": 1
   },
   {
@@ -921,30 +556,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_33815",
-   "c": "A",
-   "t": "Drone attack on the Kstovo oil refinery",
-   "ids": [
-    "gde823697-3cd2-448b-88ba-b0aa77e89aa1",
-    "g82c5b3a1-0112-4fe8-8161-d8fc57b6137d",
-    "g26ae2194-085d-482f-b473-e0823acc9388"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/33815",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33823",
-   "c": "A",
-   "t": "Drone attack on the Kstovo oil refinery",
-   "ids": [
-    "gfb8bf4d8-2df1-46c7-bb38-354761f881ca"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/33823",
-   "v": 1
-  },
-  {
    "k": "tg:feniksdpsu_2579",
    "c": "E",
    "t": "While the enemy tries to hold its positions, the border unit \"Phoenix\" methodically cuts its capabilities",
@@ -970,28 +581,6 @@
    "v": 1
   },
   {
-   "k": "tg:supernova_plus_62302",
-   "c": "A",
-   "t": "Drone attack on the Kstovo oil refinery",
-   "ids": [
-    "g5c569051-bd69-4e61-92a6-dc6e0d23a83f"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/supernova_plus/62302",
-   "v": 1
-  },
-  {
-   "k": "x:2116717743357780219",
-   "c": "A",
-   "t": "Drone attack on the Kstovo oil refinery",
-   "ids": [
-    "g8703ecaf-5a95-463f-adf4-812ffbc4eaf0"
-   ],
-   "y": "refinery",
-   "m": "https://x.com/Exilenova_plus/status/2116717743357780219",
-   "v": 1
-  },
-  {
    "k": "x:2117004772847067376",
    "c": "E",
    "t": "\"Bambi\" of the 39th Brigade hits a Russian soldier with a drone in Kupiansk",
@@ -1012,16 +601,6 @@
    "y": "logistics hit",
    "m": "https://t.me/ChervonaKalynaBrigade/4495",
    "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33914",
-   "c": "A",
-   "t": "Strike on the Luhansk telephone company (Lugacom)",
-   "ids": [
-    "g30fd813b-c9f8-4021-bb38-68ad71a729ab"
-   ],
-   "y": "infra",
-   "m": "https://t.me/exilenova_plus/33914"
   },
   {
    "k": "tg:forpost_34_427",
@@ -1046,16 +625,6 @@
    "v": 1
   },
   {
-   "k": "tg:supernova_plus_62385",
-   "c": "A",
-   "t": "Strike on the Luhansk telephone company (Lugacom)",
-   "ids": [
-    "g20da3111-2cb5-4135-9b9b-3b573e809e2b"
-   ],
-   "y": "infra",
-   "m": "https://t.me/supernova_plus/62385"
-  },
-  {
    "k": "tg:svarog_team_35_639",
    "c": "E",
    "t": "Minus another enemy BM-21 \"Grad\" on the Sumy axis",
@@ -1065,27 +634,6 @@
    "y": "fpv strike",
    "m": "https://t.me/svarog_team_35/639",
    "v": 1
-  },
-  {
-   "k": "x:2117133860819628403",
-   "c": "A",
-   "t": "Drone attack on the Kstovo oil refinery",
-   "ids": [
-    "g1cdda590-c55c-4c72-82bc-005bdc98da04"
-   ],
-   "y": "refinery",
-   "m": "https://x.com/Magyargeo56/status/2117133860819628403",
-   "v": 1
-  },
-  {
-   "k": "x:2117160705703260190",
-   "c": "A",
-   "t": "Drone attack on the Samara oil pumping station",
-   "ids": [
-    "gf5b7bd2e-16a4-4549-b3a0-7bee14390333"
-   ],
-   "y": "pipeline",
-   "m": "https://x.com/Magyargeo56/status/2117160705703260190"
   },
   {
    "k": "x:2117245343838396730",
@@ -1106,48 +654,6 @@
    "y": "logistics hit",
    "m": "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
    "v": 1
-  },
-  {
-   "k": "x:2117274042319475192",
-   "c": "A",
-   "t": "Drone attack on the Samara oil pumping station",
-   "ids": [
-    "g8d4c0ba6-fcd9-40ca-9031-fd315cb0808b"
-   ],
-   "y": "pipeline",
-   "m": "https://x.com/Magyargeo56/status/2117274042319475192",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33951",
-   "c": "A",
-   "t": "Drone attack on the Yaroslavl oil refinery",
-   "ids": [
-    "g449900fc-aea1-40d0-8376-ae68a0263a0b"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/33951",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_33959",
-   "c": "A",
-   "t": "Drone attack on the Yaroslavl oil refinery",
-   "ids": [
-    "g5e829c2a-5726-483f-bab5-c8ac387c9699"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/33959"
-  },
-  {
-   "k": "tg:supernova_plus_62414",
-   "c": "A",
-   "t": "Drone attack on the Yaroslavl oil refinery",
-   "ids": [
-    "g859afc9c-23d8-497e-8426-dc98678b122b"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/supernova_plus/62414"
   },
   {
    "k": "x:2117726174931742841",
@@ -1172,16 +678,6 @@
    "v": 1
   },
   {
-   "k": "tg:warhistoryalconafter_290161",
-   "c": "R",
-   "t": "Russian FPV strike on a Ukrainian XA-180 in Druzhkivka",
-   "ids": [
-    "gb797bba9-7ca1-4fb3-9158-2bc030e987e5"
-   ],
-   "m": "https://t.me/warhistoryalconafter/290161",
-   "v": 1
-  },
-  {
    "k": "tg:BBpS_28_1197",
    "c": "E",
    "t": "The \"Flash\" battalion turns two: a year of results",
@@ -1190,27 +686,6 @@
    ],
    "y": "uav attack",
    "m": "https://t.me/BBpS_28/1197",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_34060",
-   "c": "A",
-   "t": "Drone attack on the Ryazan oil refinery",
-   "ids": [
-    "g2589c67f-8310-4099-a949-72e1dc1efe50"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/34060"
-  },
-  {
-   "k": "tg:exilenova_plus_34063",
-   "c": "A",
-   "t": "Drone attack on the Ryazan oil refinery",
-   "ids": [
-    "gc99fab61-ed00-43b5-892c-6eeeaa78e474"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/34063",
    "v": 1
   },
   {
@@ -1223,17 +698,6 @@
    ],
    "y": "fpv strike",
    "m": "https://t.me/feniksdpsu/2595",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_62529",
-   "c": "A",
-   "t": "Drone attack on the Ryazan oil refinery",
-   "ids": [
-    "ge8ea6bd3-1ca8-4af9-9692-f0da57581385"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/supernova_plus/62529",
    "v": 1
   },
   {
@@ -1259,48 +723,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_34165",
-   "c": "A",
-   "t": "Missile strike on the Proton-Elektrotex plant in Oryol",
-   "ids": [
-    "g4fa1444a-7fec-4cd0-bbc1-c7de5f1464c3"
-   ],
-   "y": "defense",
-   "m": "https://t.me/exilenova_plus/34165",
-   "v": 1
-  },
-  {
-   "k": "tg:police_kh_region_60022",
-   "c": "R",
-   "t": "Russian drone strike on a police car in Derhachi",
-   "ids": [
-    "g1fe0c120-5ffb-4067-8989-f7570f4ec6b6"
-   ],
-   "m": "https://t.me/police_kh_region/60022"
-  },
-  {
-   "k": "tg:supernova_plus_62621",
-   "c": "A",
-   "t": "Attack on the Afipsky oil refinery",
-   "ids": [
-    "g1c77e12d-1748-4468-856f-db02f288414a"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/supernova_plus/62621",
-   "v": 1
-  },
-  {
-   "k": "x:2118829542651605088",
-   "c": "A",
-   "t": "Missile strike on the Proton-Elektrotex plant in Oryol",
-   "ids": [
-    "gb7a1790c-382f-41a6-9978-de513e0a611f"
-   ],
-   "y": "defense",
-   "m": "https://x.com/Exilenova_plus/status/2118829542651605088",
-   "v": 1
-  },
-  {
    "k": "gc:gec754166-e4eb-435c-8fae-a31ebd633c46",
    "c": "E",
    "t": "Ukrainian marines move by boat near Prydniprovske",
@@ -1309,28 +731,6 @@
    ],
    "y": "situation report",
    "m": "https://www.youtube.com/watch?v=SdaJR9sdO8s"
-  },
-  {
-   "k": "tg:exilenova_plus_34176",
-   "c": "A",
-   "t": "Drone attack on the Saratov oil refinery",
-   "ids": [
-    "gc3b5f744-a261-4b9f-a036-57a5ca905ca9"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/34176",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_62680",
-   "c": "A",
-   "t": "Drone attack on the Saratov oil refinery",
-   "ids": [
-    "gf6815347-a10a-4c4a-b0e8-86134d6cacdd"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/supernova_plus/62680",
-   "v": 1
   },
   {
    "k": "tg:umftteam_1164",
@@ -1367,17 +767,6 @@
    ],
    "y": "drone bombing",
    "m": "https://x.com/Bielitzling/status/2120889684276674935",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_34256",
-   "c": "A",
-   "t": "FP-2 drone strike on the Mius River bridge on the R-280 highway",
-   "ids": [
-    "g5bfbf62b-b989-4263-82af-1a5648225291"
-   ],
-   "y": "infra",
-   "m": "https://t.me/exilenova_plus/34256",
    "v": 1
   },
   {
@@ -1423,38 +812,6 @@
    ],
    "y": "fpv strike",
    "m": "https://t.me/brigade_53/2094",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_34260",
-   "c": "A",
-   "t": "Drone attack on the Kirishi oil refinery",
-   "ids": [
-    "gc70c9b42-7b9a-4cb8-bee8-59b646f9ffc7"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/34260",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_34263",
-   "c": "A",
-   "t": "Drone attack on the Kirishi oil refinery",
-   "ids": [
-    "gfb193560-a2bc-4efb-9c65-b76fde34e0e3"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/34263"
-  },
-  {
-   "k": "tg:exilenova_plus_34270",
-   "c": "A",
-   "t": "Drone attack on the Kirishi oil refinery",
-   "ids": [
-    "g5e8eaf05-20c6-4e01-8cb8-5a504b9d1951"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/34270",
    "v": 1
   },
   {
@@ -1579,38 +936,6 @@
    "v": 1
   },
   {
-   "k": "tg:SBUkr_19036",
-   "c": "A",
-   "t": "SBU and the Defence Forces hit port and oil infrastructure in Ust-Luga and a Buyan-M missile ship",
-   "ids": [
-    "g00b96f16-6b97-43bc-8252-51a7e59291b8"
-   ],
-   "y": "port",
-   "m": "https://t.me/SBUkr/19036"
-  },
-  {
-   "k": "tg:exilenova_plus_34436",
-   "c": "A",
-   "t": "SBU and the Defence Forces hit port and oil infrastructure in Ust-Luga and a Buyan-M missile ship",
-   "ids": [
-    "g12402223-df65-4885-a6ec-4b584776e98c"
-   ],
-   "y": "port",
-   "m": "https://t.me/exilenova_plus/34436",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_34446",
-   "c": "A",
-   "t": "Drone attack on the Omsk oil refinery",
-   "ids": [
-    "g31eec49c-bb83-424f-9051-830b39d1f480"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/34446",
-   "v": 1
-  },
-  {
    "k": "tg:kharkivnapriamok_5171",
    "c": "E",
    "t": "Kill zone in Belgorod region: minus another military pickup and two Russians",
@@ -1635,16 +960,6 @@
    "v": 1
   },
   {
-   "k": "tg:police_su_region_41844",
-   "c": "R",
-   "t": "Russian drone strike on a truck in Shostka",
-   "ids": [
-    "g6afd5acd-e5c4-4ac7-8ddd-f5825d7b5ac0"
-   ],
-   "m": "https://t.me/police_su_region/41844",
-   "v": 1
-  },
-  {
    "k": "tg:posipaki2025_409",
    "c": "E",
    "t": "\"Minions\" interceptor attacks a Russian Gerbera drone",
@@ -1654,16 +969,6 @@
    "y": "interceptor",
    "m": "https://t.me/posipaki2025/409",
    "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_62821",
-   "c": "A",
-   "t": "SBU and the Defence Forces hit port and oil infrastructure in Ust-Luga and a Buyan-M missile ship",
-   "ids": [
-    "g55a123bf-5db4-4088-bf76-ec98aa2a0afa"
-   ],
-   "y": "port",
-   "m": "https://t.me/supernova_plus/62821"
   },
   {
    "k": "tg:ua_42nd_ombr_1148",
@@ -1769,16 +1074,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_34535",
-   "c": "A",
-   "t": "Strike on the LUKOIL Volgograd oil refinery",
-   "ids": [
-    "g44ea87ae-939c-44a4-844e-bdcab8c6e9af"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/34535"
-  },
-  {
    "k": "tg:fatumgroup_752",
    "c": "E",
    "t": "Keeping it hot for the enemy even in late autumn: FATUM hits tanks, buggies, cars and UGVs",
@@ -1876,39 +1171,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_34646",
-   "c": "A",
-   "t": "Drone attack on Nizhnekamskneftekhim in Nizhnekamsk",
-   "ids": [
-    "gea5f85ee-4246-4b3b-ba4b-fbbc3659cff9"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/exilenova_plus/34646",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_34653",
-   "c": "A",
-   "t": "Drone attack on Nizhnekamskneftekhim in Nizhnekamsk",
-   "ids": [
-    "g03005c41-318a-4034-9080-70cb254fd18e"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/exilenova_plus/34653",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_34664",
-   "c": "A",
-   "t": "Night attack on Akhtubinsk military airfield",
-   "ids": [
-    "g19520b4e-4b2b-4a78-9336-f331a8cb0dbe"
-   ],
-   "y": "airfield",
-   "m": "https://t.me/exilenova_plus/34664",
-   "v": 1
-  },
-  {
    "k": "tg:ombr66_3192",
    "c": "E",
    "t": "One-way route: 66th Brigade FPV crews send Russians crossing the Chornyi Zherebets straight to hell",
@@ -1919,38 +1181,6 @@
    "y": "fpv strike",
    "m": "https://t.me/ombr66/3192",
    "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_63029",
-   "c": "A",
-   "t": "Drone attack on the Taganrog-10 electrical substation",
-   "ids": [
-    "gd7ba611a-eb8d-4a97-b9c4-3310041e8702"
-   ],
-   "y": "infra",
-   "m": "https://t.me/supernova_plus/63029",
-   "v": 1
-  },
-  {
-   "k": "x:2121893435783479800",
-   "c": "A",
-   "t": "Drone attack on Nizhnekamskneftekhim in Nizhnekamsk",
-   "ids": [
-    "g02552976-2e57-4997-b64f-af31601c99eb"
-   ],
-   "y": "chemical",
-   "m": "https://x.com/bayraktar_1love/status/2121893435783479800",
-   "v": 1
-  },
-  {
-   "k": "x:2121937274682126446",
-   "c": "A",
-   "t": "Drone attack on Nizhnekamskneftekhim in Nizhnekamsk",
-   "ids": [
-    "g09b636ba-eb10-4e7b-b184-b3f8a738ef33"
-   ],
-   "y": "chemical",
-   "m": "https://x.com/Magyargeo56/status/2121937274682126446"
   },
   {
    "k": "tg:DPSUkr_36059",
@@ -1975,17 +1205,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_34689",
-   "c": "A",
-   "t": "Fire at the Azov oil depot after a drone attack",
-   "ids": [
-    "g378fff5c-6178-43a9-970e-86df9681ec5d"
-   ],
-   "y": "fuel",
-   "m": "https://t.me/exilenova_plus/34689",
-   "v": 1
-  },
-  {
    "k": "tg:soniah_hub_19340",
    "c": "E",
    "t": "Su-27 with a GBU causes a large-calibre panic for Russian drone operators in Bilytske",
@@ -1994,28 +1213,6 @@
    ],
    "y": "airstrike",
    "m": "https://t.me/soniah_hub/19340",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_34747",
-   "c": "A",
-   "t": "Drone strike on the 330 kV \"Sadovaya\" substation in Kursk",
-   "ids": [
-    "gdaf6a3cf-f0d0-4c3d-8f93-d2ebc8c06d71"
-   ],
-   "y": "infra",
-   "m": "https://t.me/exilenova_plus/34747",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_34804",
-   "c": "A",
-   "t": "Strike on the Crimean Bridge",
-   "ids": [
-    "g71a9bd61-c557-4222-9640-04762f2108ae"
-   ],
-   "y": "infra",
-   "m": "https://t.me/exilenova_plus/34804",
    "v": 1
   },
   {
@@ -2066,38 +1263,6 @@
    "v": 1
   },
   {
-   "k": "tg:supernova_plus_63115",
-   "c": "A",
-   "t": "Drone attack on the Gazprom Neftekhim Salavat petrochemical complex",
-   "ids": [
-    "g820e5d95-2c49-431d-857e-8b030ec7e12b"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/supernova_plus/63115"
-  },
-  {
-   "k": "x:2122556224202010973",
-   "c": "A",
-   "t": "Strike on the Crimean Bridge",
-   "ids": [
-    "g87d515c5-889e-4eab-97dc-7faf0092828a"
-   ],
-   "y": "infra",
-   "m": "https://x.com/Exilenova_plus/status/2122556224202010973",
-   "v": 1
-  },
-  {
-   "k": "x:2122686327300751641",
-   "c": "A",
-   "t": "Drone strike on energy infrastructure around Kursk",
-   "ids": [
-    "g2fa22a6b-b604-41c9-a995-ccec928f7e8b"
-   ],
-   "y": "infra",
-   "m": "https://x.com/JayinKyiv/status/2122686327300751641",
-   "v": 1
-  },
-  {
    "k": "x:2122816089520226487",
    "c": "E",
    "t": "118th Brigade FPV hits a Russian communications antenna in Novokazankuvate",
@@ -2106,27 +1271,6 @@
    ],
    "y": "fpv strike",
    "m": "https://x.com/juss_men/status/2122816089520226487",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_34808",
-   "c": "A",
-   "t": "413th \"Raid\" Regiment strike on Akhtubinsk air base",
-   "ids": [
-    "gca6b9fd0-fc7c-4d24-a3fb-4b0dbae595bf"
-   ],
-   "y": "airfield",
-   "m": "https://t.me/exilenova_plus/34808"
-  },
-  {
-   "k": "tg:exilenova_plus_34854",
-   "c": "A",
-   "t": "Drone attack on the Ilsky oil refinery",
-   "ids": [
-    "g344b0d59-8470-433b-a42b-adb3b448fe97"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/34854",
    "v": 1
   },
   {
@@ -2175,17 +1319,6 @@
    "v": 1
   },
   {
-   "k": "tg:supernova_plus_63223",
-   "c": "A",
-   "t": "Attack on the Kaleykino oil pumping station near Almetyevsk",
-   "ids": [
-    "gce3cc1e4-29ca-4798-939f-378f401d9611"
-   ],
-   "y": "pipeline",
-   "m": "https://t.me/supernova_plus/63223",
-   "v": 1
-  },
-  {
    "k": "tg:operationalcommandwest_2878",
    "c": "E",
    "t": "167th Brigade drone pilots comb every metre of the front for uninvited guests",
@@ -2219,69 +1352,6 @@
    "v": 1
   },
   {
-   "k": "tg:supernova_plus_63264",
-   "c": "A",
-   "t": "Drone attack on the Dorogobuzh chemical plant",
-   "ids": [
-    "g0d76a9f0-6cfb-4856-b2fb-35dc2c0c7fd4"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/supernova_plus/63264",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_35011",
-   "c": "A",
-   "t": "Attack on a military base in Krasnodar",
-   "ids": [
-    "gfb7ef705-b102-4a33-92fc-fd17abaed9f4"
-   ],
-   "y": "military",
-   "m": "https://t.me/exilenova_plus/35011",
-   "v": 1
-  },
-  {
-   "k": "x:2124486993275224527",
-   "c": "A",
-   "t": "Corvette \"Merkury\" explodes in the port of Benghazi, Libya",
-   "ids": [
-    "g6ef2fdd0-0564-45a2-bb03-83a5a6c5182f"
-   ],
-   "y": "naval",
-   "m": "https://x.com/bayraktar_1love/status/2124486993275224527",
-   "v": 1
-  },
-  {
-   "k": "x:2124563755518357516",
-   "c": "A",
-   "t": "Corvette \"Merkury\" explodes in the port of Benghazi, Libya",
-   "ids": [
-    "g9e6cbeb4-0605-4e0f-9c86-cd5c0955254f"
-   ],
-   "y": "naval",
-   "m": "https://x.com/owl_insight_/status/2124563755518357516"
-  },
-  {
-   "k": "gc:g28ec0bff-37d9-40ba-822a-a29fd70f13ab",
-   "c": "A",
-   "t": "FP-2 strikes on a Russian headquarters at the \"Krasnaya Polyana\" holiday resort",
-   "ids": [
-    "g28ec0bff-37d9-40ba-822a-a29fd70f13ab"
-   ],
-   "y": "military",
-   "m": "https://www.youtube.com/watch?v=8eP2VG3zqVE"
-  },
-  {
-   "k": "tg:AptiAlaudinovAKHMAT_25198",
-   "c": "R",
-   "t": "Russian \"Akhmat\" footage near Vovchanski Khutory",
-   "ids": [
-    "gb37f4feb-b962-427c-90f9-bde088acbec0"
-   ],
-   "m": "https://t.me/AptiAlaudinovAKHMAT/25198",
-   "v": 1
-  },
-  {
    "k": "tg:DeepStateUA_24021",
    "c": "E",
    "t": "67th Brigade \"Iron Falcons\" hits Russian infantry and drones near Malynivka",
@@ -2304,17 +1374,6 @@
    "v": 1
   },
   {
-   "k": "tg:belpepel_27104",
-   "c": "A",
-   "t": "Drone strike on a cell tower in Maisky near Belgorod",
-   "ids": [
-    "gdda69f88-5961-406d-9808-d5cabad999ab"
-   ],
-   "y": "infra",
-   "m": "https://t.me/belpepel/27104",
-   "v": 1
-  },
-  {
    "k": "tg:exilenova_plus_35136",
    "c": "E",
    "t": "Hitting logistics routes in the occupied territories",
@@ -2323,38 +1382,6 @@
    ],
    "y": "logistics hit",
    "m": "https://t.me/exilenova_plus/35136",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_35227",
-   "c": "A",
-   "t": "Drone attack on the Syzran oil refinery",
-   "ids": [
-    "g0cfb6f3a-989b-421f-9de6-bf29ebec9e3d"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/35227"
-  },
-  {
-   "k": "x:2124786761679163414",
-   "c": "A",
-   "t": "Drone attack on the Perm oil refinery",
-   "ids": [
-    "g74cb05ad-70ee-495b-950a-8ff6ce9dcce4"
-   ],
-   "y": "refinery",
-   "m": "https://x.com/Magyargeo56/status/2124786761679163414",
-   "v": 1
-  },
-  {
-   "k": "x:2124807239181730119",
-   "c": "A",
-   "t": "Drone attack on the Perm oil refinery",
-   "ids": [
-    "gb1700c25-e72a-41ad-92a4-a9f014865b5c"
-   ],
-   "y": "refinery",
-   "m": "https://x.com/Magyargeo56/status/2124807239181730119",
    "v": 1
   },
   {
@@ -2367,16 +1394,6 @@
    ],
    "y": "fpv strike",
    "m": "https://x.com/Vlad_23456/status/2125010852612813021",
-   "v": 1
-  },
-  {
-   "k": "tg:KrasnolimanskyFront_20545",
-   "c": "R",
-   "t": "Russian \"Varyag\" strike on a claimed Ukrainian drone control point in Raihorodok",
-   "ids": [
-    "g78132e9a-2ccb-443d-958f-b2e031395c5f"
-   ],
-   "m": "https://t.me/KrasnolimanskyFront/20545",
    "v": 1
   },
   {
@@ -2425,47 +1442,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_35244",
-   "c": "A",
-   "t": "Drone attack on the Novoshakhtinsk oil refinery",
-   "ids": [
-    "gf3468612-3e2f-4370-b17e-cc32325b0129"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/exilenova_plus/35244",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_63500",
-   "c": "A",
-   "t": "Drone attack on the Kuibyshev oil refinery in Samara",
-   "ids": [
-    "gaffeb3a9-c0e4-40ac-a209-8a46c583af4d"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/supernova_plus/63500",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_63502",
-   "c": "A",
-   "t": "Drone attack on the Kuibyshev oil refinery in Samara",
-   "ids": [
-    "g2d977ee8-cdc0-49ee-ba6b-e1000991e4c8"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/supernova_plus/63502"
-  },
-  {
-   "k": "gc:g9f8c07e2-d42c-479f-9d4d-87e19887da73",
-   "c": "A",
-   "t": "Drone attack on the Slavyansk-on-Kuban oil refinery",
-   "ids": [
-    "g9f8c07e2-d42c-479f-9d4d-87e19887da73"
-   ],
-   "y": "refinery"
-  },
-  {
    "k": "tg:Brigada_VARYAG_379",
    "c": "E",
    "t": "Ukrainian UGV retrieves Russian prisoners near Odarivka",
@@ -2475,16 +1451,6 @@
    "y": "pow / surrender",
    "m": "https://t.me/Brigada_VARYAG/379",
    "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_35325",
-   "c": "A",
-   "t": "Fire at the Subkhankulovo oil pumping station",
-   "ids": [
-    "gab550fc8-8b8f-45b4-bdba-8a09a1fefefa"
-   ],
-   "y": "pipeline",
-   "m": "https://t.me/exilenova_plus/35325"
   },
   {
    "k": "tg:ombr_28_3532",
@@ -2512,17 +1478,6 @@
    "v": 1
   },
   {
-   "k": "tg:MSP1465_1139",
-   "c": "R",
-   "t": "Russian 1465th Regiment drone strikes on Ukrainian soldiers in Kostiantynivka",
-   "ids": [
-    "g8a3a75fe-7ba5-41ff-8c60-c11743487ce8",
-    "g164fa230-52fe-4bf2-8040-0e7db9642204"
-   ],
-   "m": "https://t.me/MSP1465/1139",
-   "v": 1
-  },
-  {
    "k": "tg:azov_brigade_ngu_2060",
    "c": "E",
    "t": "\"Azov\" crews fly the Sokil reconnaissance wing",
@@ -2534,17 +1489,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_35348",
-   "c": "A",
-   "t": "Drone attack on the Yefremov synthetic rubber plant",
-   "ids": [
-    "ge9c8247f-ce3d-412c-99c1-7bdac31a3417"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/exilenova_plus/35348",
-   "v": 1
-  },
-  {
    "k": "tg:polk_210_7396",
    "c": "E",
    "t": "210th Regiment waits until a whole Russian group gathers in one building, then strikes",
@@ -2553,27 +1497,6 @@
    ],
    "y": "fpv strike",
    "m": "https://t.me/polk_210/7396",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_63559",
-   "c": "A",
-   "t": "Drone attack on the Yefremov synthetic rubber plant",
-   "ids": [
-    "gfb50fb83-917f-4f45-aa5e-f703bbf739c5"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/supernova_plus/63559",
-   "v": 1
-  },
-  {
-   "k": "tg:voin_dv_22202",
-   "c": "R",
-   "t": "Russian airstrikes on Ukrainian positions near Zhovta Krucha",
-   "ids": [
-    "gc654fccb-0a04-40a1-8b15-3e061b9ce5d9"
-   ],
-   "m": "https://t.me/voin_dv/22202",
    "v": 1
   },
   {
@@ -2775,17 +1698,6 @@
    "v": 1
   },
   {
-   "k": "x:2127609818009452731",
-   "c": "R",
-   "t": "Russian footage of destroyed Ukrainian vehicles near Rodynske",
-   "ids": [
-    "gced0244d-f5f6-4f69-ae2c-326d81991662",
-    "g816f04fa-c104-41ce-84c2-7904b6cadf8a"
-   ],
-   "m": "https://x.com/ug_chelsea/status/2127609818009452731",
-   "v": 1
-  },
-  {
    "k": "x:2127758674303373486",
    "c": "E",
    "t": "\"Eros Pista\" watches a Russian soldier enter a house, then hits it with several FPVs near Prymorske",
@@ -2927,48 +1839,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_35661",
-   "c": "A",
-   "t": "Drone attack on the 53rd GRAU arsenal near Dzerzhinsk",
-   "ids": [
-    "gaa6c8b47-56ec-4f9c-ae29-30abd106ad42"
-   ],
-   "y": "military",
-   "m": "https://t.me/exilenova_plus/35661"
-  },
-  {
-   "k": "tg:glebnikitin_nn_11108",
-   "c": "A",
-   "t": "Drone attack on the Sverdlov plant in Dzerzhinsk",
-   "ids": [
-    "gd557dc28-cc61-4583-9100-4634ad8b556f"
-   ],
-   "y": "defense",
-   "m": "https://t.me/glebnikitin_nn/11108"
-  },
-  {
-   "k": "tg:icpbtrubicon_3325",
-   "c": "R",
-   "t": "Russian \"Rubikon\" heavy-drone strikes on Ukrainian positions",
-   "ids": [
-    "gefa154a5-9f2f-4192-adad-c62e1beaa5f2",
-    "gb65c897f-2a32-4c70-a90f-eae5bae224da"
-   ],
-   "m": "https://t.me/icpbtrubicon/3325",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_63744",
-   "c": "A",
-   "t": "Drone attack on the Sverdlov plant in Dzerzhinsk",
-   "ids": [
-    "g0ca2ebcc-bb81-4ec3-b63e-432e75bad922"
-   ],
-   "y": "defense",
-   "m": "https://t.me/supernova_plus/63744",
-   "v": 1
-  },
-  {
    "k": "tg:zgraya_2bmp_145",
    "c": "E",
    "t": "\"Zghraia\" battalion destroys a Russian MT-LB near Novopavlivka",
@@ -3013,17 +1883,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_35719",
-   "c": "A",
-   "t": "Drone attack on the Redkino Experimental Plant",
-   "ids": [
-    "g51fa0410-c037-403f-ae28-a21a55211ed4"
-   ],
-   "y": "defense",
-   "m": "https://t.me/exilenova_plus/35719",
-   "v": 1
-  },
-  {
    "k": "tg:ovmbr125_3234",
    "c": "E",
    "t": "Destination for the occupiers: in the lens of the 125th Brigade's FPVs",
@@ -3055,17 +1914,6 @@
    ],
    "y": "evacuation",
    "m": "https://t.me/rug_international/739",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_63789",
-   "c": "A",
-   "t": "Drone attack on the Redkino Experimental Plant",
-   "ids": [
-    "g9a190a2e-8f4f-409f-b73d-ff041a909717"
-   ],
-   "y": "defense",
-   "m": "https://t.me/supernova_plus/63789",
    "v": 1
   },
   {
@@ -3113,17 +1961,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_35718",
-   "c": "A",
-   "t": "Drone attack on the Redkino Experimental Plant",
-   "ids": [
-    "g5b2e59bb-c3df-43f8-aea4-b44c83f8c7d2"
-   ],
-   "y": "defense",
-   "m": "https://t.me/exilenova_plus/35718",
-   "v": 1
-  },
-  {
    "k": "tg:kuaairbome8_1483",
    "c": "E",
    "t": "Two Russian Msta-S in a week: HIMARS strike near Opanasivka",
@@ -3143,17 +1980,6 @@
    ],
    "y": "fpv strike",
    "m": "https://t.me/ombr160/2045",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_63810",
-   "c": "A",
-   "t": "Drone attack on the Ufa oil refinery",
-   "ids": [
-    "g07b75263-2409-496c-a67b-4b3e6cf8d55c"
-   ],
-   "y": "refinery",
-   "m": "https://t.me/supernova_plus/63810",
    "v": 1
   },
   {
@@ -3212,17 +2038,6 @@
    ],
    "y": "fpv strike",
    "m": "https://t.me/ombr72/12825",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_63863",
-   "c": "A",
-   "t": "Drone attack on a fuel depot in Dinskaya",
-   "ids": [
-    "g8d2ddf83-5f81-4301-9150-576d257eb926"
-   ],
-   "y": "fuel",
-   "m": "https://t.me/supernova_plus/63863",
    "v": 1
   },
   {
@@ -3499,17 +2314,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_35882",
-   "c": "A",
-   "t": "Drone attack on the port of Ust-Luga",
-   "ids": [
-    "g9a6203e2-fc03-4a46-a6af-1eaedb28f479"
-   ],
-   "y": "port",
-   "m": "https://t.me/exilenova_plus/35882",
-   "v": 1
-  },
-  {
    "k": "tg:realkiev2_79227",
    "c": "X",
    "t": "Car bomb in Kyiv, not a Ukrainian combat action",
@@ -3529,28 +2333,6 @@
    ],
    "y": "uav attack",
    "m": "https://t.me/rubaka_77/370",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_63939",
-   "c": "A",
-   "t": "Drone attack on Vladimir",
-   "ids": [
-    "gc4b0b236-9e69-4bd6-b7c9-f71f7002f4ab"
-   ],
-   "y": "other",
-   "m": "https://t.me/supernova_plus/63939",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_63943",
-   "c": "A",
-   "t": "Drone attack on Veliky Novgorod",
-   "ids": [
-    "g1a0a39bf-3a2f-4f66-9710-790093eaa0ec"
-   ],
-   "y": "other",
-   "m": "https://t.me/supernova_plus/63943",
    "v": 1
   },
   {
@@ -3590,16 +2372,6 @@
    "v": 1
   },
   {
-   "k": "gc:g8fb35fec-61ba-4ffe-a213-adfa1cf4de30",
-   "c": "A",
-   "t": "Drone attack on the Voronezhsintezkauchuk plant in Voronezh",
-   "ids": [
-    "g8fb35fec-61ba-4ffe-a213-adfa1cf4de30"
-   ],
-   "y": "chemical",
-   "m": "https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/"
-  },
-  {
    "k": "tg:Svidky_Spasa_87",
    "c": "E",
    "t": "Strike delivery to enemy drone launch zones and operator shelters: \"Apostoly\" crews",
@@ -3611,39 +2383,6 @@
    ],
    "y": "fpv strike",
    "m": "https://t.me/Svidky_Spasa/87",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_35980",
-   "c": "A",
-   "t": "Drone attack on the Voronezhsintezkauchuk plant in Voronezh",
-   "ids": [
-    "g0dced261-ce96-4889-ad79-31ee11f3410f"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/exilenova_plus/35980",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_35981",
-   "c": "A",
-   "t": "Drone attack on the Voronezhsintezkauchuk plant in Voronezh",
-   "ids": [
-    "g2f905f0d-c792-4c43-9e07-413dc718ee2c"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/exilenova_plus/35981",
-   "v": 1
-  },
-  {
-   "k": "tg:exilenova_plus_35982",
-   "c": "A",
-   "t": "Drone attack on the Voronezhsintezkauchuk plant in Voronezh",
-   "ids": [
-    "g10a1fbeb-6cb5-4c1e-9e0c-f9c53848592a"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/exilenova_plus/35982",
    "v": 1
   },
   {
@@ -3668,36 +2407,6 @@
    "y": "evacuation",
    "m": "https://x.com/ZoamSc2/status/2131184699053920553",
    "v": 1
-  },
-  {
-   "k": "tg:The_Wrong_Side_32246",
-   "c": "R",
-   "t": "Russian Geran strike on a pickup near Zaporizhzhia",
-   "ids": [
-    "g6c0d4297-702d-4f94-925d-3ab4e024ebb5"
-   ],
-   "m": "https://t.me/The_Wrong_Side/32246",
-   "v": 1
-  },
-  {
-   "k": "tg:dronebomber_43585",
-   "c": "A",
-   "t": "Drone attack on the Voronezhsintezkauchuk plant in Voronezh",
-   "ids": [
-    "g56656470-117c-4e14-848e-dc7b63cb3994"
-   ],
-   "y": "chemical",
-   "m": "https://t.me/dronebomber/43585"
-  },
-  {
-   "k": "tg:exilenova_plus_35989",
-   "c": "A",
-   "t": "Fire near the airfield in Taganrog after a drone attack",
-   "ids": [
-    "g4c4732dc-a248-4e65-aa4c-8f3e49db816e"
-   ],
-   "y": "airfield",
-   "m": "https://t.me/exilenova_plus/35989"
   },
   {
    "k": "x:2133518462018347239",
@@ -3757,17 +2466,6 @@
    "v": 1
   },
   {
-   "k": "tg:exilenova_plus_36071",
-   "c": "A",
-   "t": "Strike on the Perm gunpowder plant",
-   "ids": [
-    "g707f4e34-c1fe-4220-b0b9-c2009da21bed"
-   ],
-   "y": "defense",
-   "m": "https://t.me/exilenova_plus/36071",
-   "v": 1
-  },
-  {
    "k": "tg:ombr41_3680",
    "c": "E",
    "t": "An occupier strolling through winter Kupiansk as if at home is found by 41st Brigade drone operators",
@@ -3787,17 +2485,6 @@
    ],
    "y": "fpv strike",
    "m": "https://t.me/ombr66/3267",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_64031",
-   "c": "A",
-   "t": "Strike on the Perm gunpowder plant",
-   "ids": [
-    "gcd6028fc-5a6b-45c1-9140-ba157afaee50"
-   ],
-   "y": "defense",
-   "m": "https://t.me/supernova_plus/64031",
    "v": 1
   },
   {
@@ -3826,17 +2513,6 @@
    ],
    "y": "airstrike",
    "m": "https://t.me/SJTF_Odes/15745",
-   "v": 1
-  },
-  {
-   "k": "tg:supernova_plus_64049",
-   "c": "A",
-   "t": "Drone strike on a substation in Ryazan",
-   "ids": [
-    "x2133521385326575874"
-   ],
-   "y": "infra",
-   "m": "https://t.me/supernova_plus/64049",
    "v": 1
   },
   {
