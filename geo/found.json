@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:52:09Z",
+ "updated": "2026-12-19T05:36:41Z",
  "items": [
   {
    "id": "x2133942665825980475",
@@ -9,15 +9,25 @@
    "unit": "425ar-1bat",
    "unit_tr": "425. Alay 1. Tabur",
    "place": "near Zelene Pole",
-   "oblast": "",
+   "oblast": "Donetsk",
    "lat": 47.821071,
    "lon": 36.638407,
    "coords_text": "47.821071,36.638407",
-   "plus": "",
+   "plus": "8GVRRJCQ+C9",
    "geolocator": "richardzai38580",
-   "links": [],
+   "links": [
+    "https://t.me/Skelya_1OSHB/109",
+    "https://x.com/franfran2424/status/2133987754534977864",
+    "https://geoconfirmed.org/ukraine/d9cf6288-13b1-42f0-b04a-aca1d3bb6d45"
+   ],
    "side": "ua",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "desc": "Russian ATV destroyed.",
+   "gc": "d9cf6288-13b1-42f0-b04a-aca1d3bb6d45",
+   "src": [
+    "https://x.com/franfran2424/status/2133987754534977864",
+    "https://t.me/Skelya_1OSHB/109"
+   ]
   },
   {
    "id": "x2133939210478604332",
@@ -31,11 +41,21 @@
    "lat": 50.285486,
    "lon": 36.264923,
    "coords_text": "50.285486, 36.264923",
-   "plus": "",
+   "plus": "9G2R77P7+5X",
    "geolocator": "Bielitzling",
-   "links": [],
+   "links": [
+    "https://t.me/svoboda_army/4066",
+    "https://x.com/Bielitzling/status/2133939213980901869",
+    "https://geoconfirmed.org/ukraine/e57bd5e7-608f-4136-9936-ac082d043328"
+   ],
    "side": "ua",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "desc": "0:34 - \"Svoboda\" Unmanned Systems Battalion drops explosives on a building in Hoptivka, Kharkiv Oblast",
+   "gc": "e57bd5e7-608f-4136-9936-ac082d043328",
+   "src": [
+    "https://x.com/Bielitzling/status/2133939213980901869",
+    "https://t.me/svoboda_army/4066"
+   ]
   },
   {
    "id": "x2133881781720129753",
@@ -16490,424 +16510,6 @@
     "https://x.com/MikiValbuena/status/2113228148913717485",
     "https://t.me/ukrainian_navy/22813",
     "https://bsky.app/profile/eole2002.bsky.social/post/3myeh3yqevk2u"
-   ]
-  },
-  {
-   "id": "gec856cde-1538-4ca9-8f7a-fe7d509f382e",
-   "url": "https://x.com/klinger66/status/2112118265937908080",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "43rd Mechanized Brigade",
-   "unit_tr": "",
-   "place": "Novoosynove",
-   "oblast": "Kharkiv",
-   "lat": 49.639631,
-   "lon": 37.714046,
-   "coords_text": "49.639631, 37.714046",
-   "plus": "8GXVJPQ7+VJ",
-   "geolocator": "klinger66",
-   "links": [
-    "https://t.me/ombr43/4158",
-    "https://x.com/PuenteUribarri/status/2112094433948979606",
-    "https://geoconfirmed.org/ukraine/ec856cde-1538-4ca9-8f7a-fe7d509f382e"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "ec856cde-1538-4ca9-8f7a-fe7d509f382e",
-   "desc": "0:24 - Ukrainian strike",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2112094433948979606",
-    "https://t.me/ombr43/4158"
-   ]
-  },
-  {
-   "id": "gd7d8320e-7c41-4cfc-a88d-988575cde2e2",
-   "url": "https://x.com/meowqai/status/2114674406547202090",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "UAS Battalion \"Flash\"",
-   "unit_tr": "",
-   "place": "Kostyantynivka",
-   "oblast": "Donetsk",
-   "lat": 48.53946,
-   "lon": 37.68035,
-   "coords_text": "48.53946, 37.68035",
-   "plus": "8GWVGMQJ+Q4",
-   "geolocator": "meowqai",
-   "links": [
-    "https://t.me/BBpS_28/1191",
-    "https://x.com/meowqai/status/2115944819918794954",
-    "https://geoconfirmed.org/ukraine/d7d8320e-7c41-4cfc-a88d-988575cde2e2"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "d7d8320e-7c41-4cfc-a88d-988575cde2e2",
-   "desc": "0:08 - Unmanned Systems Battalion \"Flash\" of the 28th Mechanized Brigade hits RU soldiers in Kostyantynivka, Donetska Region, Ukraine.",
-   "src": [
-    "https://x.com/meowqai/status/2115944819918794954",
-    "https://t.me/BBpS_28/1191"
-   ]
-  },
-  {
-   "id": "gd300c2c8-2fb3-4920-bf8a-46bc84e62430",
-   "url": "https://x.com/meowqai/status/2114674406547202090",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "UAS Battalion \"Flash\"",
-   "unit_tr": "",
-   "place": "Kostyantynivka",
-   "oblast": "Donetsk",
-   "lat": 48.53946,
-   "lon": 37.69204,
-   "coords_text": "48.53946, 37.69204",
-   "plus": "8GWVGMQR+QR",
-   "geolocator": "meowqai",
-   "links": [
-    "https://t.me/BBpS_28/1191",
-    "https://x.com/meowqai/status/2115944819918794954",
-    "https://geoconfirmed.org/ukraine/d300c2c8-2fb3-4920-bf8a-46bc84e62430"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "d300c2c8-2fb3-4920-bf8a-46bc84e62430",
-   "desc": "0:27 - Unmanned Systems Battalion \"Flash\" of the 28th Mechanized Brigade hits presumed RU soldiers in Kostyantynivka, Donetska Region, Ukraine.",
-   "src": [
-    "https://x.com/meowqai/status/2115944819918794954",
-    "https://t.me/BBpS_28/1191"
-   ]
-  },
-  {
-   "id": "gc85ee86b-e2d9-41c0-96a0-a251c1a1af04",
-   "url": "https://x.com/klinger66/status/2112418656151822618",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "65th Mechanized Brigade",
-   "unit_tr": "",
-   "place": "Novodanylivka",
-   "oblast": "Zaporizhia",
-   "lat": 47.507021,
-   "lon": 35.832212,
-   "coords_text": "47.507021, 35.832212",
-   "plus": "8GVQGR4J+RV",
-   "geolocator": "klinger66",
-   "links": [
-    "https://t.me/ombr65/864",
-    "https://t.me/bolgarodessaanbu/287",
-    "https://x.com/Danspiun/status/2112539574043828426",
-    "https://www.facebook.com/watch/?v=1086382464108770",
-    "https://x.com/klinger66/status/2111946137456578715",
-    "https://geoconfirmed.org/ukraine/c85ee86b-e2d9-41c0-96a0-a251c1a1af04"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "c85ee86b-e2d9-41c0-96a0-a251c1a1af04",
-   "desc": "Vid1 0:30-0:34 / Vid2 0:11 - UAZ 452 destroyed by FPV strike",
-   "src": [
-    "https://www.facebook.com/watch/?v=1086382464108770",
-    "https://t.me/ombr65/864",
-    "https://x.com/klinger66/status/2112418656151822618",
-    "https://t.me/bolgarodessaanbu/287",
-    "https://x.com/klinger66/status/2111946137456578715"
-   ]
-  },
-  {
-   "id": "gc3be63e6-5206-4d1f-be6a-b9f8e2dd5494",
-   "url": "https://x.com/klinger66/status/2112112861220642901",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "43rd Mechanized Brigade",
-   "unit_tr": "",
-   "place": "Kurylivka",
-   "oblast": "Kharkiv",
-   "lat": 49.642646,
-   "lon": 37.720311,
-   "coords_text": "49.642646, 37.720311",
-   "plus": "8GXVJPVC+34",
-   "geolocator": "klinger66",
-   "links": [
-    "https://t.me/ombr43/4158",
-    "https://x.com/PuenteUribarri/status/2112094433948979606",
-    "https://geoconfirmed.org/ukraine/c3be63e6-5206-4d1f-be6a-b9f8e2dd5494"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "c3be63e6-5206-4d1f-be6a-b9f8e2dd5494",
-   "desc": "0:59 - Ukrainian strike",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2112094433948979606",
-    "https://t.me/ombr43/4158"
-   ]
-  },
-  {
-   "id": "ga7d61e7c-23d4-49be-be85-6d53bfb0d4e1",
-   "url": "https://x.com/klinger66/status/2112112861220642901",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "43rd Mechanized Brigade",
-   "unit_tr": "",
-   "place": "Kurylivka",
-   "oblast": "Kharkiv",
-   "lat": 49.642717,
-   "lon": 37.727382,
-   "coords_text": "49.642717, 37.727382",
-   "plus": "8GXVJPVG+3X",
-   "geolocator": "klinger66",
-   "links": [
-    "https://t.me/ombr43/4158",
-    "https://x.com/PuenteUribarri/status/2112094433948979606",
-    "https://geoconfirmed.org/ukraine/a7d61e7c-23d4-49be-be85-6d53bfb0d4e1"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "a7d61e7c-23d4-49be-be85-6d53bfb0d4e1",
-   "desc": "0:51 - Ukrainian strike",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2112094433948979606",
-    "https://t.me/ombr43/4158"
-   ]
-  },
-  {
-   "id": "g937c1b89-52a7-4a70-a664-871a53f509b5",
-   "url": "https://x.com/aroslav24470/status/2112081879155224841",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "20th Operational Brigade \"LYUBART\"",
-   "unit_tr": "",
-   "place": "Rodyns'ke",
-   "oblast": "Donetsk",
-   "lat": 48.368488,
-   "lon": 37.201415,
-   "coords_text": "48.368488, 37.201415",
-   "plus": "8GWV9692+9H",
-   "geolocator": "aroslav24470",
-   "links": [
-    "https://t.me/Lubart_Brigade/1657",
-    "https://x.com/aroslav24470/status/2112082415355351050",
-    "https://geoconfirmed.org/ukraine/937c1b89-52a7-4a70-a664-871a53f509b5"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "937c1b89-52a7-4a70-a664-871a53f509b5",
-   "desc": "1:10 - Russian solder hit by FPV",
-   "src": [
-    "https://x.com/aroslav24470/status/2112082415355351050",
-    "https://t.me/Lubart_Brigade/1657"
-   ]
-  },
-  {
-   "id": "g9180e7c9-574a-406c-879f-60d10b3c18fc",
-   "url": "https://x.com/klinger66/status/2112112861220642901",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "43rd Mechanized Brigade",
-   "unit_tr": "",
-   "place": "Kurylivka",
-   "oblast": "Kharkiv",
-   "lat": 49.642976,
-   "lon": 37.71693,
-   "coords_text": "49.642976, 37.71693",
-   "plus": "8GXVJPV8+5Q",
-   "geolocator": "klinger66",
-   "links": [
-    "https://t.me/ombr43/4158",
-    "https://x.com/PuenteUribarri/status/2112094433948979606",
-    "https://geoconfirmed.org/ukraine/9180e7c9-574a-406c-879f-60d10b3c18fc"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "9180e7c9-574a-406c-879f-60d10b3c18fc",
-   "desc": "1:03 - Ukrainian strike",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2112094433948979606",
-    "https://t.me/ombr43/4158"
-   ]
-  },
-  {
-   "id": "g8574ffe8-46c6-4ea1-9c57-68b5dd233a1f",
-   "url": "https://x.com/blinzka/status/2112308752598831587",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "3rd Special Operations Forces Regiment",
-   "unit_tr": "",
-   "place": "Prymors'k",
-   "oblast": "Zaporizhia",
-   "lat": 46.73666,
-   "lon": 36.33564,
-   "coords_text": "46.73666, 36.33564",
-   "plus": "8GRRP8PP+M7",
-   "geolocator": "blinzka",
-   "links": [
-    "https://bsky.app/profile/blinzka.bsky.social/post/3myb5vqfyls2x",
-    "https://bsky.app/profile/specialkhersoncat.bsky.social/post/3myamlsgv3k2e",
-    "https://x.com/bayraktar_1love/status/2112230737902436635",
-    "https://x.com/3sofua/status/2112151789780811785",
-    "https://www.facebook.com/reel/1154528206919405",
-    "https://www.instagram.com/reel/DeqUpPOjdUD/",
-    "https://www.youtube.com/watch?v=RDbqMVsWSIo",
-    "https://geoconfirmed.org/ukraine/8574ffe8-46c6-4ea1-9c57-68b5dd233a1f"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "8574ffe8-46c6-4ea1-9c57-68b5dd233a1f",
-   "desc": "0:47-0:48 - A Russian truck is targeted with a drone by the 3rd special forces regiment of Ukraine.",
-   "src": [
-    "https://bsky.app/profile/specialkhersoncat.bsky.social/post/3myamlsgv3k2e",
-    "https://x.com/bayraktar_1love/status/2112230737902436635",
-    "https://x.com/3sofua/status/2112151789780811785",
-    "https://www.facebook.com/reel/1154528206919405",
-    "https://www.instagram.com/reel/DeqUpPOjdUD/"
-   ]
-  },
-  {
-   "id": "g6b32d23d-cbe9-4852-a26b-d9419caa3243",
-   "url": "https://x.com/meowqai/status/2114674406547202090",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "UAS Battalion \"Flash\"",
-   "unit_tr": "",
-   "place": "Kostyantynivka",
-   "oblast": "Donetsk",
-   "lat": 48.53645,
-   "lon": 37.68573,
-   "coords_text": "48.53645, 37.68573",
-   "plus": "8GWVGMQJ+Q4",
-   "geolocator": "meowqai",
-   "links": [
-    "https://t.me/BBpS_28/1191",
-    "https://x.com/meowqai/status/2115944819918794954",
-    "https://geoconfirmed.org/ukraine/6b32d23d-cbe9-4852-a26b-d9419caa3243"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "6b32d23d-cbe9-4852-a26b-d9419caa3243",
-   "desc": "0:18 - Unmanned Systems Battalion \"Flash\" of the 28th Mechanized Brigade hits presumed RU soldier in Kostyantynivka, Donetska Region, Ukraine.",
-   "src": [
-    "https://x.com/meowqai/status/2115944819918794954",
-    "https://t.me/BBpS_28/1191"
-   ]
-  },
-  {
-   "id": "g59594737-bdac-4c25-9575-2c96c62cad01",
-   "url": "https://x.com/richardzai38580/status/2112230882375614885",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "65th Mechanized Brigade",
-   "unit_tr": "",
-   "place": "Novodanylivka",
-   "oblast": "Zaporizhia",
-   "lat": 47.519429,
-   "lon": 35.824445,
-   "coords_text": "47.519429, 35.824445",
-   "plus": "8GVQGR9F+QQ",
-   "geolocator": "richardzai38580",
-   "links": [
-    "https://t.me/ombr65/864",
-    "https://www.facebook.com/watch/?v=1086382464108770",
-    "https://geoconfirmed.org/ukraine/59594737-bdac-4c25-9575-2c96c62cad01"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "59594737-bdac-4c25-9575-2c96c62cad01",
-   "desc": "0:09-0:26 - Ukrainian strikes (area grid)",
-   "src": [
-    "https://www.facebook.com/watch/?v=1086382464108770",
-    "https://t.me/ombr65/864"
-   ]
-  },
-  {
-   "id": "g5643c9b4-af16-49c2-b415-193c9dfaa464",
-   "url": "https://x.com/GeoConfirmed/status/2112497574049357843",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "20th Operational Brigade \"LYUBART\"",
-   "unit_tr": "",
-   "place": "Rodyns'ke",
-   "oblast": "Donetsk",
-   "lat": 48.368858,
-   "lon": 37.201016,
-   "coords_text": "48.368858, 37.201016",
-   "plus": "8GWV9692+GC",
-   "geolocator": "GeoConfirmed",
-   "links": [
-    "https://t.me/Lubart_Brigade/1657",
-    "https://x.com/Vlad_23456/status/2112234321452867629",
-    "https://x.com/aroslav24470/status/2112081879155224841",
-    "https://x.com/aroslav24470/status/2112082415355351050",
-    "https://x.com/Vlad_23456/status/2112234845698998641",
-    "https://geoconfirmed.org/ukraine/5643c9b4-af16-49c2-b415-193c9dfaa464"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "5643c9b4-af16-49c2-b415-193c9dfaa464",
-   "desc": "2:20-end - Several (30+) Russian soldiers were killed over several months along a path leading out of Rodynske to a railway underpass. (Beginning of the sequence at 2:20, camera moves south)",
-   "src": [
-    "https://x.com/aroslav24470/status/2112082415355351050",
-    "https://t.me/Lubart_Brigade/1657",
-    "https://x.com/Vlad_23456/status/2112234845698998641"
-   ]
-  },
-  {
-   "id": "g3d9f92f0-d90d-478d-baec-33523eca170e",
-   "url": "https://x.com/Bielitzling/status/2112157141469458455",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "15th Mountain Assault Battalion",
-   "unit_tr": "",
-   "place": "Stepnohirs'k",
-   "oblast": "Zaporizhia",
-   "lat": 47.595865,
-   "lon": 35.405602,
-   "coords_text": "47.595865, 35.405602",
-   "plus": "8GVQHCW4+86",
-   "geolocator": "Bielitzling",
-   "links": [
-    "https://x.com/Bielitzling/status/2112157146104135722",
-    "https://www.instagram.com/reels/DerHpvyMSat/",
-    "https://geoconfirmed.org/ukraine/3d9f92f0-d90d-478d-baec-33523eca170e"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "3d9f92f0-d90d-478d-baec-33523eca170e",
-   "desc": "UAS Platoon \"Eros Pista\" drops explosive on a Russian soldier hiding under a bridge leading to a deadly outcome near Stepnohirsk, Zaporizhzhia Oblast",
-   "src": [
-    "https://x.com/Bielitzling/status/2112157146104135722",
-    "https://www.instagram.com/reels/DerHpvyMSat/"
-   ]
-  },
-  {
-   "id": "g332feeb6-8340-4cac-91d6-7d2750e406df",
-   "url": "https://x.com/blinzka/status/2112307868321878031",
-   "date": "2026-10-19",
-   "time": "",
-   "unit": "3rd Special Operations Forces Regiment",
-   "unit_tr": "",
-   "place": "Volodymyrivka",
-   "oblast": "Zaporizhia",
-   "lat": 46.71909,
-   "lon": 35.85084,
-   "coords_text": "46.71909, 35.85084",
-   "plus": "8GRQPV92+J8",
-   "geolocator": "blinzka",
-   "links": [
-    "https://bsky.app/profile/blinzka.bsky.social/post/3myb5ph2ddc2x",
-    "https://bsky.app/profile/specialkhersoncat.bsky.social/post/3myamlsgv3k2e",
-    "https://x.com/bayraktar_1love/status/2112230737902436635",
-    "https://x.com/3sofua/status/2112151789780811785",
-    "https://www.facebook.com/reel/1154528206919405",
-    "https://www.instagram.com/reel/DeqUpPOjdUD/",
-    "https://www.youtube.com/watch?v=RDbqMVsWSIo",
-    "https://geoconfirmed.org/ukraine/332feeb6-8340-4cac-91d6-7d2750e406df"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "332feeb6-8340-4cac-91d6-7d2750e406df",
-   "desc": "0:45 - A Russian truck is hit with a drone by the 3rd special forces regiment of Ukraine.",
-   "src": [
-    "https://bsky.app/profile/specialkhersoncat.bsky.social/post/3myamlsgv3k2e",
-    "https://x.com/bayraktar_1love/status/2112230737902436635",
-    "https://x.com/3sofua/status/2112151789780811785",
-    "https://www.facebook.com/reel/1154528206919405",
-    "https://www.instagram.com/reel/DeqUpPOjdUD/"
    ]
   }
  ]
