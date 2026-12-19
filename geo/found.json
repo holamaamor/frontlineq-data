@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-19T05:36:41Z",
+ "updated": "2026-12-19T17:38:01Z",
  "items": [
+  {
+   "id": "ga7c65226-52d4-4506-9aba-acee6dad5228",
+   "url": "https://x.com/klinger66/status/2134190937760727143",
+   "date": "2026-12-19",
+   "time": "",
+   "unit": "411th Regiment of Unmanned Systems",
+   "unit_tr": "",
+   "place": "Dubove",
+   "oblast": "Zaporizhia",
+   "lat": 47.304043,
+   "lon": 36.654181,
+   "coords_text": "47.304043, 36.654181",
+   "plus": "8GVR8M33+JM",
+   "geolocator": "klinger66",
+   "links": [
+    "https://x.com/411wings/status/2134181947349848461",
+    "https://www.instagram.com/p/DhHvdk1Okzp/",
+    "https://geoconfirmed.org/ukraine/a7c65226-52d4-4506-9aba-acee6dad5228"
+   ],
+   "side": "ua",
+   "added": "2026-12-19",
+   "gc": "a7c65226-52d4-4506-9aba-acee6dad5228",
+   "desc": "0:00-0:03 - FPV strike on a pair of Russian light vehicles.",
+   "src": [
+    "https://x.com/411wings/status/2134181947349848461",
+    "https://www.instagram.com/p/DhHvdk1Okzp/"
+   ]
+  },
   {
    "id": "x2133942665825980475",
    "url": "https://x.com/richardzai38580/status/2133942665825980475",
@@ -261,6 +289,34 @@
    ]
   },
   {
+   "id": "gaa7af84c-b4b2-472f-9e74-afa899dc6589",
+   "url": "https://x.com/moklasen/status/2134067063970832882",
+   "date": "2026-12-18",
+   "time": "",
+   "unit": "Drone Company \"Wild Division\"",
+   "unit_tr": "",
+   "place": "Yablukove",
+   "oblast": "Zaporizhia",
+   "lat": 47.73613,
+   "lon": 36.34943,
+   "coords_text": "47.73613, 36.34943",
+   "plus": "8GVRP8PX+FQ",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/wilddivision82/360",
+    "https://x.com/moklasen/status/2134067198566232298",
+    "https://geoconfirmed.org/ukraine/aa7af84c-b4b2-472f-9e74-afa899dc6589"
+   ],
+   "side": "ua",
+   "added": "2026-12-19",
+   "gc": "aa7af84c-b4b2-472f-9e74-afa899dc6589",
+   "desc": "0:33-end - Several FPV strikes On Russian soldiers. (area)",
+   "src": [
+    "https://x.com/moklasen/status/2134067198566232298",
+    "https://t.me/wilddivision82/360"
+   ]
+  },
+  {
    "id": "g6b358e2c-0d56-482a-9e45-d0191328f0fc",
    "url": "https://x.com/klinger66/status/2133864790384595145",
    "date": "2026-12-18",
@@ -286,6 +342,38 @@
    "src": [
     "https://x.com/1unit_army/status/2133855170530300038",
     "https://www.facebook.com/watch/?v=1170466472017640"
+   ]
+  },
+  {
+   "id": "g49adfc12-9276-4a80-87c6-dc71b66d6e9c",
+   "url": "https://x.com/Vlad_23456/status/2134026904059699295",
+   "date": "2026-12-18",
+   "time": "",
+   "unit": "237th Separate Unmanned Systems Battalion \"Apachi\" / \"Апачі\", 422nd Regiment of Unmanned Systems \"Luftwaffe\"",
+   "unit_tr": "",
+   "place": "Verkhnii Tokmak Pershyi",
+   "oblast": "Zaporizhia",
+   "lat": 47.213152,
+   "lon": 36.322111,
+   "coords_text": "47.213152, 36.322111",
+   "plus": "8GVR687C+7R",
+   "geolocator": "Vlad_23456",
+   "links": [
+    "https://t.me/apachi_fpv/1020",
+    "https://t.me/dosye_shpiona/834",
+    "https://t.me/luftwaffe422/1351",
+    "https://x.com/Vlad_23456/status/2134027302769992031",
+    "https://geoconfirmed.org/ukraine/49adfc12-9276-4a80-87c6-dc71b66d6e9c"
+   ],
+   "side": "ua",
+   "added": "2026-12-19",
+   "gc": "49adfc12-9276-4a80-87c6-dc71b66d6e9c",
+   "desc": "The 237th Separate Battalion of Unmanned Systems “Apachi” struck a freight diesel locomotive near Verkhnii Tokmak Pershyi (Zaporizhzhia region).",
+   "src": [
+    "https://x.com/Vlad_23456/status/2134027302769992031",
+    "https://t.me/apachi_fpv/1020",
+    "https://t.me/dosye_shpiona/834",
+    "https://t.me/luftwaffe422/1351"
    ]
   },
   {
