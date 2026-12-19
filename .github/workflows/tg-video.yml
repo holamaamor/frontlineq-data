@@ -51,7 +51,7 @@ jobs:
       - name: Install
         if: steps.check.outputs.todo != '0'
         run: |
-          pip install telethon==1.46.0 cryptg || pip install telethon==1.46.0
+          pip install pillow telethon==1.46.0 cryptg || pip install pillow telethon==1.46.0
           command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - name: Download and re-encode
         if: steps.check.outputs.todo != '0'

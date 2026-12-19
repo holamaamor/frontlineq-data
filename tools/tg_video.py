@@ -105,6 +105,18 @@ def frame_poster(video, out):
     return True
 
 
+def hires(video, cover):
+    """HIRESCOVER-v1: Telegram's small thumbnail (<= 320 px) -> the same frame of the video at full size."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from hires_cover import better_cover
+        ok, info = better_cover(video, cover)
+        if ok:
+            log('  cover %s: %s' % (os.path.basename(cover), info))
+    except Exception as e:
+        log('  WARNING: cover not enlarged: %s' % e)
+
+
 def poster_path(video):
     return video[:-4] + '-t.jpg'
 
@@ -232,6 +244,7 @@ async def main():
             try:
                 if await telegram_cover(client, m, poster_path(v), tmp):
                     n_cov += 1
+                    hires(v, poster_path(v))
             except errors.FloodWaitError as e:
                 log('Telegram asks to wait %d s - covers continue in the next run' % e.seconds)
                 break

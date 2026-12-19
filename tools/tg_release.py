@@ -25,7 +25,7 @@ import asyncio, hashlib, json, os, re, subprocess, sys, tempfile, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import requests
 from bs4 import BeautifulSoup
-from tg_thumbnail import get, post_parts, asset_url
+from tg_thumbnail import get, post_parts, asset_url, RAW
 
 REPO = os.environ.get('GITHUB_REPOSITORY', 'holamaamor/frontlineq-data')
 API = 'https://api.github.com/repos/' + REPO
@@ -262,6 +262,62 @@ def encode(src, dst, width, crf):
     return os.path.getsize(dst)
 
 
+def upgrade_cover(ch, mid, slot, video):
+    """HIRESCOVER-v1: the post's archived cover (media/tg/link-<ch>-<post>-cover-<slot>.jpg, Telegram's small thumbnail)
+    is replaced by the same frame of the video at full size, through the contents API (the job has no media checkout)."""
+    try:
+        import base64
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from hires_cover import better_cover
+        path = 'media/tg/link-%s-%s-cover-%d.jpg' % (str(ch).lower(), mid, slot)
+        r = gh('GET', API + '/contents/' + path + '?ref=main')
+        if r.status_code != 200:
+            return
+        meta = r.json()
+        with tempfile.TemporaryDirectory() as tmp:
+            cov = os.path.join(tmp, 'cover.jpg')
+            open(cov, 'wb').write(base64.b64decode(meta.get('content') or ''))
+            ok, info = better_cover(video, cov)
+            if not ok:
+                return
+            body = {'message': 'Larger cover for t.me/%s/%s (HIRESCOVER-v1)' % (ch, mid), 'branch': 'main', 'sha': meta['sha'],
+                    'content': base64.b64encode(open(cov, 'rb').read()).decode()}
+            r2 = gh('PUT', API + '/contents/' + path, json=body)
+            log('  cover %s: %s%s' % (path, info, '' if r2.status_code in (200, 201) else ' (not saved: HTTP %s)' % r2.status_code))
+    except Exception as ex:
+        log('  WARNING: cover not enlarged: %s' % ex)
+
+
+COVERS_DONE = 'state/hires_done.json'
+
+
+def later_cover(tag, name, item, covers):
+    """HIRESCOVER-v1: the editor archives a cover AFTER asking for the video, so it is often missing when the video is
+    copied. Each sweep looks once more at covers of videos already in the release (state/hires_done.json: done)."""
+    ch, mid, slot = item
+    path = 'media/tg/link-%s-%s-cover-%d.jpg' % (str(ch).lower(), mid, slot)
+    if path in covers or covers.get('_n', 0) >= 25:      # at most 25 per run
+        return
+    r = requests.get(RAW + path, timeout=30)
+    if r.status_code == 404:
+        return                                         # not archived yet: next sweep
+    covers['_n'] = covers.get('_n', 0) + 1
+    try:
+        from PIL import Image
+        import io
+        if r.ok and max(Image.open(io.BytesIO(r.content)).size) > 480:
+            covers[path] = 1; return
+        with tempfile.TemporaryDirectory() as tmp:
+            v = os.path.join(tmp, 'v.mp4')
+            subprocess.run(['curl', '-sL', '--max-time', '120', '-r', '0-12000000', '-o', v,
+                            'https://github.com/%s/releases/download/%s/%s' % (REPO, tag, name)])
+            if os.path.exists(v) and os.path.getsize(v) > 10000:
+                upgrade_cover(ch, mid, slot, v)
+        covers[path] = 1
+    except Exception as ex:
+        log('  WARNING: cover check failed for %s: %s' % (path, ex))
+
+
 def upload(rel, name, path):
     r = None
     for attempt in range(3):
@@ -301,10 +357,17 @@ async def main_async():
     if not todo:
         log('nothing to do'); return 0
     done = failed = 0
+    try:
+        covers = json.load(open(COVERS_DONE)) if os.path.exists(COVERS_DONE) else {}
+    except Exception:
+        covers = {}
+    covers['_n'] = 0
     for (tag, name), item in sorted(todo.items()):
         try:
             rel = None if dry else release(tag, create=True)
             if rel and name in rel['assets']:
+                if item[0] != 'x' or len(item) != 3:
+                    later_cover(tag, name, item, covers)
                 continue
             with tempfile.TemporaryDirectory() as tmp:
                 src, dst = os.path.join(tmp, 'in'), os.path.join(tmp, name)
@@ -331,12 +394,18 @@ async def main_async():
                     log('  dry run: %.1f MB kept in /tmp/tg_release_out' % (size / 1048576))
                 else:
                     log('  %s (%.1f MB)' % (upload(rel, name, dst), size / 1048576))
+                    if item[0] != 'x' or len(item) != 3:
+                        upgrade_cover(item[0], item[1], item[2], dst)
             done += 1
         except Exception as ex:
             failed += 1
             log('  FAILED: %s' % str(ex)[:300])
     await mt.close()
     log('done: %d copied, %d failed, %d already there' % (done, failed, len(todo) - done - failed))
+    if not dry and covers.get('_n'):
+        covers.pop('_n', None)
+        os.makedirs(os.path.dirname(COVERS_DONE), exist_ok=True)
+        json.dump(covers, open(COVERS_DONE, 'w'), indent=0, sort_keys=True)
     return 0
 
 
