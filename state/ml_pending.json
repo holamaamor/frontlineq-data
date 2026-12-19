@@ -7,7 +7,8 @@
   "created": "2026-10-31",
   "firstSeen": "2026-11-23",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 90225,
@@ -17,7 +18,8 @@
   "created": "2026-10-29",
   "firstSeen": "2026-11-23",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89998,
@@ -27,7 +29,8 @@
   "created": "2026-10-11",
   "firstSeen": "2026-11-23",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89891,
@@ -37,7 +40,8 @@
   "created": "2026-10-05",
   "firstSeen": "2026-11-23",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89889,
@@ -47,7 +51,8 @@
   "created": "2026-10-05",
   "firstSeen": "2026-11-23",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89887,
@@ -57,7 +62,8 @@
   "created": "2026-10-05",
   "firstSeen": "2026-11-23",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89885,
@@ -67,7 +73,8 @@
   "created": "2026-10-05",
   "firstSeen": "2026-11-23",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89724,
@@ -77,7 +84,8 @@
   "created": "2026-09-27",
   "firstSeen": "2026-11-23",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89650,
@@ -87,7 +95,8 @@
   "created": "2026-09-25",
   "firstSeen": "2026-11-23",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89564,
@@ -97,7 +106,8 @@
   "created": "2026-09-20",
   "firstSeen": "2026-11-23",
   "mapMatch": [],
-  "status": "pending"
+  "status": "skipped",
+  "note": "non-combat unit, left out of the site (2026-12-19 scan)"
  },
  {
   "id": 89562,
@@ -107,7 +117,8 @@
   "created": "2026-09-20",
   "firstSeen": "2026-11-23",
   "mapMatch": [],
-  "status": "pending"
+  "status": "skipped",
+  "note": "non-combat unit, left out of the site (2026-12-19 scan)"
  },
  {
   "id": 89560,
@@ -117,7 +128,8 @@
   "created": "2026-09-20",
   "firstSeen": "2026-11-23",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89489,
@@ -127,7 +139,8 @@
   "created": "2026-09-07",
   "firstSeen": "2026-12-13",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89478,
@@ -137,7 +150,8 @@
   "created": "2026-09-07",
   "firstSeen": "2026-12-13",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89467,
@@ -147,7 +161,8 @@
   "created": "2026-09-07",
   "firstSeen": "2026-12-13",
   "mapMatch": [],
-  "status": "pending"
+  "status": "skipped",
+  "note": "non-combat unit, left out of the site (2026-12-19 scan)"
  },
  {
   "id": 89458,
@@ -157,7 +172,8 @@
   "created": "2026-09-07",
   "firstSeen": "2026-12-13",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89447,
@@ -167,7 +183,8 @@
   "created": "2026-09-07",
   "firstSeen": "2026-12-13",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89441,
@@ -177,7 +194,8 @@
   "created": "2026-09-07",
   "firstSeen": "2026-12-13",
   "mapMatch": [],
-  "status": "pending"
+  "status": "skipped",
+  "note": "non-combat unit, left out of the site (2026-12-19 scan)"
  },
  {
   "id": 89412,
@@ -187,7 +205,8 @@
   "created": "2026-09-05",
   "firstSeen": "2026-12-13",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89372,
@@ -197,7 +216,8 @@
   "created": "2026-09-03",
   "firstSeen": "2026-12-13",
   "mapMatch": [],
-  "status": "pending"
+  "status": "skipped",
+  "note": "non-combat unit, left out of the site (2026-12-19 scan)"
  },
  {
   "id": 89243,
@@ -207,7 +227,8 @@
   "created": "2026-08-28",
   "firstSeen": "2026-12-13",
   "mapMatch": [],
-  "status": "pending"
+  "status": "integrated",
+  "integrated": "2026-12-19"
  },
  {
   "id": 89240,
@@ -217,7 +238,8 @@
   "created": "2026-08-28",
   "firstSeen": "2026-12-13",
   "mapMatch": [],
-  "status": "pending"
+  "status": "skipped",
+  "note": "non-combat unit, left out of the site (2026-12-19 scan)"
  },
  {
   "id": 89237,
@@ -227,6 +249,7 @@
   "created": "2026-08-28",
   "firstSeen": "2026-12-13",
   "mapMatch": [],
-  "status": "pending"
+  "status": "skipped",
+  "note": "non-combat unit, left out of the site (2026-12-19 scan)"
  }
 ]
