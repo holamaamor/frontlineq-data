@@ -101,7 +101,11 @@ def work_list(raw):
 
 def x_video(sid, slot, dst):
     """XVIDEO-v1: the slot-th video of an X post (largest MP4 variant listed by fxtwitter)."""
-    r = requests.get('https://api.fxtwitter.com/status/' + sid, timeout=40, headers={'User-Agent': 'frontlines-media/1.0'})
+    for n in range(3):  # fxtwitter sometimes answers 404 for a readable post; try again
+        r = requests.get('https://api.fxtwitter.com/status/' + sid, timeout=40, headers={'User-Agent': 'frontlines-media/1.0'})
+        if r.ok:
+            break
+        time.sleep(10 * (n + 1))
     if not r.ok:
         raise ValueError('X post not readable (HTTP %s)' % r.status_code)
     vids = (((r.json() or {}).get('tweet') or {}).get('media') or {}).get('videos') or []
@@ -225,7 +229,7 @@ class MT:
         from telethon import errors
         try:
             ent = await c.get_entity(ch)
-            ids = list(range(int(mid), int(mid) + 10))
+            ids = list(range(max(1, int(mid) - 9), int(mid) + 10))  # album items can sit before the linked post
             msgs = [m for m in await c.get_messages(ent, ids=ids) if m]
         except errors.FloodWaitError as e:
             self.dead = 'Telegram asks to wait %d s' % e.seconds
