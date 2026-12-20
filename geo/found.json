@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:40:36Z",
+ "updated": "2026-12-20T21:37:15Z",
  "items": [
   {
    "id": "ge47117b8-8289-41fb-9c33-db56a8e01942",
@@ -111,6 +111,36 @@
    "src": [
     "https://x.com/Vlad_23456/status/2134338313247133878",
     "https://t.me/ab3army/7753"
+   ]
+  },
+  {
+   "id": "g2b8e10ca-319b-4e77-a093-912ad2ed8e2d",
+   "url": "https://x.com/GeoRaccoon/status/2134748555906613625",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "",
+   "oblast": "",
+   "lat": 45.309361,
+   "lon": 36.505,
+   "coords_text": "45.309361, 36.505",
+   "plus": "8GQR8G53+PX",
+   "geolocator": "GeoRaccoon",
+   "links": [
+    "https://x.com/Osinttechnical/status/2134578175275368531",
+    "https://x.com/iraterekh/status/2134604968116011456",
+    "https://x.com/FirePointUA/status/2134623089698955452",
+    "https://geoconfirmed.org/ukraine/2b8e10ca-319b-4e77-a093-912ad2ed8e2d"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "2b8e10ca-319b-4e77-a093-912ad2ed8e2d",
+   "desc": "Targeted location - FP-5 \"Flamingo\" attacking the northern pillar of the Crimean (Kerch) Bridge.",
+   "src": [
+    "https://x.com/Osinttechnical/status/2134578175275368531",
+    "https://x.com/iraterekh/status/2134604968116011456",
+    "https://x.com/FirePointUA/status/2134623089698955452"
    ]
   },
   {
@@ -12622,148 +12652,6 @@
    "desc": "A Ukrainian airstrike hit a damaged building reportedly occupied by Russian forces in Bilytske, Donetska Region. The airstrike was reportedly carried out by a MiG-29 with a GBU-62 ordnance.",
    "src": [
     "https://x.com/PuenteUribarri/status/2113321973748994471"
-   ]
-  },
-  {
-   "id": "g7e538e7e-9afd-4638-aa4f-79c7f0740610",
-   "url": "https://x.com/neonhandrail/status/2112964597535969683",
-   "date": "2026-10-21",
-   "time": "",
-   "unit": "413th Unmanned Systems Regiment \"RAID\" \"РЕЙД\"",
-   "unit_tr": "",
-   "place": "Kostyantynivka",
-   "oblast": "Zaporizhia",
-   "lat": 46.823778,
-   "lon": 35.472906,
-   "coords_text": "46.823778, 35.472906",
-   "plus": "8GRQRFFF+G5",
-   "geolocator": "neonhandrail",
-   "links": [
-    "https://x.com/Raid_413/status/2112936957533905143",
-    "https://geoconfirmed.org/ukraine/7e538e7e-9afd-4638-aa4f-79c7f0740610"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "7e538e7e-9afd-4638-aa4f-79c7f0740610",
-   "desc": "0:11-0:14 - Ukrainian drone from the 413th Unmanned Systems Regiment \"RAID\" targeted a truck",
-   "src": [
-    "https://x.com/Raid_413/status/2112936957533905143"
-   ]
-  },
-  {
-   "id": "g71dff7ea-e1c3-467e-bf84-1810b837dbd8",
-   "url": "https://x.com/GeoConfirmed/status/2113245265037545626",
-   "date": "2026-10-21",
-   "time": "",
-   "unit": "Security Service of Ukraine (SBU/SSU)",
-   "unit_tr": "",
-   "place": "Kyiv, Kyiv city",
-   "oblast": "",
-   "lat": 50.436661,
-   "lon": 30.488109,
-   "coords_text": "50.436661, 30.488109",
-   "plus": "9G2GCFPQ+M6",
-   "geolocator": "GeoConfirmed",
-   "links": [
-    "https://x.com/Magyargeo56/status/2112925892557078551",
-    "https://x.com/ServiceSsu/status/2112840995305910593",
-    "https://ssu.gov.ua/novyny/sbu-zatrymala-ahenta-rf-yakyi-koryhuvav-obstrily-voroha-u-dvokh-oblastiakh-ukrainy-i-hotuvav-terakt-u-kyievi-video",
-    "https://geoconfirmed.org/ukraine/71dff7ea-e1c3-467e-bf84-1810b837dbd8"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "71dff7ea-e1c3-467e-bf84-1810b837dbd8",
-   "desc": "0:12 - Rough location - The SBU arrested a man suspected of providing targeting assistance for Russian strikes against Odesa and Dnipro, and he was also planning an attack in Kyiv, arrest made in in the Solom'yans'kyi District of Kyiv.",
-   "src": [
-    "https://x.com/ServiceSsu/status/2112840995305910593",
-    "https://ssu.gov.ua/novyny/sbu-zatrymala-ahenta-rf-yakyi-koryhuvav-obstrily-voroha-u-dvokh-oblastiakh-ukrainy-i-hotuvav-terakt-u-kyievi-video"
-   ]
-  },
-  {
-   "id": "g5c25d06d-1fcf-41b8-ac8a-94edb67d6f97",
-   "url": "https://x.com/GeoConfirmed/status/2113246690215854296",
-   "date": "2026-10-21",
-   "time": "",
-   "unit": "2nd Corps \"Khartia\", 151st Mechanized Brigade",
-   "unit_tr": "",
-   "place": "Dvorichna",
-   "oblast": "Kharkiv",
-   "lat": 49.85897,
-   "lon": 37.661415,
-   "coords_text": "49.85897, 37.661415",
-   "plus": "8GXVVM56+HH",
-   "geolocator": "GeoConfirmed",
-   "links": [
-    "https://t.me/khartiia/4842",
-    "https://x.com/MikiValbuena/status/2112923239471329669",
-    "https://x.com/dmitrij46839/status/2113146608158171405",
-    "https://x.com/PuenteUribarri/status/2112915262215533030",
-    "https://geoconfirmed.org/ukraine/5c25d06d-1fcf-41b8-ac8a-94edb67d6f97"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "5c25d06d-1fcf-41b8-ac8a-94edb67d6f97",
-   "desc": "0:00-0:24 - Russian motorcyclists targeted by a presumed FPV drone of the Ukrainian 151st Mechanized Brigade",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2112915262215533030",
-    "https://t.me/khartiia/4842"
-   ]
-  },
-  {
-   "id": "g17e158df-0fe3-4086-a172-ee68615ea26e",
-   "url": "https://x.com/MikiValbuena/status/2112505755660333397",
-   "date": "2026-10-21",
-   "time": "",
-   "unit": "Battalion \"Signum\"",
-   "unit_tr": "",
-   "place": "Berdiansk",
-   "oblast": "Zaporizhia",
-   "lat": 46.750846,
-   "lon": 36.781657,
-   "coords_text": "46.750846, 36.781657",
-   "plus": "8GRRQQ2J+8M",
-   "geolocator": "MikiValbuena",
-   "links": [
-    "https://t.me/umftteam/1148",
-    "https://x.com/PuenteUribarri/status/2112473474086171080",
-    "https://geoconfirmed.org/ukraine/17e158df-0fe3-4086-a172-ee68615ea26e"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "17e158df-0fe3-4086-a172-ee68615ea26e",
-   "desc": "0:00-0:19 - Drone strike on a boat",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2112473474086171080",
-    "https://t.me/umftteam/1148"
-   ]
-  },
-  {
-   "id": "g1267f9dd-f389-4ec9-8701-c93577b1e0b0",
-   "url": "https://x.com/GeoConfirmed/status/2113252174205497589",
-   "date": "2026-10-21",
-   "time": "",
-   "unit": "",
-   "unit_tr": "",
-   "place": "Timofeevka (Russia)",
-   "oblast": "Kaliningrad",
-   "lat": 54.657372,
-   "lon": 21.892981,
-   "coords_text": "54.657372, 21.892981",
-   "plus": "9G63MV4V+W5",
-   "geolocator": "GeoConfirmed",
-   "links": [
-    "https://t.me/exilenova_plus/33123",
-    "https://x.com/99Dominik_/status/2112892171800227928",
-    "https://x.com/99Dominik_/status/2112894716526330232",
-    "https://geoconfirmed.org/ukraine/1267f9dd-f389-4ec9-8701-c93577b1e0b0"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "1267f9dd-f389-4ec9-8701-c93577b1e0b0",
-   "desc": "Point of view - A Russian Su-30SM aircraft crashed in Kaliningrad Oblast.",
-   "src": [
-    "https://x.com/99Dominik_/status/2112894716526330232",
-    "https://t.me/exilenova_plus/33123"
    ]
   }
  ]
