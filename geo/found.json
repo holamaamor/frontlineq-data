@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-20T02:37:11Z",
+ "updated": "2026-12-20T12:37:36Z",
  "items": [
+  {
+   "id": "ge47117b8-8289-41fb-9c33-db56a8e01942",
+   "url": "https://x.com/Vlad_23456/status/2134337934186676337",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "3rd Army Corps, 60th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Kolodyazi",
+   "oblast": "Donetsk",
+   "lat": 49.085648,
+   "lon": 37.887582,
+   "coords_text": "49.085648, 37.887582",
+   "plus": "8GXV3VPQ+72",
+   "geolocator": "Vlad_23456",
+   "links": [
+    "https://t.me/ab3army/7753",
+    "https://x.com/Vlad_23456/status/2134338313247133878",
+    "https://geoconfirmed.org/ukraine/e47117b8-8289-41fb-9c33-db56a8e01942"
+   ],
+   "side": "ua",
+   "added": "2026-12-20",
+   "gc": "e47117b8-8289-41fb-9c33-db56a8e01942",
+   "desc": "1:47-1:49 - Ukrainian strike (archival)",
+   "src": [
+    "https://x.com/Vlad_23456/status/2134338313247133878",
+    "https://t.me/ab3army/7753"
+   ]
+  },
+  {
+   "id": "gcaa7e10a-35a9-40a1-b1d2-d8f97f2b4d17",
+   "url": "https://x.com/Vlad_23456/status/2134337934186676337",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "3rd Army Corps, 60th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Kolodyazi",
+   "oblast": "Donetsk",
+   "lat": 49.085512,
+   "lon": 37.886223,
+   "coords_text": "49.085512, 37.886223",
+   "plus": "8GXV3VPP+6F",
+   "geolocator": "Vlad_23456",
+   "links": [
+    "https://t.me/ab3army/7753",
+    "https://x.com/Vlad_23456/status/2134338313247133878",
+    "https://geoconfirmed.org/ukraine/caa7e10a-35a9-40a1-b1d2-d8f97f2b4d17"
+   ],
+   "side": "ua",
+   "added": "2026-12-20",
+   "gc": "caa7e10a-35a9-40a1-b1d2-d8f97f2b4d17",
+   "desc": "1:44-1:46 - Ukrainian strike (archival)",
+   "src": [
+    "https://x.com/Vlad_23456/status/2134338313247133878",
+    "https://t.me/ab3army/7753"
+   ]
+  },
+  {
+   "id": "gb144e61d-0219-40da-9da6-b546572b8908",
+   "url": "https://x.com/Vlad_23456/status/2134337934186676337",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "3rd Army Corps, 60th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Kolodyazi",
+   "oblast": "Donetsk",
+   "lat": 49.085824,
+   "lon": 37.886067,
+   "coords_text": "49.085824, 37.886067",
+   "plus": "8GXV3VPP+8C",
+   "geolocator": "Vlad_23456",
+   "links": [
+    "https://t.me/ab3army/7753",
+    "https://x.com/Vlad_23456/status/2134338313247133878",
+    "https://geoconfirmed.org/ukraine/b144e61d-0219-40da-9da6-b546572b8908"
+   ],
+   "side": "ua",
+   "added": "2026-12-20",
+   "gc": "b144e61d-0219-40da-9da6-b546572b8908",
+   "desc": "1:55-1:57 - Ukrainian troop movement",
+   "src": [
+    "https://x.com/Vlad_23456/status/2134338313247133878",
+    "https://t.me/ab3army/7753"
+   ]
+  },
+  {
+   "id": "g89bcf0b1-97ff-4661-86bd-f7fab5f0bf7c",
+   "url": "https://x.com/Vlad_23456/status/2134337934186676337",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "3rd Army Corps, 60th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Kolodyazi",
+   "oblast": "Donetsk",
+   "lat": 49.083832,
+   "lon": 37.89248,
+   "coords_text": "49.083832, 37.89248",
+   "plus": "8GXV3VMR+GX",
+   "geolocator": "Vlad_23456",
+   "links": [
+    "https://t.me/ab3army/7753",
+    "https://x.com/Vlad_23456/status/2134338313247133878",
+    "https://geoconfirmed.org/ukraine/89bcf0b1-97ff-4661-86bd-f7fab5f0bf7c"
+   ],
+   "side": "ua",
+   "added": "2026-12-20",
+   "gc": "89bcf0b1-97ff-4661-86bd-f7fab5f0bf7c",
+   "desc": "2:26-2:34 - Explosion, possibly a Ukrainian assault",
+   "src": [
+    "https://x.com/Vlad_23456/status/2134338313247133878",
+    "https://t.me/ab3army/7753"
+   ]
+  },
+  {
+   "id": "g1752ade6-aa23-4a49-aa8d-fce8236ca0db",
+   "url": "https://x.com/Vlad_23456/status/2134337934186676337",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "3rd Army Corps, 60th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Kolodyazi",
+   "oblast": "Donetsk",
+   "lat": 49.085941,
+   "lon": 37.888767,
+   "coords_text": "49.085941, 37.888767",
+   "plus": "8GXV3VPQ+9G",
+   "geolocator": "Vlad_23456",
+   "links": [
+    "https://t.me/ab3army/7753",
+    "https://x.com/Vlad_23456/status/2134338313247133878",
+    "https://geoconfirmed.org/ukraine/1752ade6-aa23-4a49-aa8d-fce8236ca0db"
+   ],
+   "side": "ua",
+   "added": "2026-12-20",
+   "gc": "1752ade6-aa23-4a49-aa8d-fce8236ca0db",
+   "desc": "2:15-2:16 - Explosion, possibly a Ukrainian assault",
+   "src": [
+    "https://x.com/Vlad_23456/status/2134338313247133878",
+    "https://t.me/ab3army/7753"
+   ]
+  },
+  {
+   "id": "gf59db5e4-d3f8-4835-9e30-844c0910bf4d",
+   "url": "https://x.com/meowqai/status/2134338775925023140",
+   "date": "2026-12-19",
+   "time": "",
+   "unit": "2nd Battalion \"Black\"",
+   "unit_tr": "",
+   "place": "Kostyantynivka",
+   "oblast": "Donetsk",
+   "lat": 48.53846,
+   "lon": 37.68974,
+   "coords_text": "48.53846, 37.68974",
+   "plus": "8GWVGMQQ+9V",
+   "geolocator": "meowqai",
+   "links": [
+    "https://t.me/BatalionOfficial/1324",
+    "https://geoconfirmed.org/ukraine/f59db5e4-d3f8-4835-9e30-844c0910bf4d"
+   ],
+   "side": "ua",
+   "added": "2026-12-20",
+   "gc": "f59db5e4-d3f8-4835-9e30-844c0910bf4d",
+   "desc": "0:06 - Ukrainian FPV strike",
+   "src": [
+    "https://x.com/meowqai/status/2134338775925023140",
+    "https://t.me/BatalionOfficial/1324"
+   ]
+  },
   {
    "id": "ga7c65226-52d4-4506-9aba-acee6dad5228",
    "url": "https://x.com/klinger66/status/2134190937760727143",
@@ -27,6 +194,116 @@
    "src": [
     "https://x.com/411wings/status/2134181947349848461",
     "https://www.instagram.com/p/DhHvdk1Okzp/"
+   ]
+  },
+  {
+   "id": "g906bc709-40f8-4642-ac62-1155b8d99a88",
+   "url": "https://x.com/meowqai/status/2134342015861112945",
+   "date": "2026-12-19",
+   "time": "",
+   "unit": "414th Separate Unmanned Systems Brigade \"Birds of the Magyar\"",
+   "unit_tr": "",
+   "place": "Bilyts'ke",
+   "oblast": "Donetsk",
+   "lat": 48.41618,
+   "lon": 37.1697,
+   "coords_text": "48.41618, 37.1697",
+   "plus": "8GWVC589+FV",
+   "geolocator": "meowqai",
+   "links": [
+    "https://t.me/robert_magyar/3076",
+    "https://geoconfirmed.org/ukraine/906bc709-40f8-4642-ac62-1155b8d99a88"
+   ],
+   "side": "ua",
+   "added": "2026-12-20",
+   "gc": "906bc709-40f8-4642-ac62-1155b8d99a88",
+   "desc": "01:57 - UA 414th Unmanned Strike Aviation Brigade “Birds of Magyar” FPV attacks a RU soldier in Bilytske, Donetska Region, Ukraine.",
+   "src": [
+    "https://x.com/meowqai/status/2134342015861112945",
+    "https://t.me/robert_magyar/3076"
+   ]
+  },
+  {
+   "id": "g902359e6-8ca8-45a2-95d6-8481b3251119",
+   "url": "https://x.com/99Dominik_/status/2134247768218800552",
+   "date": "2026-12-19",
+   "time": "",
+   "unit": "6th Special Purpose Regiment \"Ranger\"",
+   "unit_tr": "",
+   "place": "Hrafske",
+   "oblast": "Kharkiv",
+   "lat": 50.205984,
+   "lon": 36.861286,
+   "coords_text": "50.205984, 36.861286",
+   "plus": "9G2R6V46+9G",
+   "geolocator": "99Dominik_",
+   "links": [
+    "https://x.com/99Dominik_/status/2134248567024009686",
+    "https://www.youtube.com/watch?v=Y4yq0mdzKYk",
+    "https://geoconfirmed.org/ukraine/902359e6-8ca8-45a2-95d6-8481b3251119"
+   ],
+   "side": "ua",
+   "added": "2026-12-20",
+   "gc": "902359e6-8ca8-45a2-95d6-8481b3251119",
+   "desc": "7:04-9:10 - Russian Prisoner taken (area) (date unclear)",
+   "src": [
+    "https://x.com/99Dominik_/status/2134248567024009686",
+    "https://www.youtube.com/watch?v=Y4yq0mdzKYk"
+   ]
+  },
+  {
+   "id": "g73f0da66-17d6-41c4-bcae-777fd0c33c4c",
+   "url": "https://x.com/meowqai/status/2134338775925023140",
+   "date": "2026-12-19",
+   "time": "",
+   "unit": "2nd Battalion \"Black\"",
+   "unit_tr": "",
+   "place": "Kostyantynivka",
+   "oblast": "Donetsk",
+   "lat": 48.53916,
+   "lon": 37.68828,
+   "coords_text": "48.53916, 37.68828",
+   "plus": "8GWVGMQQ+M8",
+   "geolocator": "meowqai",
+   "links": [
+    "https://t.me/BatalionOfficial/1324",
+    "https://geoconfirmed.org/ukraine/73f0da66-17d6-41c4-bcae-777fd0c33c4c"
+   ],
+   "side": "ua",
+   "added": "2026-12-20",
+   "gc": "73f0da66-17d6-41c4-bcae-777fd0c33c4c",
+   "desc": "0:10 - Ukrainian drone strike",
+   "src": [
+    "https://x.com/meowqai/status/2134338775925023140",
+    "https://t.me/BatalionOfficial/1324"
+   ]
+  },
+  {
+   "id": "g06ebc4ff-c2a8-483e-b6dd-4a00cf8a2c89",
+   "url": "https://x.com/99Dominik_/status/2134247768218800552",
+   "date": "2026-12-19",
+   "time": "",
+   "unit": "6th Special Purpose Regiment \"Ranger\"",
+   "unit_tr": "",
+   "place": "Symynivka",
+   "oblast": "Kharkiv",
+   "lat": 50.203924,
+   "lon": 36.887198,
+   "coords_text": "50.203924, 36.887198",
+   "plus": "9G2R6V3P+HV",
+   "geolocator": "99Dominik_",
+   "links": [
+    "https://x.com/99Dominik_/status/2134248567024009686",
+    "https://www.youtube.com/watch?v=Y4yq0mdzKYk",
+    "https://geoconfirmed.org/ukraine/06ebc4ff-c2a8-483e-b6dd-4a00cf8a2c89"
+   ],
+   "side": "ua",
+   "added": "2026-12-20",
+   "gc": "06ebc4ff-c2a8-483e-b6dd-4a00cf8a2c89",
+   "desc": "0:00-4:12 - Russian Prisoner taken (area) (date unclear)",
+   "src": [
+    "https://x.com/99Dominik_/status/2134248567024009686",
+    "https://www.youtube.com/watch?v=Y4yq0mdzKYk"
    ]
   },
   {
@@ -1459,6 +1736,40 @@
    "src": [
     "https://x.com/GeoRaccoon/status/2132169550322168117",
     "https://t.me/ironfalcons67/630"
+   ]
+  },
+  {
+   "id": "ga876ba56-4199-41fc-a473-d7d1617de856",
+   "url": "https://x.com/klinger66/status/2134483788340088987",
+   "date": "2026-12-13",
+   "time": "",
+   "unit": "Unmanned Systems Regiment \"Phoenix\" / \"Фенікс\"",
+   "unit_tr": "",
+   "place": "Bila Hora",
+   "oblast": "Donetsk",
+   "lat": 48.497328,
+   "lon": 37.878958,
+   "coords_text": "48.497328, 37.878958",
+   "plus": "8GWVFVWH+WH",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/feniksdpsu/2758",
+    "https://t.me/feniksdpsu/2769",
+    "https://www.youtube.com/watch?v=V1xYhrwJLfQ",
+    "https://x.com/PuenteUribarri/status/2132261026481471600",
+    "https://www.youtube.com/watch?v=uAT-5ZIbscE",
+    "https://geoconfirmed.org/ukraine/a876ba56-4199-41fc-a473-d7d1617de856"
+   ],
+   "side": "ua",
+   "added": "2026-12-20",
+   "gc": "a876ba56-4199-41fc-a473-d7d1617de856",
+   "desc": "UA Feniks Unmanned Regiment of Border Guards attacks an MT-LB towing a D-30 Howitzer twice.",
+   "src": [
+    "https://www.youtube.com/watch?v=V1xYhrwJLfQ",
+    "https://t.me/feniksdpsu/2758",
+    "https://x.com/PuenteUribarri/status/2132261026481471600",
+    "https://www.youtube.com/watch?v=uAT-5ZIbscE",
+    "https://t.me/feniksdpsu/2769"
    ]
   },
   {
