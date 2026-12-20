@@ -50,3 +50,17 @@ marks a placemark it had to leave out for that reason as `"<date>:wait"` in geo/
 every run while its date is inside the window (10 days). Russian-side points and strikes on cities are not looked at
 again. `--recheck` looks at every placemark of the window once more. geo/gc_dismissed.json lists placemarks removed
 from the Geo Box on purpose (2026-12-19: 113 strikes inside Russia and 18 Russian-side posts); they never come back.
+
+## geo/events.json — GeoConfirmed 2026 front-line geolocations as events (GEOEV-v1)
+
+`{built, source, events:[…]}` — every Ukrainian-side GeoConfirmed placemark of 2026 on the active front that was not
+yet on Frontlines, grouped by footage post (one event per post; its other placemarks in `geoMore`). Each event has the
+usual fields (front, sector, title, unit, type, date, operation, geo, video, media, mainSrc, geoSrc, extraSrc,
+geoMedia, geoMore) plus `gc` (GeoConfirmed page) and `_gx` (stable id `gx-<sha1(main source)[:12]>`).
+Titles and types were written by Claude from each post's text and GeoConfirmed's description; Russian channels and
+Russian-side footage were left out. Media come from the source post: Telegram videos are copied into the
+`tgv-<event month>` releases by tg-release.yml (after the editor's own requests, at most GX_PER_RUN a run; three
+failed runs → given up, state/gx_release_failed.json), their covers are archived in media/tg (full-size frames where
+the post's file could be read); X videos/photos point at twimg; YouTube links stay YouTube.
+The site loads the file beside data.json, shows the events (marked `_gxf`) but never stores or publishes them; an
+edited one becomes an ordinary event, a deleted one goes into data.json `gxGone`.

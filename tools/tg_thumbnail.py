@@ -204,7 +204,11 @@ def main():
         except FileNotFoundError as e:print(e);return
     if a.pending or a.repair:
         data=json.loads(DATA.read_text(encoding='utf-8-sig'))
-        if a.pending:pending(data,a.limit)
+        if a.pending:
+            gx=ROOT/'geo/events.json'   # GEOEV-v1: covers asked for by the GeoConfirmed events file too
+            try:extra=json.loads(gx.read_text(encoding='utf-8')) if gx.exists() else {}
+            except ValueError:extra={}
+            pending({'data':data,'gx':extra},a.limit)
         if a.repair:
             n=repair(data,a.limit,a.apply); print('Records changed:',n)
             if a.apply and n:

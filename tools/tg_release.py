@@ -7,7 +7,7 @@ videos go there instead of media/tg/. The site editor writes the release address
 (tag = tgv-YYYY-MM, the month of the request) and asks this job to fill it (workflow tg-release.yml).
 
 Work list = the ITEMS input ("tag|https://t.me/<channel>/<post>|slot;...") + every such release address in
-data.json whose file is not in its release yet (a sweep every 30 minutes, so nothing is lost if a request
+data.json and geo/events.json whose file is not in its release yet (a sweep every 30 minutes, so nothing is lost if a request
 failed). For each item: read the post's public web view (t.me/<channel>/<post>?embed=1), take the slot-th
 video, re-encode it (<= 720p H.264, 480p if still over 95 MB, AAC, faststart) and upload it with
 Content-Type video/mp4, so browsers play it directly. Covers stay in media/tg (tg-thumbnail.yml).
@@ -65,6 +65,11 @@ def name_of(channel, post, slot):
     return 'link-%s-%s-%d.mp4' % (channel.lower(), post, slot)
 
 
+GX_KEYS = set()
+GX_PER_RUN = int(os.environ.get('GX_PER_RUN', '60'))
+GX_FAILED = 'state/gx_release_failed.json'   # geo/events.json videos that failed: name -> failed runs
+
+
 def work_list(raw):
     todo = {}
     for part in (raw or '').split(';'):
@@ -84,18 +89,25 @@ def work_list(raw):
         except Exception:
             log('WARNING: bad item ignored: ' + part[:80]); continue
         todo[(tag, name_of(ch, mid, slot))] = (ch, mid, slot)
-    try:
-        text = open('data.json', encoding='utf-8').read()
-    except OSError:
-        text = ''
-    for m in REL_RE.finditer(text):
-        tag, ch, mid, slot = m.group(1), m.group(2), m.group(3), int(m.group(4))
-        if 1 <= slot <= 100:
-            todo.setdefault((tag, name_of(ch, mid, slot)), (ch, mid, slot))
-    for m in REL_X.finditer(text):
-        tag, sid, slot = m.group(1), m.group(2), int(m.group(3))
-        if 1 <= slot <= 100:
-            todo.setdefault((tag, 'x-%s-%d.mp4' % (sid, slot)), ('x', sid, slot))
+    # GEOEV-v1: geo/events.json (the GeoConfirmed events, ~1500 videos) asks for its videos too, but AFTER the
+    # editor's requests and data.json, and at most GX_PER_RUN copies a run, so the site's own new videos never wait.
+    for path in ('data.json', 'geo/events.json'):
+        try:
+            text = open(path, encoding='utf-8').read()
+        except OSError:
+            continue
+        for m in REL_RE.finditer(text):
+            tag, ch, mid, slot = m.group(1), m.group(2), m.group(3), int(m.group(4))
+            if 1 <= slot <= 100 and (tag, name_of(ch, mid, slot)) not in todo:
+                todo[(tag, name_of(ch, mid, slot))] = (ch, mid, slot)
+                if path != 'data.json':
+                    GX_KEYS.add((tag, name_of(ch, mid, slot)))
+        for m in REL_X.finditer(text):
+            tag, sid, slot = m.group(1), m.group(2), int(m.group(3))
+            if 1 <= slot <= 100 and (tag, 'x-%s-%d.mp4' % (sid, slot)) not in todo:
+                todo[(tag, 'x-%s-%d.mp4' % (sid, slot))] = ('x', sid, slot)
+                if path != 'data.json':
+                    GX_KEYS.add((tag, 'x-%s-%d.mp4' % (sid, slot)))
     return todo
 
 
@@ -362,13 +374,25 @@ async def main_async():
     except Exception:
         covers = {}
     covers['_n'] = 0
-    for (tag, name), item in sorted(todo.items()):
+    order = sorted(k for k in todo if k not in GX_KEYS) + sorted(k for k in todo if k in GX_KEYS)
+    gx_tried = 0
+    try:
+        gx_fail = json.load(open(GX_FAILED)) if os.path.exists(GX_FAILED) else {}
+    except Exception:
+        gx_fail = {}
+    for (tag, name) in order:
+        item = todo[(tag, name)]
         try:
             rel = None if dry else release(tag, create=True)
             if rel and name in rel['assets']:
-                if item[0] != 'x' or len(item) != 3:
+                if (item[0] != 'x' or len(item) != 3) and (tag, name) not in GX_KEYS:
                     later_cover(tag, name, item, covers)
                 continue
+            if (tag, name) in GX_KEYS:
+                if gx_tried >= GX_PER_RUN or gx_fail.get(name, 0) >= 3:   # three failed runs: given up
+                    continue
+                gx_tried += 1
+                gx_fail[name] = gx_fail.get(name, 0) + 1          # cleared below when the copy works
             with tempfile.TemporaryDirectory() as tmp:
                 src, dst = os.path.join(tmp, 'in'), os.path.join(tmp, name)
                 if item[0] == 'x' and len(item) == 3:
@@ -396,12 +420,17 @@ async def main_async():
                     log('  %s (%.1f MB)' % (upload(rel, name, dst), size / 1048576))
                     if item[0] != 'x' or len(item) != 3:
                         upgrade_cover(item[0], item[1], item[2], dst)
+            gx_fail.pop(name, None)
             done += 1
         except Exception as ex:
             failed += 1
             log('  FAILED: %s' % str(ex)[:300])
     await mt.close()
-    log('done: %d copied, %d failed, %d already there' % (done, failed, len(todo) - done - failed))
+    log('done: %d copied, %d failed, %d already there or waiting (geo/events.json: %d tried this run)'
+        % (done, failed, len(todo) - done - failed, gx_tried))
+    if not dry and gx_tried:
+        os.makedirs(os.path.dirname(GX_FAILED), exist_ok=True)
+        json.dump(gx_fail, open(GX_FAILED, 'w'), indent=0, sort_keys=True)
     if not dry and covers.get('_n'):
         covers.pop('_n', None)
         os.makedirs(os.path.dirname(COVERS_DONE), exist_ok=True)
