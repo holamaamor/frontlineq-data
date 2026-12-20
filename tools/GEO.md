@@ -43,3 +43,10 @@ into the record and starts `.github/workflows/tg-release.yml` (tools/tg_release.
 from the post's public web view, re-encodes it (<= 720p) and uploads it to that monthly release with
 Content-Type video/mp4. A sweep every 30 minutes fills any such address in data.json that is still missing.
 Covers stay in media/tg (tg-thumbnail.yml). Inbox bot videos (tg-video.yml) still go to media/tg for now.
+
+## Late details (LATEGEO-v1, 2026-12-20)
+GeoConfirmed often adds a placemark's unit, side or source links hours or days after the point itself. gc_fetch.py
+marks a placemark it had to leave out for that reason as `"<date>:wait"` in geo/gc_seen.json and looks at it again on
+every run while its date is inside the window (10 days). Russian-side points and strikes on cities are not looked at
+again. `--recheck` looks at every placemark of the window once more. geo/gc_dismissed.json lists placemarks removed
+from the Geo Box on purpose (2026-12-19: 113 strikes inside Russia and 18 Russian-side posts); they never come back.

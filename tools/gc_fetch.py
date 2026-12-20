@@ -6,6 +6,7 @@ own data service answers plain HTTPS requests.
 Usage (repo root):
   python3 -I tools/gc_fetch.py /tmp/geo_new.json [--days 10] [--from YYYY-MM-DD] [--to YYYY-MM-DD] [--workers 3]
   python3 -I tools/gc_fetch.py /tmp/geo_new.json --refresh    # re-read every stored GeoConfirmed entry (new fields)
+  python3 -I tools/gc_fetch.py /tmp/geo_new.json --recheck    # look again at every placemark of the window (seen or not)
   python3 -I tools/geo_store.py /tmp/geo_new.json
 Then commit geo/found.json and geo/gc_seen.json.
 
@@ -13,6 +14,10 @@ What it does:
   1. GET /api/placemark/Ukraine (every placemark: id, date, lat, lon; ~7 MB) and keep those whose incident date
      is inside the window (default: the last 10 days).
   2. Skip placemarks already looked at (geo/gc_seen.json, kept 30 days), so each run fetches only new ones.
+     LATEGEO-v1: GeoConfirmed often adds the unit, the side or the source links hours or days after the point —
+     a placemark left out for that reason ("<date>:wait" in gc_seen.json) is looked at again by every run while it
+     is inside the window; one of the Russian side or a strike on a city ("<date>") is not. Placemarks removed
+     from the Geo Box on purpose (geo/gc_dismissed.json) never come back.
   3. GET /api/placemark/detail/<id> for the rest (description, units, geolocation and source links, Plus Code).
   4. Keep the Ukrainian side: a linked unit whose ORBAT structure is Ukrainian, or faction "Ukraine" with no
      Russian unit. Everything else (Russian units, strikes on Ukrainian cities, neutral, unknown) is left out.
@@ -60,6 +65,8 @@ def side_of(r):
         return 'ua'
     if (r.get('faction') or '') == 'Ukraine' and not re.search(r'Russia', st):
         return 'ua'
+    if re.search(r'Russia', st) or re.search(r'Russia', str(r.get('faction') or '')):
+        return 'ru'
     return None
 
 
@@ -128,6 +135,11 @@ def main():
         stored = {x.get('gc') for x in json.load(open(os.path.join('geo', 'found.json'), encoding='utf-8')).get('items', [])}
     except Exception:
         stored = set()
+    try:                                         # removed from the Geo Box on purpose: never brought back
+        dismissed = set(json.load(open(os.path.join('geo', 'gc_dismissed.json'), encoding='utf-8')).get('ids') or [])
+    except Exception:
+        dismissed = set()
+    stored |= dismissed
     try:
         factions = get('/api/placemark/Ukraine')
     except Exception as ex:
@@ -141,7 +153,7 @@ def main():
                 if d and d_from <= d <= d_to and UUID.match(str(p.get('id') or '')):
                     ids.append((d, p['id']))
     ids.sort()
-    todo = [i for d, i in ids if i not in seen and i not in stored]
+    todo = [i for d, i in ids if i not in stored and (i not in seen or str(seen[i]).endswith(':wait') or '--recheck' in a)]
     if '--refresh' in a:
         todo = sorted(x for x in stored if x and UUID.match(x))
     workers = max(1, min(4, int(a[a.index('--workers') + 1]) if '--workers' in a else 3))
@@ -161,13 +173,17 @@ def main():
                 failed += 1
                 continue
             seen[i] = today.isoformat()
-            if not isinstance(r, dict) or side_of(r) != 'ua':
+            sd = side_of(r) if isinstance(r, dict) else ''
+            if sd != 'ua':
+                if sd != 'ru':
+                    seen[i] += ':wait'          # LATEGEO-v1: side not known yet — look again next run
                 continue
             e = entry(r)
             if e:
                 kept.append(e)
             else:
                 skipped += 1
+                seen[i] += ':wait'              # LATEGEO-v1: no source link yet — look again next run
     cut = (today - timedelta(days=SEEN_DAYS)).isoformat()
     seen = {k: v for k, v in seen.items() if v >= cut}
     os.makedirs('geo', exist_ok=True)
