@@ -59,8 +59,10 @@ usual fields (front, sector, title, unit, type, date, operation, geo, video, med
 geoMedia, geoMore) plus `gc` (GeoConfirmed page) and `_gx` (stable id `gx-<sha1(main source)[:12]>`).
 Titles and types were written by Claude from each post's text and GeoConfirmed's description; Russian channels and
 Russian-side footage were left out. Media come from the source post: Telegram videos are copied into the
-`tgv-<event month>` releases by tg-release.yml (after the editor's own requests, at most GX_PER_RUN a run; three
-failed runs → given up, state/gx_release_failed.json), their covers are archived in media/tg (full-size frames where
-the post's file could be read); X videos/photos point at twimg; YouTube links stay YouTube.
+`tgv-<event month>` releases by gx-media.yml (6 jobs side by side, GXSHARD-v1; three failed runs → given up,
+state/gx_failed_<job>.json); their covers are archived in media/tg (full-size frames where the post's file could be
+read). X videos are copied into the same releases (x-<post>-<n>.mp4, X does not let other sites play its files) with
+X's own frame as poster; X photos stay on twimg; YouTube links stay YouTube. `front` follows the fixed front zones
+of the site (FRONTZONE-v1).
 The site loads the file beside data.json, shows the events (marked `_gxf`) but never stores or publishes them; an
 edited one becomes an ordinary event, a deleted one goes into data.json `gxGone`.

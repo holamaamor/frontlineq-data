@@ -66,8 +66,18 @@ def name_of(channel, post, slot):
 
 
 GX_KEYS = set()
-GX_PER_RUN = int(os.environ.get('GX_PER_RUN', '60'))
-GX_FAILED = 'state/gx_release_failed.json'   # geo/events.json videos that failed: name -> failed runs
+GX_PER_RUN = int(os.environ.get('GX_PER_RUN', '0'))      # the scheduled job leaves geo/events.json to gx-media.yml
+# GXSHARD-v1: gx-media.yml runs n jobs side by side, job i copies the geo/events.json videos whose name hashes to i
+GX_SHARD = os.environ.get('GX_SHARD', '')
+GX_BUDGET = float(os.environ.get('GX_BUDGET_MIN', '170')) * 60
+GX_FAILED = ('state/gx_failed_%s.json' % GX_SHARD.split('/')[0]) if GX_SHARD else 'state/gx_release_failed.json'
+
+
+def in_shard(name):
+    if not GX_SHARD:
+        return True
+    i, n = (int(x) for x in GX_SHARD.split('/'))
+    return int(hashlib.sha1(name.encode()).hexdigest()[:8], 16) % n == i
 
 
 def work_list(raw):
@@ -220,7 +230,7 @@ class MT:
             return None
         from telethon import TelegramClient, errors
         from telethon.sessions import StringSession
-        old = load_session()
+        old = '' if GX_SHARD else load_session()
         c = TelegramClient(StringSession(old), int(os.environ['TG_API_ID']), os.environ['TG_API_HASH'], receive_updates=False)
         try:
             await c.start(bot_token=os.environ['TG_BOT_TOKEN'])
@@ -228,7 +238,7 @@ class MT:
             self.dead = 'Telegram asks the bot to wait %d s before logging in again' % e.seconds
             return None
         new = c.session.save()
-        if new != old:
+        if new != old and not GX_SHARD:
             save_session(new)
             log('MTProto: login session saved' + (' (new login)' if not old else ''))
         self.client = c
@@ -295,6 +305,15 @@ def upgrade_cover(ch, mid, slot, video):
             body = {'message': 'Larger cover for t.me/%s/%s (HIRESCOVER-v1)' % (ch, mid), 'branch': 'main', 'sha': meta['sha'],
                     'content': base64.b64encode(open(cov, 'rb').read()).decode()}
             r2 = gh('PUT', API + '/contents/' + path, json=body)
+            for _ in range(3):                    # GXSHARD-v1: other jobs commit at the same moment — read the sha again
+                if r2.status_code not in (409, 422):
+                    break
+                time.sleep(3)
+                r3 = gh('GET', API + '/contents/' + path + '?ref=main')
+                if r3.status_code != 200:
+                    break
+                body['sha'] = r3.json()['sha']
+                r2 = gh('PUT', API + '/contents/' + path, json=body)
             log('  cover %s: %s%s' % (path, info, '' if r2.status_code in (200, 201) else ' (not saved: HTTP %s)' % r2.status_code))
     except Exception as ex:
         log('  WARNING: cover not enlarged: %s' % ex)
@@ -374,7 +393,12 @@ async def main_async():
     except Exception:
         covers = {}
     covers['_n'] = 0
-    order = sorted(k for k in todo if k not in GX_KEYS) + sorted(k for k in todo if k in GX_KEYS)
+    if GX_SHARD:
+        order = sorted(k for k in todo if k in GX_KEYS and in_shard(k[1]))
+        log('shard %s: %d geo/events.json videos in this share' % (GX_SHARD, len(order)))
+    else:
+        order = sorted(k for k in todo if k not in GX_KEYS) + sorted(k for k in todo if k in GX_KEYS)
+    t_start = time.time()
     gx_tried = 0
     try:
         gx_fail = json.load(open(GX_FAILED)) if os.path.exists(GX_FAILED) else {}
@@ -389,8 +413,9 @@ async def main_async():
                     later_cover(tag, name, item, covers)
                 continue
             if (tag, name) in GX_KEYS:
-                if gx_tried >= GX_PER_RUN or gx_fail.get(name, 0) >= 3:   # three failed runs: given up
-                    continue
+                limit = 100000 if GX_SHARD else GX_PER_RUN
+                if gx_tried >= limit or gx_fail.get(name, 0) >= 3 or (GX_SHARD and time.time() - t_start > GX_BUDGET):
+                    continue                                        # three failed runs: given up
                 gx_tried += 1
                 gx_fail[name] = gx_fail.get(name, 0) + 1          # cleared below when the copy works
             with tempfile.TemporaryDirectory() as tmp:
@@ -425,6 +450,8 @@ async def main_async():
         except Exception as ex:
             failed += 1
             log('  FAILED: %s' % str(ex)[:300])
+            if 'MTProto unavailable' in str(ex) and gx_fail.get(name):
+                gx_fail[name] -= 1                              # not the post's fault: try again next run
     await mt.close()
     log('done: %d copied, %d failed, %d already there or waiting (geo/events.json: %d tried this run)'
         % (done, failed, len(todo) - done - failed, gx_tried))
