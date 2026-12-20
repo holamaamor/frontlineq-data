@@ -74,10 +74,48 @@ GX_FAILED = ('state/gx_failed_%s.json' % GX_SHARD.split('/')[0]) if GX_SHARD els
 
 
 def in_shard(name):
+    """by channel (link-<channel>-…) or X post, so one job looks up a channel name at most once a run"""
     if not GX_SHARD:
         return True
     i, n = (int(x) for x in GX_SHARD.split('/'))
-    return int(hashlib.sha1(name.encode()).hexdigest()[:8], 16) % n == i
+    m = re.match(r'link-([a-z0-9_]+)-', name) or re.match(r'x-(\d+)-', name)
+    key = m.group(1) if m else name
+    return int(hashlib.sha1(key.encode()).hexdigest()[:8], 16) % n == i
+
+
+# PEERCACHE-v1: looking up a channel name (contacts.resolveUsername) has a tight Telegram limit — a burst of them
+# got the bot a 5-hour wait on 2026-12-20. Resolved channels are kept (id + access hash, valid for this bot on any
+# login) and reused; every job writes its own file and reads all of them.
+PEER_DIR = 'state'
+PEER_NEW_MAX = int(os.environ.get('PEER_NEW_MAX', '25' if GX_SHARD else '60'))   # new channel look-ups a run
+PEER_GAP = float(os.environ.get('PEER_GAP', '8'))                                 # seconds between look-ups
+PEER_OWN = os.path.join(PEER_DIR, ('tg_peers_%s.json' % GX_SHARD.split('/')[0]) if GX_SHARD else 'tg_peers.json')
+
+
+def peers_load():
+    out = {}
+    try:
+        for f in sorted(os.listdir(PEER_DIR)):
+            if f.startswith('tg_peers') and f.endswith('.json'):
+                try:
+                    out.update(json.load(open(os.path.join(PEER_DIR, f))))
+                except Exception:
+                    pass
+    except OSError:
+        pass
+    return out
+
+
+def peers_save(new):
+    if not new:
+        return
+    try:
+        old = json.load(open(PEER_OWN)) if os.path.exists(PEER_OWN) else {}
+    except Exception:
+        old = {}
+    old.update(new)
+    os.makedirs(PEER_DIR, exist_ok=True)
+    json.dump(old, open(PEER_OWN, 'w'), indent=0, sort_keys=True)
 
 
 def work_list(raw):
@@ -221,6 +259,9 @@ class MT:
     def __init__(self):
         self.client = None
         self.dead = ''
+        self.peers = None
+        self.new_peers = {}
+        self.looked = 0
 
     async def open(self):
         if self.client or self.dead:
@@ -245,14 +286,37 @@ class MT:
         return c
 
     async def download(self, ch, mid, slot, dst):
+        if self.dead:                                    # a wait asked once holds for the rest of the run
+            raise ValueError('MTProto unavailable: ' + self.dead)
         c = await self.open()
         if not c:
             raise ValueError('MTProto unavailable: ' + self.dead)
-        from telethon import errors
+        from telethon import errors, types
+        if self.peers is None:
+            self.peers, self.new_peers = peers_load(), {}
         try:
-            ent = await c.get_entity(ch)
+            known = self.peers.get(ch.lower())
+            if known:
+                ent = types.InputPeerChannel(int(known[0]), int(known[1]))
+            else:
+                if self.looked >= PEER_NEW_MAX:          # a few look-ups a run, never a burst
+                    raise ValueError('MTProto unavailable: this run has looked up its %d channel names' % PEER_NEW_MAX)
+                if self.looked:
+                    await asyncio.sleep(PEER_GAP)
+                self.looked += 1
+                ent = await c.get_entity(ch)
+                if getattr(ent, 'access_hash', None) is not None:
+                    self.peers[ch.lower()] = self.new_peers[ch.lower()] = [ent.id, ent.access_hash]
+                    peers_save({ch.lower(): [ent.id, ent.access_hash]})
             ids = list(range(max(1, int(mid) - 9), int(mid) + 10))  # album items can sit before the linked post
-            msgs = [m for m in await c.get_messages(ent, ids=ids) if m]
+            try:
+                msgs = [m for m in await c.get_messages(ent, ids=ids) if m]
+            except (errors.ChannelInvalidError, errors.ChannelPrivateError, ValueError):
+                if not known:
+                    raise
+                self.peers.pop(ch.lower(), None)                 # a kept channel that no longer answers: look it up
+                ent = await c.get_entity(ch)
+                msgs = [m for m in await c.get_messages(ent, ids=ids) if m]
         except errors.FloodWaitError as e:
             self.dead = 'Telegram asks to wait %d s' % e.seconds
             raise ValueError('MTProto: ' + self.dead)
@@ -450,7 +514,7 @@ async def main_async():
         except Exception as ex:
             failed += 1
             log('  FAILED: %s' % str(ex)[:300])
-            if 'MTProto unavailable' in str(ex) and gx_fail.get(name):
+            if ('MTProto unavailable' in str(ex) or 'asks to wait' in str(ex) or 'asks the bot to wait' in str(ex)) and gx_fail.get(name):
                 gx_fail[name] -= 1                              # not the post's fault: try again next run
     await mt.close()
     log('done: %d copied, %d failed, %d already there or waiting (geo/events.json: %d tried this run)'

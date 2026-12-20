@@ -1,7 +1,7 @@
 name: GeoConfirmed event videos to releases
 # GXSHARD-v1: copies the videos of geo/events.json (the GeoConfirmed 2026 events, Telegram and X posts) into the
 # tgv-<month> releases with tools/tg_release.py, in 6 jobs side by side (job i takes the videos whose name hashes
-# to i). Each job logs the bot in afresh for videos Telegram hides on the web and never saves that login, so the
+# to i; by channel, PEERCACHE-v1). Each job logs the bot in afresh for videos Telegram hides on the web and never saves that login, so the
 # scheduled tg-release job keeps its own. Every 3 hours until nothing is left; a job stops taking new videos after
 # GX_BUDGET_MIN minutes. Three failed runs for a video: given up (state/gx_failed_<i>.json).
 on:
@@ -54,15 +54,15 @@ jobs:
       - name: Keep the failure list
         if: always()
         run: |
-          f=state/gx_failed_${{ matrix.shard }}.json
-          [ -f "$f" ] || exit 0
           git config user.name "frontlines-bot"
           git config user.email "frontlines-bot@users.noreply.github.com"
-          git add -- "$f"
+          for f in state/gx_failed_${{ matrix.shard }}.json state/tg_peers_${{ matrix.shard }}.json; do
+            [ -f "$f" ] && git add -- "$f"
+          done
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "gx-media: failed videos (shard ${{ matrix.shard }})"
+          git commit -m "gx-media: failed videos and known channels (shard ${{ matrix.shard }})"
           for i in 1 2 3 4 5 6; do
-            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git pull --rebase --autostash origin main && git push origin HEAD:main && exit 0
             sleep $((i * 7))
           done
           exit 1
