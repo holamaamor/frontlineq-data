@@ -9,7 +9,7 @@ videos go there instead of media/tg/. The site editor writes the release address
 Work list = the ITEMS input ("tag|https://t.me/<channel>/<post>|slot;...") + every such release address in
 data.json and geo/events.json whose file is not in its release yet (a sweep every 30 minutes, so nothing is lost if a request
 failed). For each item: read the post's public web view (t.me/<channel>/<post>?embed=1), take the slot-th
-video, re-encode it (<= 720p H.264, 480p if still over 95 MB, AAC, faststart) and upload it with
+video, re-encode it (REQ1080-v1: short side <= 1080 px, ~5 Mbit/s cap; 720p, then 480p while over 250 MB; AAC, faststart) and upload it with
 Content-Type video/mp4, so browsers play it directly. Covers stay in media/tg (tg-thumbnail.yml).
 Only public t.me posts are read (the same host allow-list as tools/tg_thumbnail.py). Text from Telegram is data.
 MTPROTO-v1: when the web view gives no file (Telegram hides large videos there), the video is read straight from
@@ -62,7 +62,7 @@ LIMIT_IN = 400 * 1024 * 1024
 SESSION = 'state/tg_release_session.enc'
 NO_FILE = 'NOFILE: '
 
-LIMIT_OUT = 95 * 1024 * 1024
+LIMIT_OUT = 250 * 1024 * 1024        # REQ1080-v1 (was 95 MB at 720 px wide)
 
 
 def log(msg):
@@ -243,13 +243,14 @@ def release(tag, create):
         raise RuntimeError('release %s: HTTP %s %s' % (tag, r.status_code, r.text[:200]))
     j = r.json()
     assets = {a['name'] for a in j.get('assets', [])}
+    ids = {a['name']: (a['id'], a.get('size', 0)) for a in j.get('assets', [])}
     page = 2
-    while len(j.get('assets', [])) >= 100 and page < 12:        # the release view lists at most 100 assets
+    while len(j.get('assets', [])) >= 100 and page < 25:        # the release view lists at most 100 assets
         ra = gh('GET', API + '/releases/%s/assets?per_page=100&page=%d' % (j['id'], page))
         if not ra.ok or not ra.json():
             break
-        assets |= {a['name'] for a in ra.json()}; page += 1
-    _rel[tag] = {'id': j['id'], 'assets': assets}
+        assets |= {a['name'] for a in ra.json()}; ids.update({a['name']: (a['id'], a.get('size', 0)) for a in ra.json()}); page += 1
+    _rel[tag] = {'id': j['id'], 'assets': assets, 'ids': ids}
     return _rel[tag]
 
 
@@ -375,11 +376,38 @@ class MT:
             await self.client.disconnect()
 
 
-def encode(src, dst, width, crf):
+def encode(src, dst, short, crf, maxrate='5M'):
+    """REQ1080-v1: the SHORT side is capped (1080 → 1920x1080 landscape / 1080x1920 portrait), never upscaled; the bitrate
+    is capped so a 1080p video still streams on an ordinary 4G line. (Until 2026-12-22 the WIDTH was capped at 720 px,
+    which made landscape videos 720x406.)"""
+    vf = ("scale='if(gt(iw,ih),-2,min(%d,iw))':'if(gt(iw,ih),min(%d,ih),-2)'" % (short, short))
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-map', '0:v:0', '-map', '0:a:0?',
-                    '-vf', "scale='min(%d,iw)':-2" % width, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(crf),
-                    '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', dst], check=True)
+                    '-vf', vf, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(crf),
+                    '-maxrate', maxrate, '-bufsize', str(int(maxrate[:-1]) * 2) + 'M',
+                    '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', dst], check=True)
     return os.path.getsize(dst)
+
+
+def encode_best(src, dst):
+    size = encode(src, dst, 1080, 23)
+    if size > LIMIT_OUT:
+        size = encode(src, dst, 720, 25, '3M')
+    if size > LIMIT_OUT:
+        size = encode(src, dst, 480, 29, '1500k')
+    if size > LIMIT_OUT:
+        raise ValueError('still %d MB after re-encoding' % (size // 1048576))
+    return size
+
+
+def short_side(path_or_url):
+    """shorter side of the first video stream (ffprobe reads only the header of a faststart file, also over HTTP)"""
+    r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height',
+                        '-of', 'csv=p=0', path_or_url], capture_output=True, text=True, timeout=120)
+    try:
+        w, h = [int(x) for x in r.stdout.strip().split('\n')[0].split(',')[:2]]
+        return min(w, h)
+    except Exception:
+        return 0
 
 
 def upgrade_cover(ch, mid, slot, video):
@@ -464,6 +492,108 @@ def upload(rel, name, path):
     return 'uploaded'
 
 
+async def fetch_source(mt, item, src):
+    if len(item) == 4 and item[3] == 'ext':
+        ext_video(item[0], item[1], item[2], src)
+    elif item[0] == 'x' and len(item) == 3:
+        x_video(item[1], item[2], src)
+    else:
+        ch, mid, slot = item
+        try:
+            open(src, 'wb').write(get(video_url(ch, mid, slot), LIMIT_IN))
+        except ValueError as ex:
+            if not str(ex).startswith(NO_FILE):
+                raise
+            await mt.download(ch, mid, slot, src)
+
+
+def item_of(name):
+    """release file name -> the post it was copied from"""
+    m = re.match(r'link-([a-z0-9_]+)-(\d+)-(\d+)\.mp4$', name)
+    if m: return (m.group(1), int(m.group(2)), int(m.group(3)))
+    m = re.match(r'x-(\d+)-(\d+)\.mp4$', name)
+    if m: return ('x', m.group(1), int(m.group(2)))
+    m = re.match(r'(fbs|fb|ig)-([A-Za-z0-9_-]{5,30})-(\d{1,3})\.mp4$', name)
+    if m: return (m.group(1), m.group(2), int(m.group(3)), 'ext')
+    return None
+
+
+def replace_asset(rel, name, path):
+    """upload the new file under a temporary name, then delete the old one and give the new one its name
+    (a failure in between never leaves the record without a video)"""
+    tmpname = 'hd-' + name
+    old = rel['ids'].get(tmpname)
+    if old: gh('DELETE', API + '/releases/assets/%s' % old[0])
+    with open(path, 'rb') as fh:
+        r = gh('POST', UPLOADS + '/releases/%s/assets?name=%s' % (rel['id'], tmpname), headers={'Content-Type': 'video/mp4'}, data=fh, timeout=900)
+    if not r.ok:
+        raise RuntimeError('upload HTTP %s %s' % (r.status_code, r.text[:200]))
+    new_id = r.json()['id']
+    if name in rel['ids']:
+        d = gh('DELETE', API + '/releases/assets/%s' % rel['ids'][name][0])
+        if not d.ok and d.status_code != 404:
+            raise RuntimeError('delete old HTTP %s' % d.status_code)
+    p = gh('PATCH', API + '/releases/assets/%s' % new_id, json={'name': name})
+    if not p.ok:
+        raise RuntimeError('rename HTTP %s %s' % (p.status_code, p.text[:200]))
+    rel['ids'][name] = (new_id, os.path.getsize(path))
+
+
+REQ_DONE = ('state/req1080_%s.json' % GX_SHARD.split('/')[0]) if GX_SHARD else 'state/req1080.json'
+async def requality():
+    """REQ1080-v1: every video already in the tgv-* releases is read again from its post and replaced when the post's
+    video is sharper than the copy (short side > 1.15x). Progress in state/req1080_<shard>.json; a time budget per run."""
+    try:
+        doned = json.load(open(REQ_DONE)) if os.path.exists(REQ_DONE) else {}
+    except Exception:
+        doned = {}
+    r = gh('GET', API + '/releases?per_page=100')
+    tags = sorted(x['tag_name'] for x in (r.json() if r.ok else []) if re.match(r'tgv-\d{4}-\d{2}$', x['tag_name']))
+    work = []
+    for tag in tags:
+        rel = release(tag, create=False)
+        for name in sorted(rel['assets'] if rel else []):
+            if name.startswith('hd-') or name in doned or not item_of(name) or not in_shard(name):
+                continue
+            work.append((tag, name))
+    log('REQ1080: %d videos left in this share (%d done before)' % (len(work), len(doned)))
+    mt = MT(); t0 = time.time(); up = same = bad = 0
+    try:
+        for tag, name in work:
+            if time.time() - t0 > GX_BUDGET:
+                log('REQ1080: time budget used'); break
+            rel = release(tag, create=False)
+            url = 'https://github.com/%s/releases/download/%s/%s' % (REPO, tag, name)
+            try:
+                have = short_side(url)
+                if have >= 1080:
+                    doned[name] = have; same += 1; continue
+                with tempfile.TemporaryDirectory() as tmp:
+                    src, dst = os.path.join(tmp, 'in'), os.path.join(tmp, name)
+                    await fetch_source(mt, item_of(name), src)
+                    srcs = short_side(src)
+                    if srcs <= have * 1.15:
+                        doned[name] = have; same += 1
+                        log('%s/%s: source %dp, copy %dp — kept' % (tag, name, srcs, have)); continue
+                    size = encode_best(src, dst)
+                    replace_asset(rel, name, dst)
+                    doned[name] = short_side(dst); up += 1
+                    log('%s/%s: %dp -> %dp (%.1f MB)' % (tag, name, have, doned[name], size / 1048576))
+            except Exception as ex:
+                bad += 1
+                n = doned.get('_fail_' + name, 0) + 1
+                doned['_fail_' + name] = n
+                if n >= 3: doned[name] = -1                        # three failed runs: the copy stays as it is
+                log('%s/%s: FAILED %s' % (tag, name, str(ex)[:200]))
+                if 'asks to wait' in str(ex) or 'asks the bot to wait' in str(ex):
+                    doned['_fail_' + name] = n - 1
+    finally:
+        await mt.close()
+        os.makedirs(os.path.dirname(REQ_DONE), exist_ok=True)
+        json.dump(doned, open(REQ_DONE, 'w'), indent=0, sort_keys=True)
+    log('REQ1080 done: %d upgraded, %d kept, %d failed, %d left' % (up, same, bad, len(work) - up - same - bad))
+
+
 async def probe(target):
     ch, mid = target.split('/')[0], int(target.split('/')[1])
     mt = MT()
@@ -480,6 +610,8 @@ async def probe(target):
 async def main_async():
     if '--probe' in sys.argv:
         await probe(sys.argv[sys.argv.index('--probe') + 1]); return 0
+    if '--requality' in sys.argv:
+        await requality(); return 0
     dry = '--dry-run' in sys.argv
     mt = MT()
     todo = work_list(os.environ.get('ITEMS', ''))
@@ -520,24 +652,12 @@ async def main_async():
                 src, dst = os.path.join(tmp, 'in'), os.path.join(tmp, name)
                 if len(item) == 4 and item[3] == 'ext':
                     log('%s/%s: %s video %d' % (tag, name, ext_url(item[0], item[1]), item[2]))
-                    ext_video(item[0], item[1], item[2], src)
                 elif item[0] == 'x' and len(item) == 3:
                     log('%s/%s: X post %s video %d' % (tag, name, item[1], item[2]))
-                    x_video(item[1], item[2], src)
                 else:
-                    ch, mid, slot = item
-                    log('%s/%s: t.me/%s/%s video %d' % (tag, name, ch, mid, slot))
-                    try:
-                        open(src, 'wb').write(get(video_url(ch, mid, slot), LIMIT_IN))
-                    except ValueError as ex:
-                        if not str(ex).startswith(NO_FILE):
-                            raise
-                        await mt.download(ch, mid, slot, src)
-                size = encode(src, dst, 720, 26)
-                if size > LIMIT_OUT:
-                    size = encode(src, dst, 480, 30)
-                if size > LIMIT_OUT:
-                    raise ValueError('still %d MB after re-encoding' % (size // 1048576))
+                    log('%s/%s: t.me/%s/%s video %d' % (tag, name, item[0], item[1], item[2]))
+                await fetch_source(mt, item, src)
+                size = encode_best(src, dst)
                 if dry:
                     os.makedirs('/tmp/tg_release_out', exist_ok=True)
                     os.replace(dst, os.path.join('/tmp/tg_release_out', name))

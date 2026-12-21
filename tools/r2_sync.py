@@ -124,6 +124,8 @@ def videos(c):
             assets += r.json()
             page += 1
         for a in assets:
+            if a['name'].startswith('hd-'):
+                continue                       # REQ1080-v1: a 1080p copy waiting for its final name
             key = 'v/%s/%s' % (rel['tag_name'], a['name'])
             if key not in have or have[key][0] != a['size']:
                 todo.append((key, a))

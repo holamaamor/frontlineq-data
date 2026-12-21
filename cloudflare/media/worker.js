@@ -13,7 +13,7 @@ const TYPES = { mp4: 'video/mp4', webm: 'video/webm', jpg: 'image/jpeg', jpeg: '
   geojson: 'application/geo+json', txt: 'text/plain; charset=utf-8', csv: 'text/csv; charset=utf-8', pdf: 'application/pdf' };
 
 function cacheFor(key) {
-  if (key.startsWith('v/')) return 'public, max-age=31536000, immutable';      /* release copies never change */
+  if (key.startsWith('v/')) return 'public, max-age=86400';      /* REQ1080-v1: a copy can be replaced by its 1080p version */
   if (/\.(json|geojson|csv|txt)$/i.test(key)) return 'public, max-age=20, must-revalidate';
   return 'public, max-age=86400';                                              /* covers can be enlarged later */
 }
