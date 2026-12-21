@@ -45,8 +45,9 @@ export default {
     let status = 200, len = obj.size;
     if (hasRange && obj.range) {
       let start, end;
-      if ('suffix' in obj.range) { start = Math.max(0, obj.size - obj.range.suffix); end = obj.size - 1; }
-      else { start = obj.range.offset || 0; end = obj.range.length != null ? start + obj.range.length - 1 : obj.size - 1; }
+      const rg = obj.range;                                     /* R2 may list unused keys as undefined */
+      if (rg.suffix != null) { start = Math.max(0, obj.size - rg.suffix); end = obj.size - 1; }
+      else { start = rg.offset || 0; end = rg.length != null ? start + rg.length - 1 : obj.size - 1; }
       end = Math.min(end, obj.size - 1);
       status = 206; len = end - start + 1;
       h.set('content-range', 'bytes ' + start + '-' + end + '/' + obj.size);
