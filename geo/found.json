@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-21T07:37:27Z",
+ "updated": "2026-12-21T12:37:40Z",
  "items": [
+  {
+   "id": "gd6a3ed6b-022e-4c00-ad4e-4ba516fa7bfe",
+   "url": "https://x.com/99Dominik_/status/2134671243022594283",
+   "date": "2026-12-21",
+   "time": "",
+   "unit": "34th Marine Brigade",
+   "unit_tr": "",
+   "place": "Kherson",
+   "oblast": "Kherson",
+   "lat": 46.642423,
+   "lon": 32.652385,
+   "coords_text": "46.642423, 32.652385",
+   "plus": "8GRJJMR2+XX",
+   "geolocator": "99Dominik_",
+   "links": [
+    "https://x.com/99Dominik_/status/2134672079769219559",
+    "https://www.youtube.com/watch?v=7eFciJ_Y0Lo",
+    "https://suspilne.media/kherson/1466649-prikolno-i-svidko-veteran-ato-rozpoviv-ak-pokinuv-okupovani-oleski-na-hersonsini-trimaucis-za-dron/",
+    "https://geoconfirmed.org/ukraine/d6a3ed6b-022e-4c00-ad4e-4ba516fa7bfe"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "d6a3ed6b-022e-4c00-ad4e-4ba516fa7bfe",
+   "desc": "The Ukrainian 34th Marine Brigade used a heavy drone to evacuate an ATO veteran from occupied Oleshky.",
+   "src": [
+    "https://x.com/99Dominik_/status/2134672079769219559",
+    "https://www.youtube.com/watch?v=7eFciJ_Y0Lo",
+    "https://suspilne.media/kherson/1466649-prikolno-i-svidko-veteran-ato-rozpoviv-ak-pokinuv-okupovani-oleski-na-hersonsini-trimaucis-za-dron/"
+   ]
+  },
   {
    "id": "ge47117b8-8289-41fb-9c33-db56a8e01942",
    "url": "https://x.com/Vlad_23456/status/2134337934186676337",
@@ -90,6 +120,34 @@
    ]
   },
   {
+   "id": "gc2c1a96b-1ca8-47fd-aed2-168e92efcc32",
+   "url": "https://x.com/Kukulkan415/status/2134719446224712042",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "Drone Unit \"Perun\"",
+   "unit_tr": "",
+   "place": "Zabolotovka (Russia)",
+   "oblast": "Kursk",
+   "lat": 51.343666,
+   "lon": 34.391839,
+   "coords_text": "51.343666, 34.391839",
+   "plus": "9G3P89VR+FP",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/perun_n/50",
+    "https://x.com/PuenteUribarri/status/2134647926056165411",
+    "https://geoconfirmed.org/ukraine/c2c1a96b-1ca8-47fd-aed2-168e92efcc32"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "c2c1a96b-1ca8-47fd-aed2-168e92efcc32",
+   "desc": "0:13-0:39 - Russian quads destroyed by Ukrainian FPV drones of the Drone Unit \"Perun\" of the Company of unmanned strike aerial systems \"Black Swift\" of the 103rd Territorial Defense Brigade",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2134647926056165411",
+    "https://t.me/perun_n/50"
+   ]
+  },
+  {
    "id": "gb144e61d-0219-40da-9da6-b546572b8908",
    "url": "https://x.com/Vlad_23456/status/2134337934186676337",
    "date": "2026-12-20",
@@ -115,6 +173,34 @@
    "src": [
     "https://x.com/Vlad_23456/status/2134338313247133878",
     "https://t.me/ab3army/7753"
+   ]
+  },
+  {
+   "id": "g9c306c83-b3b2-4d02-8dc5-e417c1ffba94",
+   "url": "https://x.com/Kukulkan415/status/2134738722394436062",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "Drone Unit \"Perun\"",
+   "unit_tr": "",
+   "place": "Zabolotovka (Russia)",
+   "oblast": "Kursk",
+   "lat": 51.346894,
+   "lon": 34.396445,
+   "coords_text": "51.346894, 34.396445",
+   "plus": "9G3P89WW+QH",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/perun_n/50",
+    "https://x.com/PuenteUribarri/status/2134647926056165411",
+    "https://geoconfirmed.org/ukraine/9c306c83-b3b2-4d02-8dc5-e417c1ffba94"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "9c306c83-b3b2-4d02-8dc5-e417c1ffba94",
+   "desc": "1:11-1:20 - Russian soldier targeted by a Ukrainian FPV drone of the Drone Unit \"Perun\" of the Company of unmanned strike aerial systems \"Black Swift\" of the 103rd Territorial Defense Brigade",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2134647926056165411",
+    "https://t.me/perun_n/50"
    ]
   },
   {
@@ -177,6 +263,34 @@
    ]
   },
   {
+   "id": "g5ba2abc9-b0f2-4be2-b050-564428aa553e",
+   "url": "https://x.com/Kukulkan415/status/2134712663162720259",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "Drone Unit \"Perun\"",
+   "unit_tr": "",
+   "place": "Zabolotovka (Russia)",
+   "oblast": "Kursk",
+   "lat": 51.343695,
+   "lon": 34.391684,
+   "coords_text": "51.343695, 34.391684",
+   "plus": "9G3P89VR+FM",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/perun_n/50",
+    "https://x.com/PuenteUribarri/status/2134647926056165411",
+    "https://geoconfirmed.org/ukraine/5ba2abc9-b0f2-4be2-b050-564428aa553e"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "5ba2abc9-b0f2-4be2-b050-564428aa553e",
+   "desc": "0:00-0:13 - Russian quad targeted by a Ukrainian FPV drone of the Drone Unit \"Perun\" of the Company of unmanned strike aerial systems \"Black Swift\" of the 103rd Territorial Defense Brigade",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2134647926056165411",
+    "https://t.me/perun_n/50"
+   ]
+  },
+  {
    "id": "g55e65fac-3627-41e6-a2b8-998ecad2bee9",
    "url": "https://x.com/Kukulkan415/status/2134649440992628775",
    "date": "2026-12-20",
@@ -206,6 +320,34 @@
     "https://x.com/99Dominik_/status/2134591682926481563",
     "https://t.me/Corpsarmy/3441",
     "https://www.facebook.com/watch/?v=1473361731129958"
+   ]
+  },
+  {
+   "id": "g4fcb6185-89d3-4fbd-b04d-31c3a11553fd",
+   "url": "https://x.com/Kukulkan415/status/2134738717600620835",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "Drone Unit \"Perun\"",
+   "unit_tr": "",
+   "place": "Zabolotovka (Russia)",
+   "oblast": "Kursk",
+   "lat": 51.345494,
+   "lon": 34.394806,
+   "coords_text": "51.345494, 34.394806",
+   "plus": "9G3P89WV+5W",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/perun_n/50",
+    "https://x.com/PuenteUribarri/status/2134647926056165411",
+    "https://geoconfirmed.org/ukraine/4fcb6185-89d3-4fbd-b04d-31c3a11553fd"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "4fcb6185-89d3-4fbd-b04d-31c3a11553fd",
+   "desc": "1:06-1:11 - Russian vehicle targeted by a Ukrainian FPV drone of the Drone Unit \"Perun\" of the Company of unmanned strike aerial systems \"Black Swift\" of the 103rd Territorial Defense Brigade",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2134647926056165411",
+    "https://t.me/perun_n/50"
    ]
   },
   {
@@ -273,6 +415,34 @@
    ]
   },
   {
+   "id": "g2cbc88c9-8175-440d-bcdd-529665abacca",
+   "url": "https://x.com/Kukulkan415/status/2134738725233950745",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "Drone Unit \"Perun\"",
+   "unit_tr": "",
+   "place": "Zabolotovka (Russia)",
+   "oblast": "Kursk",
+   "lat": 51.343215,
+   "lon": 34.390698,
+   "coords_text": "51.343215, 34.390698",
+   "plus": "9G3P89VR+77",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/perun_n/50",
+    "https://x.com/PuenteUribarri/status/2134647926056165411",
+    "https://geoconfirmed.org/ukraine/2cbc88c9-8175-440d-bcdd-529665abacca"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "2cbc88c9-8175-440d-bcdd-529665abacca",
+   "desc": "1:38-end- Russian soldier on a quad killed by a Ukrainian FPV drone strike of the Drone Unit \"Perun\" of the Company of unmanned strike aerial systems \"Black Swift\" of the 103rd Territorial Defense Brigade",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2134647926056165411",
+    "https://t.me/perun_n/50"
+   ]
+  },
+  {
    "id": "g2b8e10ca-319b-4e77-a093-912ad2ed8e2d",
    "url": "https://x.com/GeoRaccoon/status/2134748555906613625",
    "date": "2026-12-20",
@@ -328,6 +498,34 @@
    "src": [
     "https://x.com/Vlad_23456/status/2134338313247133878",
     "https://t.me/ab3army/7753"
+   ]
+  },
+  {
+   "id": "g0c292335-d4cd-4028-9ce6-47db3a0afbdf",
+   "url": "https://x.com/Kukulkan415/status/2134738713204649989",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "Drone Unit \"Perun\"",
+   "unit_tr": "",
+   "place": "Zabolotovka (Russia)",
+   "oblast": "Kursk",
+   "lat": 51.3451,
+   "lon": 34.394154,
+   "coords_text": "51.3451, 34.394154",
+   "plus": "9G3P89WV+2M",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/perun_n/50",
+    "https://x.com/PuenteUribarri/status/2134647926056165411",
+    "https://geoconfirmed.org/ukraine/0c292335-d4cd-4028-9ce6-47db3a0afbdf"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "0c292335-d4cd-4028-9ce6-47db3a0afbdf",
+   "desc": "0:39-1:05 - Russian vehicle destroyed by a Ukrainian FPV drone of the Drone Unit \"Perun\" of the Company of unmanned strike aerial systems \"Black Swift\" of the 103rd Territorial Defense Brigade",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2134647926056165411",
+    "https://t.me/perun_n/50"
    ]
   },
   {
