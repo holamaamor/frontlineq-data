@@ -66,3 +66,16 @@ X's own frame as poster; X photos stay on twimg; YouTube links stay YouTube. `fr
 of the site (FRONTZONE-v1).
 The site loads the file beside data.json, shows the events (marked `_gxf`) but never stores or publishes them; an
 edited one becomes an ordinary event, a deleted one goes into data.json `gxGone`.
+
+## GXFIX-v1 (2026-12-21) — clean-up of the bulk GeoConfirmed records
+`tools/gxfix/gxfix.py` (+ `unitmap.py`) rewrote `geo/events.json` once; it needs the import's working files (/tmp/gx, /tmp/fz) to run again.
+- unit: the owner's spelling for the same unit (`UNIT_MAP`; a sub-unit is never folded into its parent); empty units filled from the main
+  source's channel, then its text, then GeoConfirmed; 128 stay empty (aggregator / geolocator posts that name no unit).
+- front: the zone holding most of a record's geolocations (the main point moves into it); open sea → crimea.
+  With one front selected the site shows only an imported record's points inside that front (index.html GXFIX-v1).
+- sector: nearest sector centre of that front (names the owner uses); Russian border areas → Belgorod/Bryansk/Kursk sectors,
+  Crimea → "Crimea — <city>", sea → Black Sea / Sea of Azov sector, >45 km from any centre → "Occupied rear — deep strike".
+- operation: named operations from the source text (Vivaldi, Inferno/-2/-3, Crimean Switch Off, PPOpad, MoLoCHKa, Abetka, Zastava,
+  Akhmat Snow, Veles, Whale) or by unit + area + dates (Vivaldi: 3rd Corps units, Zapad, from 2026-09-15; Veles: Khartiia, ≤35 km of
+  Kupiansk, 15 Oct–30 Nov; Whale: Air Assault units on the Oleksandrivka direction, 29 Jan–4 Dec 2026); otherwise the owner's generic
+  categories by event type (Middle/Deep Strike, SEAD/DEAD, Counter-battery, Raid, Reconnaissance, Assault/Defensive operation).
