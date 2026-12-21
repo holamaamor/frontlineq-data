@@ -44,7 +44,7 @@ jobs:
           python-version: '3.12'
       - name: Install
         run: |
-          pip install requests beautifulsoup4 pillow telethon==1.46.0 cryptg || pip install requests beautifulsoup4 pillow telethon==1.46.0
+          pip install requests beautifulsoup4 pillow telethon==1.46.0 cryptg yt-dlp || pip install requests beautifulsoup4 pillow telethon==1.46.0 yt-dlp
           command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Copy videos into releases
         env:

@@ -36,6 +36,28 @@ REL_RE = re.compile(r'https://github\.com/' + re.escape(REPO) + r'/releases/down
 X_POST = re.compile(r'^https?://(?:www\.|mobile\.)?(?:x|twitter)\.com/[A-Za-z0-9_]{1,15}/status/(\d{5,25})')
 REL_X = re.compile(r'https://github\.com/' + re.escape(REPO) + r'/releases/download/(tgv-\d{4}-\d{2})/x-(\d{5,25})-(\d{1,3})\.mp4')
 X_HOSTS = ('api.fxtwitter.com', 'video.twimg.com')
+# EXTVIDEO-v1: the original post of a reposted video is often a Facebook or Instagram reel; its video is read with yt-dlp
+# (fb-<video id>-<slot>.mp4, fbs-<share code>-<slot>.mp4, ig-<shortcode>-<slot>.mp4)
+EXT_POST = [
+    ('fb', re.compile(r'^https?://(?:www\.|m\.|web\.)?facebook\.com/(?:reel/|watch/?\?v=|[A-Za-z0-9_.-]+/videos/(?:[A-Za-z0-9_.-]+/)?)(\d{6,25})')),
+    ('fbs', re.compile(r'^https?://(?:www\.|m\.|web\.)?facebook\.com/share/[rv]/([A-Za-z0-9]{6,30})')),
+    ('ig', re.compile(r'^https?://(?:www\.)?instagram\.com/(?:[A-Za-z0-9_.]+/)?(?:reels?|p|tv)/([A-Za-z0-9_-]{5,20})')),
+]
+REL_EXT = re.compile(r'https://github\.com/' + re.escape(REPO) + r'/releases/download/(tgv-\d{4}-\d{2})/(fbs|fb|ig)-([A-Za-z0-9_-]{5,30})-(\d{1,3})\.mp4')
+def ext_url(kind, code):
+    return {'fb': 'https://www.facebook.com/watch/?v=%s', 'fbs': 'https://www.facebook.com/share/v/%s/',
+            'ig': 'https://www.instagram.com/reel/%s/'}[kind] % code
+def ext_video(kind, code, slot, dst):
+    """EXTVIDEO-v1: the slot-th video of a public Facebook / Instagram post, through yt-dlp (no login)"""
+    out = dst + '.%(ext)s'
+    r = subprocess.run(['yt-dlp', '-q', '--no-warnings', '--no-playlist' if slot == 1 else '--yes-playlist',
+                        '--playlist-items', str(slot), '-f', 'bv*[height<=1080]+ba/b[height<=1080]/bv*+ba/b',
+                        '--merge-output-format', 'mp4', '--max-filesize', str(LIMIT_IN), '-o', out, ext_url(kind, code)],
+                       capture_output=True, text=True, timeout=900)
+    got = [f for f in os.listdir(os.path.dirname(dst)) if f.startswith(os.path.basename(dst) + '.')]
+    if r.returncode != 0 or not got:
+        raise ValueError('yt-dlp: ' + ((r.stderr or r.stdout or '').strip().splitlines() or ['no video'])[-1][:200])
+    os.replace(os.path.join(os.path.dirname(dst), got[0]), dst)
 LIMIT_IN = 400 * 1024 * 1024
 SESSION = 'state/tg_release_session.enc'
 NO_FILE = 'NOFILE: '
@@ -78,7 +100,7 @@ def in_shard(name):
     if not GX_SHARD:
         return True
     i, n = (int(x) for x in GX_SHARD.split('/'))
-    m = re.match(r'link-([a-z0-9_]+)-', name) or re.match(r'x-(\d+)-', name)
+    m = re.match(r'link-([a-z0-9_]+)-', name) or re.match(r'x-(\d+)-', name) or re.match(r'(?:fbs|fb|ig)-([A-Za-z0-9_-]+)-\d+\.mp4$', name)
     key = m.group(1) if m else name
     return int(hashlib.sha1(key.encode()).hexdigest()[:8], 16) % n == i
 
@@ -133,6 +155,10 @@ def work_list(raw):
             if mx:
                 todo[(tag, 'x-%s-%d.mp4' % (mx.group(1), slot))] = ('x', mx.group(1), slot)
                 continue
+            ext = next(((k, m.group(1)) for k, rx in EXT_POST for m in [rx.match(post)] if m), None)
+            if ext:
+                todo[(tag, '%s-%s-%d.mp4' % (ext[0], ext[1], slot))] = (ext[0], ext[1], slot, 'ext')
+                continue
             ch, mid = post_parts(post)
         except Exception:
             log('WARNING: bad item ignored: ' + part[:80]); continue
@@ -150,6 +176,13 @@ def work_list(raw):
                 todo[(tag, name_of(ch, mid, slot))] = (ch, mid, slot)
                 if path != 'data.json':
                     GX_KEYS.add((tag, name_of(ch, mid, slot)))
+        for m in REL_EXT.finditer(text):
+            tag, kind, code, slot = m.group(1), m.group(2), m.group(3), int(m.group(4))
+            key = (tag, '%s-%s-%d.mp4' % (kind, code, slot))
+            if 1 <= slot <= 100 and key not in todo:
+                todo[key] = (kind, code, slot, 'ext')
+                if path != 'data.json':
+                    GX_KEYS.add(key)
         for m in REL_X.finditer(text):
             tag, sid, slot = m.group(1), m.group(2), int(m.group(3))
             if 1 <= slot <= 100 and (tag, 'x-%s-%d.mp4' % (sid, slot)) not in todo:
@@ -473,7 +506,7 @@ async def main_async():
         try:
             rel = None if dry else release(tag, create=True)
             if rel and name in rel['assets']:
-                if (item[0] != 'x' or len(item) != 3) and (tag, name) not in GX_KEYS:
+                if len(item) == 3 and item[0] != 'x' and (tag, name) not in GX_KEYS:
                     later_cover(tag, name, item, covers)
                 continue
             if (tag, name) in GX_KEYS:
@@ -484,7 +517,10 @@ async def main_async():
                 gx_fail[name] = gx_fail.get(name, 0) + 1          # cleared below when the copy works
             with tempfile.TemporaryDirectory() as tmp:
                 src, dst = os.path.join(tmp, 'in'), os.path.join(tmp, name)
-                if item[0] == 'x' and len(item) == 3:
+                if len(item) == 4 and item[3] == 'ext':
+                    log('%s/%s: %s video %d' % (tag, name, ext_url(item[0], item[1]), item[2]))
+                    ext_video(item[0], item[1], item[2], src)
+                elif item[0] == 'x' and len(item) == 3:
                     log('%s/%s: X post %s video %d' % (tag, name, item[1], item[2]))
                     x_video(item[1], item[2], src)
                 else:
@@ -507,7 +543,7 @@ async def main_async():
                     log('  dry run: %.1f MB kept in /tmp/tg_release_out' % (size / 1048576))
                 else:
                     log('  %s (%.1f MB)' % (upload(rel, name, dst), size / 1048576))
-                    if item[0] != 'x' or len(item) != 3:
+                    if len(item) == 3 and item[0] != 'x':
                         upgrade_cover(item[0], item[1], item[2], dst)
             gx_fail.pop(name, None)
             done += 1
