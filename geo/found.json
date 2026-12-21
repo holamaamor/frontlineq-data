@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:37:34Z",
+ "updated": "2026-12-21T07:37:27Z",
  "items": [
   {
    "id": "ge47117b8-8289-41fb-9c33-db56a8e01942",
@@ -201,6 +201,38 @@
    "added": "2026-12-21",
    "gc": "55e65fac-3627-41e6-a2b8-998ecad2bee9",
    "desc": "1:09 - 1:21- Ukrainian FPV attack on a vehicle with apparent drone jammers on the roof.",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2134579302771679379",
+    "https://x.com/99Dominik_/status/2134591682926481563",
+    "https://t.me/Corpsarmy/3441",
+    "https://www.facebook.com/watch/?v=1473361731129958"
+   ]
+  },
+  {
+   "id": "g455b3a2d-5479-4bc0-b44c-18bd30d21fc3",
+   "url": "https://x.com/Kukulkan415/status/2134669421058920890",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "105th Seperate Territorial Defense Brigade",
+   "unit_tr": "",
+   "place": "Luhivka",
+   "oblast": "Sumy",
+   "lat": 50.47132,
+   "lon": 35.498795,
+   "coords_text": "50.47132, 35.498795",
+   "plus": "9G2QFFCX+GG",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/Corpsarmy/3441",
+    "https://x.com/PuenteUribarri/status/2134579302771679379",
+    "https://x.com/99Dominik_/status/2134591682926481563",
+    "https://www.facebook.com/watch/?v=1473361731129958",
+    "https://geoconfirmed.org/ukraine/455b3a2d-5479-4bc0-b44c-18bd30d21fc3"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "455b3a2d-5479-4bc0-b44c-18bd30d21fc3",
+   "desc": "2:56 - Molniya intercepted.",
    "src": [
     "https://x.com/PuenteUribarri/status/2134579302771679379",
     "https://x.com/99Dominik_/status/2134591682926481563",
