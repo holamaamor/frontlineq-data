@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:37:15Z",
+ "updated": "2026-12-21T02:37:34Z",
  "items": [
   {
    "id": "ge47117b8-8289-41fb-9c33-db56a8e01942",
@@ -27,6 +27,38 @@
    "src": [
     "https://x.com/Vlad_23456/status/2134338313247133878",
     "https://t.me/ab3army/7753"
+   ]
+  },
+  {
+   "id": "gd2d43fd3-efa9-44de-8273-7f32cc302c64",
+   "url": "https://x.com/Kukulkan415/status/2134641234530402489",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "105th Seperate Territorial Defense Brigade",
+   "unit_tr": "",
+   "place": "Grayvoron (Russia)",
+   "oblast": "Belgorod",
+   "lat": 50.486477,
+   "lon": 35.662947,
+   "coords_text": "50.486477, 35.662947",
+   "plus": "9G2QFMP7+H5",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/Corpsarmy/3441",
+    "https://x.com/PuenteUribarri/status/2134579302771679379",
+    "https://x.com/99Dominik_/status/2134591682926481563",
+    "https://www.facebook.com/watch/?v=1473361731129958",
+    "https://geoconfirmed.org/ukraine/d2d43fd3-efa9-44de-8273-7f32cc302c64"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "d2d43fd3-efa9-44de-8273-7f32cc302c64",
+   "desc": "0:57 - 1:02 - Ukrainian FPV attack on a pair of Russian soldiers.",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2134579302771679379",
+    "https://x.com/99Dominik_/status/2134591682926481563",
+    "https://t.me/Corpsarmy/3441",
+    "https://www.facebook.com/watch/?v=1473361731129958"
    ]
   },
   {
@@ -111,6 +143,101 @@
    "src": [
     "https://x.com/Vlad_23456/status/2134338313247133878",
     "https://t.me/ab3army/7753"
+   ]
+  },
+  {
+   "id": "g5e83c301-4aa2-4d1d-a325-c805397ab5d3",
+   "url": "https://x.com/99Dominik_/status/2134590884675256437",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "105th Seperate Territorial Defense Brigade",
+   "unit_tr": "",
+   "place": "Zamost'e (Russia)",
+   "oblast": "Belgorod",
+   "lat": 50.503392,
+   "lon": 35.648304,
+   "coords_text": "50.503392, 35.648304",
+   "plus": "9G2QGJ3X+98",
+   "geolocator": "99Dominik_",
+   "links": [
+    "https://t.me/Corpsarmy/3441",
+    "https://x.com/Kukulkan415/status/2052124940149588206",
+    "https://x.com/99Dominik_/status/2134591682926481563",
+    "https://www.facebook.com/watch/?v=1473361731129958",
+    "https://geoconfirmed.org/ukraine/5e83c301-4aa2-4d1d-a325-c805397ab5d3"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "5e83c301-4aa2-4d1d-a325-c805397ab5d3",
+   "desc": "1:35-2:17 - A Russian Ural truck in a Barn was destroyed by Ukrainian FPV drones.",
+   "src": [
+    "https://x.com/99Dominik_/status/2134591682926481563",
+    "https://t.me/Corpsarmy/3441",
+    "https://www.facebook.com/watch/?v=1473361731129958"
+   ]
+  },
+  {
+   "id": "g55e65fac-3627-41e6-a2b8-998ecad2bee9",
+   "url": "https://x.com/Kukulkan415/status/2134649440992628775",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "105th Seperate Territorial Defense Brigade",
+   "unit_tr": "",
+   "place": "Grayvoron (Russia)",
+   "oblast": "Belgorod",
+   "lat": 50.481038,
+   "lon": 35.683684,
+   "coords_text": "50.481038, 35.683684",
+   "plus": "9G2QFMJM+CF",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/Corpsarmy/3441",
+    "https://x.com/PuenteUribarri/status/2134579302771679379",
+    "https://x.com/99Dominik_/status/2134591682926481563",
+    "https://www.facebook.com/watch/?v=1473361731129958",
+    "https://geoconfirmed.org/ukraine/55e65fac-3627-41e6-a2b8-998ecad2bee9"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "55e65fac-3627-41e6-a2b8-998ecad2bee9",
+   "desc": "1:09 - 1:21- Ukrainian FPV attack on a vehicle with apparent drone jammers on the roof.",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2134579302771679379",
+    "https://x.com/99Dominik_/status/2134591682926481563",
+    "https://t.me/Corpsarmy/3441",
+    "https://www.facebook.com/watch/?v=1473361731129958"
+   ]
+  },
+  {
+   "id": "g3aba308a-7d28-4bbb-b5fe-e0c2a17d8212",
+   "url": "https://x.com/Kukulkan415/status/2134666592591990879",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "105th Seperate Territorial Defense Brigade",
+   "unit_tr": "",
+   "place": "Rozhdestvenka (Russia)",
+   "oblast": "",
+   "lat": 50.536254,
+   "lon": 35.499243,
+   "coords_text": "50.536254, 35.499243",
+   "plus": "9G2QGFPX+GM",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/Corpsarmy/3441",
+    "https://x.com/PuenteUribarri/status/2134579302771679379",
+    "https://x.com/99Dominik_/status/2134591682926481563",
+    "https://www.facebook.com/watch/?v=1473361731129958",
+    "https://geoconfirmed.org/ukraine/3aba308a-7d28-4bbb-b5fe-e0c2a17d8212"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "3aba308a-7d28-4bbb-b5fe-e0c2a17d8212",
+   "desc": "2:30-2:42 - Ukrainian FPV attack on bottled fuel supplies.",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2134579302771679379",
+    "https://x.com/99Dominik_/status/2134591682926481563",
+    "https://t.me/Corpsarmy/3441",
+    "https://www.facebook.com/watch/?v=1473361731129958"
    ]
   },
   {
@@ -621,6 +748,34 @@
    "src": [
     "https://x.com/moklasen/status/2134067198566232298",
     "https://t.me/wilddivision82/360"
+   ]
+  },
+  {
+   "id": "g8841bb04-d960-4cf9-8da5-3b135788015e",
+   "url": "https://x.com/richardzai38580/status/2134570304227733783",
+   "date": "2026-12-18",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Dobropillya",
+   "oblast": "Donetsk",
+   "lat": 48.486867,
+   "lon": 37.100599,
+   "coords_text": "48.486867, 37.100599",
+   "plus": "8GWVF4P2+P6",
+   "geolocator": "richardzai38580",
+   "links": [
+    "https://t.me/btr80/43526",
+    "https://x.com/franfran2424/status/2134581322521944081",
+    "https://geoconfirmed.org/ukraine/8841bb04-d960-4cf9-8da5-3b135788015e"
+   ],
+   "side": "ua",
+   "added": "2026-12-21",
+   "gc": "8841bb04-d960-4cf9-8da5-3b135788015e",
+   "desc": "Ukrainian soldiers hit by FPV strikes.",
+   "src": [
+    "https://x.com/franfran2424/status/2134581322521944081",
+    "https://t.me/btr80/43526"
    ]
   },
   {
