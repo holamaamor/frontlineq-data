@@ -260,7 +260,8 @@ def video_url(ch, mid, slot):
         raise ValueError('post unavailable or not public')
     players = root.select('.tgme_widget_message_video_player, .tgme_widget_message_roundvideo_player')
     if len(players) < slot:
-        raise ValueError('the post has %d video(s), slot %d asked' % (len(players), slot))
+        # ORIGSRC-v1: channels with the web preview turned off, and album posts, show no player on the web — ask MTProto
+        raise ValueError(NO_FILE + 'the post shows %d video(s) on the web, slot %d asked' % (len(players), slot))
     v = players[slot - 1].find('video')
     u = asset_url(v.get('src')) if v else ''
     if not u:
