@@ -1,0 +1,24 @@
+name: Deploy the media Worker
+# CDNROUTE-v1: cloudflare/media/worker.js → the frontlines-media Worker (serves the R2 bucket on workers.dev).
+on:
+  push:
+    branches: [main]
+    paths: ['cloudflare/media/**', '.github/workflows/cf-worker.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: cloudflare
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: cloudflare/media
+          command: deploy
