@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:42:16Z",
+ "updated": "2026-12-22T07:35:52Z",
  "items": [
   {
    "id": "gfaa5822e-1fc0-436f-9e88-6328d11615a9",
@@ -57,6 +57,65 @@
     "https://x.com/99Dominik_/status/2134672079769219559",
     "https://www.youtube.com/watch?v=7eFciJ_Y0Lo",
     "https://suspilne.media/kherson/1466649-prikolno-i-svidko-veteran-ato-rozpoviv-ak-pokinuv-okupovani-oleski-na-hersonsini-trimaucis-za-dron/"
+   ]
+  },
+  {
+   "id": "g554d82c1-82e8-4a93-8b4a-63621af5059a",
+   "url": "https://x.com/blinzka/status/2135157706201907578",
+   "date": "2026-12-21",
+   "time": "",
+   "unit": "2nd Mechanized Battalion of the 47th Mechanized Brigade \"Magura\"",
+   "unit_tr": "",
+   "place": "Yunakivka",
+   "oblast": "Sumy",
+   "lat": 51.12821,
+   "lon": 35.02748,
+   "coords_text": "51.12821, 35.02748",
+   "plus": "9G3Q42HG+7X",
+   "geolocator": "blinzka",
+   "links": [
+    "https://t.me/brygada47/2801",
+    "https://x.com/PuenteUribarri/status/2135063695076024476",
+    "https://geoconfirmed.org/ukraine/554d82c1-82e8-4a93-8b4a-63621af5059a"
+   ],
+   "side": "ua",
+   "added": "2026-12-22",
+   "gc": "554d82c1-82e8-4a93-8b4a-63621af5059a",
+   "desc": "0:43-0:58 - Rough location - Strikes on Russian soldiers by the 2nd mechanized battalion of the 47th mechanized brigade 'Magura' of Ukraine.",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2135063695076024476",
+    "https://t.me/brygada47/2801"
+   ]
+  },
+  {
+   "id": "g4482965a-c1fd-482d-9574-9eadd30bda68",
+   "url": "https://x.com/blinzka/status/2134999710310273319",
+   "date": "2026-12-21",
+   "time": "",
+   "unit": "68th Arsenal",
+   "unit_tr": "",
+   "place": "Sovetskii (Russia)",
+   "oblast": "North Ossetia–Alania Republic",
+   "lat": 43.73978,
+   "lon": 44.52391,
+   "coords_text": "43.73978, 44.52391",
+   "plus": "8HM6PGQF+WH",
+   "geolocator": "blinzka",
+   "links": [
+    "https://bsky.app/profile/blinzka.bsky.social/post/3n56mcnxe2s2i",
+    "https://united24media.com/war-in-ukraine/drones-target-russias-largest-caucasus-arsenal-a-key-hub-for-north-korean-ammunition-25404",
+    "https://censor.net/en/news/4039707/68th-grau-ammunition-depot-has-been-attacked-in-north-ossetia-near-mozdok",
+    "https://geoconfirmed.org/ukraine/4482965a-c1fd-482d-9574-9eadd30bda68"
+   ],
+   "side": "ua",
+   "added": "2026-12-22",
+   "gc": "4482965a-c1fd-482d-9574-9eadd30bda68",
+   "desc": "Area grid - A fire has been recorded at Russia's 68th Arsenal which stores explosive material after a reported strike.",
+   "src": [
+    "https://bsky.app/profile/blinzka.bsky.social/post/3n56mcnxe2s2i",
+    "https://x.com/blinzka/status/2134999710310273319",
+    "https://united24media.com/war-in-ukraine/drones-target-russias-largest-caucasus-arsenal-a-key-hub-for-north-korean-ammunition-25404",
+    "https://censor.net/en/news/4039707/68th-grau-ammunition-depot-has-been-attacked-in-north-ossetia-near-mozdok"
    ]
   },
   {
