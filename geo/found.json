@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-22T07:35:52Z",
+ "updated": "2026-12-22T12:36:43Z",
  "items": [
+  {
+   "id": "g80efbbc2-54b1-4035-b8ef-902cf823e500",
+   "url": "https://x.com/klinger66/status/2135311914167062791",
+   "date": "2026-12-22",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Prymorske",
+   "oblast": "Kherson",
+   "lat": 46.08741,
+   "lon": 32.443684,
+   "coords_text": "46.08741, 32.443684",
+   "plus": "8GRJ3CPV+XF",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/ssternenko/67545",
+    "https://x.com/cyber_boroshno/status/2135300808392470935",
+    "https://x.com/sternenko/status/2135306710428590155",
+    "https://x.com/ZelenskyyUa/status/2135297692909687087",
+    "https://geoconfirmed.org/ukraine/80efbbc2-54b1-4035-b8ef-902cf823e500"
+   ],
+   "side": "ua",
+   "added": "2026-12-22",
+   "gc": "80efbbc2-54b1-4035-b8ef-902cf823e500",
+   "desc": "First visual confirmation of FP-7 Ballistic missile use.",
+   "src": [
+    "https://x.com/sternenko/status/2135306710428590155",
+    "https://x.com/ZelenskyyUa/status/2135297692909687087",
+    "https://t.me/ssternenko/67545"
+   ]
+  },
   {
    "id": "gfaa5822e-1fc0-436f-9e88-6328d11615a9",
    "url": "https://x.com/99Dominik_/status/2135027194871284094",
@@ -57,6 +88,61 @@
     "https://x.com/99Dominik_/status/2134672079769219559",
     "https://www.youtube.com/watch?v=7eFciJ_Y0Lo",
     "https://suspilne.media/kherson/1466649-prikolno-i-svidko-veteran-ato-rozpoviv-ak-pokinuv-okupovani-oleski-na-hersonsini-trimaucis-za-dron/"
+   ]
+  },
+  {
+   "id": "g877fee6a-03fc-4506-93e9-e644cf42c5c4",
+   "url": "https://x.com/99Dominik_/status/2135060510848536832",
+   "date": "2026-12-21",
+   "time": "",
+   "unit": "4th Special Purpose Detachment \"Omega 4\"",
+   "unit_tr": "",
+   "place": "Kramatorsk",
+   "oblast": "Donetsk",
+   "lat": 48.741593,
+   "lon": 37.524949,
+   "coords_text": "48.741593, 37.524949",
+   "plus": "8GWVPGRF+JX",
+   "geolocator": "99Dominik_",
+   "links": [
+    "https://t.me/Centr_omega_NGU/11561",
+    "https://x.com/99Dominik_/status/2135061153315451300",
+    "https://geoconfirmed.org/ukraine/877fee6a-03fc-4506-93e9-e644cf42c5c4"
+   ],
+   "side": "ua",
+   "added": "2026-12-22",
+   "gc": "877fee6a-03fc-4506-93e9-e644cf42c5c4",
+   "desc": "0:38-0:58 - An injured dog was evacuated by an UGV from the 4th Special Purpose Detachment \"Omega 4\"",
+   "src": [
+    "https://x.com/99Dominik_/status/2135061153315451300",
+    "https://t.me/Centr_omega_NGU/11561"
+   ]
+  },
+  {
+   "id": "g5b24e88b-1094-4d74-aa60-e905fe7d0dc7",
+   "url": "https://x.com/meowqai/status/2135008880488816696",
+   "date": "2026-12-21",
+   "time": "",
+   "unit": "5th Special Purpose Detachment 'Omega 5\"",
+   "unit_tr": "",
+   "place": "Yablunivka",
+   "oblast": "Donetsk",
+   "lat": 48.42005,
+   "lon": 37.5982,
+   "coords_text": "48.42005, 37.5982",
+   "plus": "8GWVCHCX+27",
+   "geolocator": "meowqai",
+   "links": [
+    "https://t.me/Centr_omega_NGU/11566",
+    "https://geoconfirmed.org/ukraine/5b24e88b-1094-4d74-aa60-e905fe7d0dc7"
+   ],
+   "side": "ua",
+   "added": "2026-12-22",
+   "gc": "5b24e88b-1094-4d74-aa60-e905fe7d0dc7",
+   "desc": "0:20 - The UA Omega 5th special purpose unit of the National Guard attacked RU rocket artillery in Yablunivka, Donetska Region, Ukraine.",
+   "src": [
+    "https://x.com/meowqai/status/2135008880488816696",
+    "https://t.me/Centr_omega_NGU/11566"
    ]
   },
   {
