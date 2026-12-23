@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-23T07:37:44Z",
+ "updated": "2026-12-23T12:37:36Z",
  "items": [
+  {
+   "id": "gfc563b7a-c696-4003-912d-de600a66ec92",
+   "url": "https://x.com/RoadtoMars9/status/2135492124397412528",
+   "date": "2026-12-22",
+   "time": "",
+   "unit": "152nd Jaeger Brigade",
+   "unit_tr": "",
+   "place": "Serhiivka",
+   "oblast": "Donetsk",
+   "lat": 48.30591,
+   "lon": 36.936169,
+   "coords_text": "48.30591, 36.936169",
+   "plus": "8GWR8W4P+9F",
+   "geolocator": "RoadtoMars9",
+   "links": [
+    "https://t.me/AK9_ZSU/2316",
+    "https://www.instagram.com/reel/DhQjx9ex-k0/",
+    "https://geoconfirmed.org/ukraine/fc563b7a-c696-4003-912d-de600a66ec92"
+   ],
+   "side": "ua",
+   "added": "2026-12-23",
+   "gc": "fc563b7a-c696-4003-912d-de600a66ec92",
+   "desc": "A Ukrainian UGV with a machine gun from the 152nd Jaeger Brigade shot and killed a russian soldier in the southeast of Serhiivka, Donetsk oblast.",
+   "src": [
+    "https://t.me/AK9_ZSU/2316",
+    "https://www.instagram.com/reel/DhQjx9ex-k0/"
+   ]
+  },
   {
    "id": "g80efbbc2-54b1-4035-b8ef-902cf823e500",
    "url": "https://x.com/klinger66/status/2135311914167062791",
@@ -119,6 +147,36 @@
    ]
   },
   {
+   "id": "g5e80e518-d2ce-4030-a6d0-b22ff3434629",
+   "url": "https://x.com/klinger66/status/2135680324302729241",
+   "date": "2026-12-21",
+   "time": "",
+   "unit": "414th Separate Unmanned Systems Brigade \"Birds of the Magyar\", 92nd Separate Assault Brigade named after Koshovyi Otaman",
+   "unit_tr": "",
+   "place": "Mala Tokmachka",
+   "oblast": "Zaporizhia",
+   "lat": 47.519668,
+   "lon": 35.955796,
+   "coords_text": "47.519668, 35.955796",
+   "plus": "8GVQGX94+V8",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/armycorps17/2183",
+    "https://x.com/GirkinGirkin/status/2135279232326533412",
+    "https://www.facebook.com/watch/?v=1197674509269965",
+    "https://geoconfirmed.org/ukraine/5e80e518-d2ce-4030-a6d0-b22ff3434629"
+   ],
+   "side": "ua",
+   "added": "2026-12-23",
+   "gc": "5e80e518-d2ce-4030-a6d0-b22ff3434629",
+   "desc": "0:36-0:42 - FPV attack on a Russian soldier.",
+   "src": [
+    "https://x.com/GirkinGirkin/status/2135279232326533412",
+    "https://www.facebook.com/watch/?v=1197674509269965",
+    "https://t.me/armycorps17/2183"
+   ]
+  },
+  {
    "id": "g5b24e88b-1094-4d74-aa60-e905fe7d0dc7",
    "url": "https://x.com/meowqai/status/2135008880488816696",
    "date": "2026-12-21",
@@ -202,6 +260,66 @@
     "https://x.com/blinzka/status/2134999710310273319",
     "https://united24media.com/war-in-ukraine/drones-target-russias-largest-caucasus-arsenal-a-key-hub-for-north-korean-ammunition-25404",
     "https://censor.net/en/news/4039707/68th-grau-ammunition-depot-has-been-attacked-in-north-ossetia-near-mozdok"
+   ]
+  },
+  {
+   "id": "g25421e1b-67e4-4df1-9bcb-65e5878bf391",
+   "url": "https://x.com/moklasen/status/2135324141217607897",
+   "date": "2026-12-21",
+   "time": "",
+   "unit": "414th Separate Unmanned Systems Brigade \"Birds of the Magyar\", 92nd Separate Assault Brigade named after Koshovyi Otaman",
+   "unit_tr": "",
+   "place": "Mala Tokmachka",
+   "oblast": "Zaporizhia",
+   "lat": 47.519162,
+   "lon": 35.960133,
+   "coords_text": "47.519162, 35.960133",
+   "plus": "8GVQGX96+M3",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/armycorps17/2183",
+    "https://x.com/GirkinGirkin/status/2135279232326533412",
+    "https://www.facebook.com/watch/?v=1197674509269965",
+    "https://geoconfirmed.org/ukraine/25421e1b-67e4-4df1-9bcb-65e5878bf391"
+   ],
+   "side": "ua",
+   "added": "2026-12-23",
+   "gc": "25421e1b-67e4-4df1-9bcb-65e5878bf391",
+   "desc": "0:00-0:15 - Russian MRAP destroyed in attack on Mala Tokmachka",
+   "src": [
+    "https://x.com/GirkinGirkin/status/2135279232326533412",
+    "https://www.facebook.com/watch/?v=1197674509269965",
+    "https://t.me/armycorps17/2183"
+   ]
+  },
+  {
+   "id": "g0e067163-20b6-4544-b855-ac4d27148b5c",
+   "url": "https://x.com/klinger66/status/2135680324302729241",
+   "date": "2026-12-21",
+   "time": "",
+   "unit": "414th Separate Unmanned Systems Brigade \"Birds of the Magyar\", 92nd Separate Assault Brigade named after Koshovyi Otaman",
+   "unit_tr": "",
+   "place": "Mala Tokmachka",
+   "oblast": "Zaporizhia",
+   "lat": 47.521662,
+   "lon": 35.949991,
+   "coords_text": "47.521662, 35.949991",
+   "plus": "8GVQGWCX+MX",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/armycorps17/2183",
+    "https://x.com/GirkinGirkin/status/2135279232326533412",
+    "https://www.facebook.com/watch/?v=1197674509269965",
+    "https://geoconfirmed.org/ukraine/0e067163-20b6-4544-b855-ac4d27148b5c"
+   ],
+   "side": "ua",
+   "added": "2026-12-23",
+   "gc": "0e067163-20b6-4544-b855-ac4d27148b5c",
+   "desc": "0:36-0:42 - FPV attack on a Russian soldier.",
+   "src": [
+    "https://x.com/GirkinGirkin/status/2135279232326533412",
+    "https://www.facebook.com/watch/?v=1197674509269965",
+    "https://t.me/armycorps17/2183"
    ]
   },
   {
