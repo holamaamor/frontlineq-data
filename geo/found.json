@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:37:36Z",
+ "updated": "2026-12-23T17:39:28Z",
  "items": [
   {
    "id": "gfc563b7a-c696-4003-912d-de600a66ec92",
@@ -27,6 +27,35 @@
    "src": [
     "https://t.me/AK9_ZSU/2316",
     "https://www.instagram.com/reel/DhQjx9ex-k0/"
+   ]
+  },
+  {
+   "id": "g85549b35-a22f-4dc9-9441-70a66043627c",
+   "url": "https://x.com/GeoConfirmed/status/2135746599666024449",
+   "date": "2026-12-22",
+   "time": "",
+   "unit": "425th Assault Regiment \"Skala\"",
+   "unit_tr": "",
+   "place": "Dachne",
+   "oblast": "Dnipropetrovsk",
+   "lat": 48.049371,
+   "lon": 36.813865,
+   "coords_text": "48.049371, 36.813865",
+   "plus": "8GWR2RX7+PG",
+   "geolocator": "GeoConfirmed",
+   "links": [
+    "https://t.me/skala425/1048",
+    "https://x.com/klinger66/status/2135728110322471379",
+    "https://x.com/Skelya425/status/2135456475602669980",
+    "https://geoconfirmed.org/ukraine/85549b35-a22f-4dc9-9441-70a66043627c"
+   ],
+   "side": "ua",
+   "added": "2026-12-23",
+   "gc": "85549b35-a22f-4dc9-9441-70a66043627c",
+   "desc": "0:49-1:03 - Two Russian Soldiers hit by FPV",
+   "src": [
+    "https://x.com/Skelya425/status/2135456475602669980",
+    "https://t.me/skala425/1048"
    ]
   },
   {
