@@ -1,6 +1,190 @@
 {
- "updated": "2026-12-23T17:39:28Z",
+ "updated": "2026-12-23T21:36:59Z",
  "items": [
+  {
+   "id": "gf2dda216-e7e6-47e0-8c4f-f39c2d1c386a",
+   "url": "https://x.com/GeoConfirmed/status/2135847316443578812",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "UNK",
+   "unit_tr": "",
+   "place": "Rostov-on-Don (Russia)",
+   "oblast": "Rostov",
+   "lat": 47.28793,
+   "lon": 39.75264,
+   "coords_text": "47.28793, 39.75264",
+   "plus": "8GVX7QQ3+53",
+   "geolocator": "GeoConfirmed",
+   "links": [
+    "https://t.me/exilenova_plus/36280",
+    "https://x.com/blinzka/status/2135818873027072262",
+    "https://x.com/Exilenova_plus/status/2135811261363638500",
+    "https://geoconfirmed.org/ukraine/f2dda216-e7e6-47e0-8c4f-f39c2d1c386a"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "f2dda216-e7e6-47e0-8c4f-f39c2d1c386a",
+   "desc": "Point of view - A fire in Rostov after a reported Ukrainian attack.",
+   "src": [
+    "https://x.com/Exilenova_plus/status/2135811261363638500",
+    "https://t.me/exilenova_plus/36280"
+   ]
+  },
+  {
+   "id": "gef128ea3-b0ba-408f-84c9-b9a795671f61",
+   "url": "https://x.com/klinger66/status/2135680324302729241",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "414th Separate Unmanned Systems Brigade \"Birds of the Magyar\", 413th Unmanned Systems Regiment \"RAID\" \"РЕЙД\", 65th Mecha",
+   "unit_tr": "",
+   "place": "Novodanylivka",
+   "oblast": "Zaporizhia",
+   "lat": 47.499624,
+   "lon": 35.871172,
+   "coords_text": "47.499624, 35.871172",
+   "plus": "8GVQFVXC+RF",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/raid_413/2310",
+    "https://x.com/moklasen/status/2135838795085836654",
+    "https://x.com/markito0171/status/2135831022377836871",
+    "https://www.facebook.com/watch/?v=1747773683383826",
+    "https://x.com/moklasen/status/2135839026967900513",
+    "https://geoconfirmed.org/ukraine/ef128ea3-b0ba-408f-84c9-b9a795671f61"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "ef128ea3-b0ba-408f-84c9-b9a795671f61",
+   "desc": "0:29 - Smoking Russian armoured vehicle presumably damaged/destroyed (red)",
+   "src": [
+    "https://x.com/markito0171/status/2135831022377836871",
+    "https://www.facebook.com/watch/?v=1747773683383826",
+    "https://x.com/moklasen/status/2135839026967900513",
+    "https://t.me/raid_413/2310"
+   ]
+  },
+  {
+   "id": "ga0f35b6d-ef74-46f2-924d-c3e0759039eb",
+   "url": "https://x.com/klinger66/status/2135839238281109862",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "414th Separate Unmanned Systems Brigade \"Birds of the Magyar\", 65th Mechanized Brigade , 92nd Separate Assault Brigade n",
+   "unit_tr": "",
+   "place": "Mala Tokmachka",
+   "oblast": "Zaporizhia",
+   "lat": 47.534645,
+   "lon": 35.872101,
+   "coords_text": "47.534645, 35.872101",
+   "plus": "8GVQGVMC+VR",
+   "geolocator": "klinger66",
+   "links": [
+    "https://x.com/Majakovsk73/status/2135839317813539254",
+    "https://x.com/markito0171/status/2135831022377836871",
+    "https://www.facebook.com/watch/?v=1747773683383826",
+    "https://geoconfirmed.org/ukraine/a0f35b6d-ef74-46f2-924d-c3e0759039eb"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "a0f35b6d-ef74-46f2-924d-c3e0759039eb",
+   "desc": "0:14 - AFV hit by FPV",
+   "src": [
+    "https://x.com/markito0171/status/2135831022377836871",
+    "https://www.facebook.com/watch/?v=1747773683383826"
+   ]
+  },
+  {
+   "id": "g8a349377-5767-45c2-aac2-25dba28dc19c",
+   "url": "https://x.com/moklasen/status/2135838795085836654",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "413th Unmanned Systems Regiment \"RAID\" \"РЕЙД\"",
+   "unit_tr": "",
+   "place": "Novodanylivka",
+   "oblast": "Zaporizhia",
+   "lat": 47.50037,
+   "lon": 35.87103,
+   "coords_text": "47.50037, 35.87103",
+   "plus": "8GVQGV2C+4C",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/raid_413/2310",
+    "https://x.com/klinger66/status/2135680324302729241",
+    "https://x.com/413_raid/status/2135835602507505881",
+    "https://x.com/moklasen/status/2135839026967900513",
+    "https://geoconfirmed.org/ukraine/8a349377-5767-45c2-aac2-25dba28dc19c"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "8a349377-5767-45c2-aac2-25dba28dc19c",
+   "desc": "0:06 - dismounted infantry hit by FPV",
+   "src": [
+    "https://x.com/413_raid/status/2135835602507505881",
+    "https://x.com/moklasen/status/2135839026967900513",
+    "https://t.me/raid_413/2310"
+   ]
+  },
+  {
+   "id": "g6a4849df-4663-465f-9787-8e6b237c5276",
+   "url": "https://x.com/GeoConfirmed/status/2135847316443578812",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "UNK",
+   "unit_tr": "",
+   "place": "Rostov-on-Don (Russia)",
+   "oblast": "Rostov",
+   "lat": 47.24986,
+   "lon": 39.74163,
+   "coords_text": "47.24986, 39.74163",
+   "plus": "8GVX7P2R+3J",
+   "geolocator": "GeoConfirmed",
+   "links": [
+    "https://t.me/exilenova_plus/36280",
+    "https://x.com/blinzka/status/2135830575047233920",
+    "https://x.com/Exilenova_plus/status/2135811261363638500",
+    "https://geoconfirmed.org/ukraine/6a4849df-4663-465f-9787-8e6b237c5276"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "6a4849df-4663-465f-9787-8e6b237c5276",
+   "desc": "Point of view - Smoke rises in Rostov after a reported Ukrainian attack.",
+   "src": [
+    "https://x.com/Exilenova_plus/status/2135811261363638500",
+    "https://t.me/exilenova_plus/36280"
+   ]
+  },
+  {
+   "id": "g137550b5-817b-446f-aa39-4b6691517ac5",
+   "url": "https://x.com/klinger66/status/2135680324302729241",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "414th Separate Unmanned Systems Brigade \"Birds of the Magyar\", 413th Unmanned Systems Regiment \"RAID\" \"РЕЙД\", 65th Mecha",
+   "unit_tr": "",
+   "place": "Novodanylivka",
+   "oblast": "Zaporizhia",
+   "lat": 47.5005,
+   "lon": 35.87115,
+   "coords_text": "47.5005, 35.87115",
+   "plus": "8GVQGV2C+5F",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/raid_413/2310",
+    "https://x.com/moklasen/status/2135838795085836654",
+    "https://x.com/markito0171/status/2135831022377836871",
+    "https://www.facebook.com/watch/?v=1747773683383826",
+    "https://x.com/moklasen/status/2135839026967900513",
+    "https://geoconfirmed.org/ukraine/137550b5-817b-446f-aa39-4b6691517ac5"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "137550b5-817b-446f-aa39-4b6691517ac5",
+   "desc": "0:29 - Smoking Russian armoured vehicle presumably damaged/destroyed (yellow)",
+   "src": [
+    "https://x.com/markito0171/status/2135831022377836871",
+    "https://www.facebook.com/watch/?v=1747773683383826",
+    "https://x.com/moklasen/status/2135839026967900513",
+    "https://t.me/raid_413/2310"
+   ]
+  },
   {
    "id": "gfc563b7a-c696-4003-912d-de600a66ec92",
    "url": "https://x.com/RoadtoMars9/status/2135492124397412528",
@@ -12928,65 +13112,6 @@
    "src": [
     "https://x.com/Magyargeo56/status/2114265359972975053",
     "https://t.me/supernova_plus/61968"
-   ]
-  },
-  {
-   "id": "gc9159138-ccad-46b7-bab9-8301789d339b",
-   "url": "https://x.com/GeoConfirmed/status/2114011901621375480",
-   "date": "2026-10-24",
-   "time": "",
-   "unit": "Unmanned Systems Battalion \"Slasher\" / \"Rubaka\"",
-   "unit_tr": "",
-   "place": "Rohove",
-   "oblast": "Luhansk",
-   "lat": 49.616917,
-   "lon": 39.083691,
-   "coords_text": "49.616917, 39.083691",
-   "plus": "8GXXJ38M+QF",
-   "geolocator": "GeoConfirmed",
-   "links": [
-    "https://t.me/rubaka_77/352",
-    "https://x.com/99Dominik_/status/2113975184629576110",
-    "https://x.com/99Dominik_/status/2113975429736661159",
-    "https://geoconfirmed.org/ukraine/c9159138-ccad-46b7-bab9-8301789d339b"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "c9159138-ccad-46b7-bab9-8301789d339b",
-   "desc": "A Ukrainian drone attacked a truck packed with Russian soldiers that was part of a column consisting of 3 different packed trucks.",
-   "src": [
-    "https://x.com/99Dominik_/status/2113975429736661159",
-    "https://t.me/rubaka_77/352"
-   ]
-  },
-  {
-   "id": "gb210539e-9097-4b7b-9954-ba05a9dd65e4",
-   "url": "https://x.com/blinzka/status/2114082370236170526",
-   "date": "2026-10-24",
-   "time": "",
-   "unit": "Battalion \"Signum\"",
-   "unit_tr": "",
-   "place": "Neshcheretove",
-   "oblast": "Luhansk",
-   "lat": 49.41911,
-   "lon": 38.80735,
-   "coords_text": "49.41911, 38.80735",
-   "plus": "8GXWCR94+JW",
-   "geolocator": "blinzka",
-   "links": [
-    "https://t.me/umftteam/1152",
-    "https://x.com/PuenteUribarri/status/2113915654000546109",
-    "https://www.instagram.com/signum_59/reel/De3vBxhhHHT/",
-    "https://geoconfirmed.org/ukraine/b210539e-9097-4b7b-9954-ba05a9dd65e4"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "b210539e-9097-4b7b-9954-ba05a9dd65e4",
-   "desc": "0:00-0:13 - A tanker truck is hit with a crowdfunded drone by the Signum battalion of the 59th brigade of Ukraine.",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2113915654000546109",
-    "https://www.instagram.com/signum_59/reel/De3vBxhhHHT/",
-    "https://t.me/umftteam/1152"
    ]
   }
  ]
