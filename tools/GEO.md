@@ -79,3 +79,12 @@ edited one becomes an ordinary event, a deleted one goes into data.json `gxGone`
   Akhmat Snow, Veles, Whale) or by unit + area + dates (Vivaldi: 3rd Corps units, Zapad, from 2026-09-15; Veles: Khartiia, ≤35 km of
   Kupiansk, 15 Oct–30 Nov; Whale: Air Assault units on the Oleksandrivka direction, 29 Jan–4 Dec 2026); otherwise the owner's generic
   categories by event type (Middle/Deep Strike, SEAD/DEAD, Counter-battery, Raid, Reconnaissance, Assault/Defensive operation).
+
+## EDGEO-v2 (2026-12-23)
+Saved records got the fixes the editor's GEO BOX / QUICK ADD form now makes:
+- a geolocator's X repost as main source → the original it names (YouTube / Facebook / Instagram); the repost goes under
+  Extra sources. A unit's own X account (OFFICIAL_X or a handle the site's unit list knows) stays the main source.
+- YouTube media start where GeoConfirmed's clip starts (`&t=<s>s`; the site's player turns it into `start=`).
+- empty unit (or "—") → GeoConfirmed's unit, in the site's own spelling when the unit list knows it.
+- Facebook / Instagram videos: the release address waits in the record's `_origVideo` field; the tg-release sweep
+  copies it, then it replaces the X copy in `media`.
