@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:36:36Z",
+ "updated": "2026-12-24T12:36:57Z",
  "items": [
   {
    "id": "g0f194836-3436-49de-b66e-9a54f7f604e3",
@@ -118,6 +118,62 @@
     "https://www.facebook.com/watch/?v=1747773683383826",
     "https://x.com/moklasen/status/2135839026967900513",
     "https://t.me/raid_413/2310"
+   ]
+  },
+  {
+   "id": "geceb5cfc-03db-4f2f-ac4b-bb484f9f2188",
+   "url": "https://x.com/klinger66/status/2136026360112111636",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "65th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.456505,
+   "lon": 35.81988,
+   "coords_text": "47.456505, 35.81988",
+   "plus": "8GVQFR49+JX",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/ombr65/975",
+    "https://x.com/PuenteUribarri/status/2135807667394208057",
+    "https://geoconfirmed.org/ukraine/eceb5cfc-03db-4f2f-ac4b-bb484f9f2188"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "eceb5cfc-03db-4f2f-ac4b-bb484f9f2188",
+   "desc": "0:30 - Wreck of a light vehicle of unknown provenance visible",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2135807667394208057",
+    "https://t.me/ombr65/975"
+   ]
+  },
+  {
+   "id": "ge35479e5-090a-4e44-a915-4e5b6cf238cd",
+   "url": "https://x.com/klinger66/status/2136019781069271412",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "65th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.445873,
+   "lon": 35.848454,
+   "coords_text": "47.445873, 35.848454",
+   "plus": "8GVQCRWX+89",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/ombr65/975",
+    "https://x.com/PuenteUribarri/status/2135807667394208057",
+    "https://geoconfirmed.org/ukraine/e35479e5-090a-4e44-a915-4e5b6cf238cd"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "e35479e5-090a-4e44-a915-4e5b6cf238cd",
+   "desc": "0:37 - FPV strike on a quad",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2135807667394208057",
+    "https://t.me/ombr65/975"
    ]
   },
   {
@@ -324,6 +380,34 @@
    "src": [
     "https://x.com/Exilenova_plus/status/2135811261363638500",
     "https://t.me/exilenova_plus/36280"
+   ]
+  },
+  {
+   "id": "g3b09577d-6974-4307-a9fb-159a7ff28214",
+   "url": "https://x.com/ZoamSc2/status/2135949901712515153",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "25th Combined Arms Army, 120th Territorial Defense Brigade",
+   "unit_tr": "",
+   "place": "Lyman",
+   "oblast": "Donetsk",
+   "lat": 48.988722,
+   "lon": 37.763089,
+   "coords_text": "48.988722, 37.763089",
+   "plus": "8GWVXQQ7+F6",
+   "geolocator": "ZoamSc2",
+   "links": [
+    "https://t.me/operationall_space/14632",
+    "https://x.com/ZoamSc2/status/2135949904052928887",
+    "https://geoconfirmed.org/ukraine/3b09577d-6974-4307-a9fb-159a7ff28214"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "3b09577d-6974-4307-a9fb-159a7ff28214",
+   "desc": "0:33-0:37 - Russian Fiber Optic FPV drone of the 25th Combined Arms Army targeted a Ukrainian soldier, reportedly from the 120th Territorial Defense Brigade",
+   "src": [
+    "https://x.com/ZoamSc2/status/2135949904052928887",
+    "https://t.me/operationall_space/14632"
    ]
   },
   {
