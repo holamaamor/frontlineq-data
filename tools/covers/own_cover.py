@@ -15,6 +15,30 @@ def vec(img, n=48):
     g -= g.mean(); s = float(np.sqrt((g * g).sum())) or 1.0
     return (g / s).ravel(), float(img.std())
 
+def find_time(video, cover_path, fps=2):
+    """The time of the frame that best matches the cover anywhere in the video (low-res scan), or (corr, None)."""
+    cov = cv2.imread(cover_path)
+    if cov is None: return -2.0, None
+    cv_, _ = vec(cov)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', video, '-vf', 'fps=%d,scale=96:54' % fps, '-pix_fmt', 'gray',
+                          '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)
+    best, i = (-2.0, None), 0
+    while True:
+        buf = p.stdout.read(96 * 54)
+        if len(buf) < 96 * 54: break
+        g = np.frombuffer(buf, np.uint8).reshape(54, 96)
+        v, _ = vec(g)
+        c = float((v * cv_).sum())
+        if c > best[0]: best = (c, i / fps)
+        i += 1
+    p.wait()
+    return best
+
+def grab_at(video, t, out):
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '%.2f' % max(0, t - 0.6), '-i', video, '-t', '1.2', '-vf',
+                    "fps=10,scale='if(gt(iw,ih),min(%d,iw),-2)':'if(gt(iw,ih),-2,min(%d,ih))'" % (MAX_SIDE, MAX_SIDE),
+                    '-q:v', '2', out], capture_output=True, timeout=120)
+
 def match_frame(video, cover_path, out, secs=SECS):
     cov = cv2.imread(cover_path)
     if cov is None: return None, 'cover unreadable'
