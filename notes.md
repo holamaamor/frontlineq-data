@@ -1,4 +1,4 @@
-Front line (CARGO200 map): added 1 days, latest 2026-12-21 (2026-12-22 dosyası henüz yok, normal).
-Blood Loss of Russia: kontrol edilemedi — mod.gov.ua ve index.minfin.com.ua sayfaları okunamadı (WebFetch izin/erişim hatası), iki kaynak karşılaştırılamadığı için losses.json yazılmadı.
-Mediazona (CARGO200): kontrol edilemedi — en.zona.media sayfası okunamadı (WebFetch PROVENANCE_REQUIRED).
-Militaryland: kontrol edilemedi — wp-json adresi okunamadı (WebFetch PROVENANCE_REQUIRED).
+Front line (CARGO200 map): added 1 day (no file for 2026-12-24 yet, normal).
+Mediazona: kontrol edilmedi (WebFetch PROVENANCE_REQUIRED ile reddedildi).
+Militaryland: kontrol edilmedi (WebFetch PROVENANCE_REQUIRED ile reddedildi).
+Kayıplar: Minfin tablosu reddedildi; mod.gov.ua + Ukrinform + Censor.NET aynı (24.12.2026).
