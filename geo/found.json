@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-23T21:36:59Z",
+ "updated": "2026-12-24T02:37:30Z",
  "items": [
+  {
+   "id": "gf8bb5e40-575c-4875-931b-9c06c6ac1ff6",
+   "url": "https://x.com/GeoConfirmed/status/2135894522047480184",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "414th Separate Unmanned Systems Brigade \"Birds of the Magyar\", 65th Mechanized Brigade , 92nd Separate Assault Brigade n",
+   "unit_tr": "",
+   "place": "Novodanylivka",
+   "oblast": "Zaporizhia",
+   "lat": 47.487847,
+   "lon": 35.87049,
+   "coords_text": "47.487847, 35.87049",
+   "plus": "8GVQFVQC+45",
+   "geolocator": "GeoConfirmed",
+   "links": [
+    "https://x.com/klinger66/status/2135859959028183532",
+    "https://x.com/markito0171/status/2135831022377836871",
+    "https://www.facebook.com/watch/?v=1747773683383826",
+    "https://geoconfirmed.org/ukraine/f8bb5e40-575c-4875-931b-9c06c6ac1ff6"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "f8bb5e40-575c-4875-931b-9c06c6ac1ff6",
+   "desc": "0:26 - Static AFV struck by FPV (likely location)",
+   "src": [
+    "https://x.com/markito0171/status/2135831022377836871",
+    "https://www.facebook.com/watch/?v=1747773683383826"
+   ]
+  },
   {
    "id": "gf2dda216-e7e6-47e0-8c4f-f39c2d1c386a",
    "url": "https://x.com/GeoConfirmed/status/2135847316443578812",
@@ -64,6 +93,95 @@
    ]
   },
   {
+   "id": "gd4138b6c-ad9f-4160-822f-f4f271c0bc5e",
+   "url": "https://x.com/klinger66/status/2135897836143395257",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "58th Guards Combined Arms Army, 7th Rapid Response Corps, 237th Separate Unmanned Systems Battalion \"Apachi\" / \"Апачі\", ",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.443368,
+   "lon": 35.834859,
+   "coords_text": "47.443368, 35.834859",
+   "plus": "8GVQCRVM+8W",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/corps7DSHV/2027",
+    "https://x.com/moklasen/status/2135841564333088772",
+    "https://www.facebook.com/watch/?v=1484044253282792",
+    "https://geoconfirmed.org/ukraine/d4138b6c-ad9f-4160-822f-f4f271c0bc5e"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "d4138b6c-ad9f-4160-822f-f4f271c0bc5e",
+   "desc": "0:44 - FPV strike on a Tank.",
+   "src": [
+    "https://x.com/moklasen/status/2135841564333088772",
+    "https://t.me/corps7DSHV/2027",
+    "https://www.facebook.com/watch/?v=1484044253282792"
+   ]
+  },
+  {
+   "id": "gc2341c5b-e7b3-4ea7-a075-32310534e971",
+   "url": "https://x.com/GeoConfirmed/status/2135895853382475806",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "Unmanned Systems Battalion \"Slasher\" / \"Rubaka\"",
+   "unit_tr": "",
+   "place": "Tarasivka",
+   "oblast": "Luhansk",
+   "lat": 49.68027,
+   "lon": 38.38776,
+   "coords_text": "49.68027, 38.38776",
+   "plus": "8GXWM9JQ+44",
+   "geolocator": "GeoConfirmed",
+   "links": [
+    "https://t.me/rubaka_77/374",
+    "https://x.com/blinzka/status/2135893377493455096",
+    "https://x.com/PuenteUribarri/status/2135652398731554860",
+    "https://geoconfirmed.org/ukraine/c2341c5b-e7b3-4ea7-a075-32310534e971"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "c2341c5b-e7b3-4ea7-a075-32310534e971",
+   "desc": "0:07-0:09 - A Russian truck is targeted with a drone by the 77th Brigade of Ukraine.",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2135652398731554860",
+    "https://t.me/rubaka_77/374"
+   ]
+  },
+  {
+   "id": "gbd7a73a1-1146-4a55-ad95-ff21c8bec987",
+   "url": "https://x.com/moklasen/status/2135870531601924447",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "58th Guards Combined Arms Army, 7th Rapid Response Corps, 237th Separate Unmanned Systems Battalion \"Apachi\" / \"Апачі\", ",
+   "unit_tr": "",
+   "place": "Verbove",
+   "oblast": "Zaporizhia",
+   "lat": 47.44332,
+   "lon": 35.956171,
+   "coords_text": "47.44332, 35.956171",
+   "plus": "8GVQCXV4+8F",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/corps7DSHV/2027",
+    "https://x.com/moklasen/status/2135841564333088772",
+    "https://www.facebook.com/watch/?v=1484044253282792",
+    "https://geoconfirmed.org/ukraine/bd7a73a1-1146-4a55-ad95-ff21c8bec987"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "bd7a73a1-1146-4a55-ad95-ff21c8bec987",
+   "desc": "0:22 - FPV strike on a Tank.",
+   "src": [
+    "https://x.com/moklasen/status/2135841564333088772",
+    "https://t.me/corps7DSHV/2027",
+    "https://www.facebook.com/watch/?v=1484044253282792"
+   ]
+  },
+  {
    "id": "ga0f35b6d-ef74-46f2-924d-c3e0759039eb",
    "url": "https://x.com/klinger66/status/2135839238281109862",
    "date": "2026-12-23",
@@ -90,6 +208,34 @@
    "src": [
     "https://x.com/markito0171/status/2135831022377836871",
     "https://www.facebook.com/watch/?v=1747773683383826"
+   ]
+  },
+  {
+   "id": "g8cc4d14e-3c69-4a52-97be-fb8bc75bc815",
+   "url": "https://x.com/moklasen/status/2135877751198634153",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "Battalion \"Signum\"",
+   "unit_tr": "",
+   "place": "Mariupol",
+   "oblast": "Donetsk",
+   "lat": 47.073054,
+   "lon": 37.60433,
+   "coords_text": "47.073054, 37.60433",
+   "plus": "8GVV3JF3+6P",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/umftteam/1254",
+    "https://x.com/umftteam/status/2135804334533378314",
+    "https://geoconfirmed.org/ukraine/8cc4d14e-3c69-4a52-97be-fb8bc75bc815"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "8cc4d14e-3c69-4a52-97be-fb8bc75bc815",
+   "desc": "Rough location - Ukrainian UAV attacking a claimed Poachers.",
+   "src": [
+    "https://x.com/umftteam/status/2135804334533378314",
+    "https://t.me/umftteam/1254"
    ]
   },
   {
@@ -153,6 +299,64 @@
    ]
   },
   {
+   "id": "g207fb16b-bbdc-4ac3-a256-3fd0022ec3c4",
+   "url": "https://x.com/GeoConfirmed/status/2135894522047480184",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "414th Separate Unmanned Systems Brigade \"Birds of the Magyar\", 65th Mechanized Brigade , 92nd Separate Assault Brigade n",
+   "unit_tr": "",
+   "place": "Novodanylivka",
+   "oblast": "Zaporizhia",
+   "lat": 47.495215,
+   "lon": 35.842117,
+   "coords_text": "47.495215, 35.842117",
+   "plus": "8GVQFRWR+3R",
+   "geolocator": "GeoConfirmed",
+   "links": [
+    "https://x.com/klinger66/status/2135884534243602742",
+    "https://x.com/markito0171/status/2135831022377836871",
+    "https://www.facebook.com/watch/?v=1747773683383826",
+    "https://geoconfirmed.org/ukraine/207fb16b-bbdc-4ac3-a256-3fd0022ec3c4"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "207fb16b-bbdc-4ac3-a256-3fd0022ec3c4",
+   "desc": "0:05-0:12 - (wider area) FPV strike on an armoured vehicle",
+   "src": [
+    "https://x.com/markito0171/status/2135831022377836871",
+    "https://www.facebook.com/watch/?v=1747773683383826"
+   ]
+  },
+  {
+   "id": "g1c77061f-2a04-40bc-abc5-27d18ef8ec88",
+   "url": "https://x.com/GeoConfirmed/status/2135894522047480184",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "414th Separate Unmanned Systems Brigade \"Birds of the Magyar\", 65th Mechanized Brigade , 92nd Separate Assault Brigade n",
+   "unit_tr": "",
+   "place": "Novodanylivka",
+   "oblast": "Zaporizhia",
+   "lat": 47.5029,
+   "lon": 35.8359,
+   "coords_text": "47.5029, 35.8359",
+   "plus": "8GVQGR3P+59",
+   "geolocator": "GeoConfirmed",
+   "links": [
+    "https://x.com/klinger66/status/2135869399479333301",
+    "https://x.com/markito0171/status/2135831022377836871",
+    "https://www.facebook.com/watch/?v=1747773683383826",
+    "https://geoconfirmed.org/ukraine/1c77061f-2a04-40bc-abc5-27d18ef8ec88"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "1c77061f-2a04-40bc-abc5-27d18ef8ec88",
+   "desc": "0:00 - Russian vehicles operate (grid marks the area where they turned around, presumably after dismounting infantry.)",
+   "src": [
+    "https://x.com/markito0171/status/2135831022377836871",
+    "https://www.facebook.com/watch/?v=1747773683383826"
+   ]
+  },
+  {
    "id": "g137550b5-817b-446f-aa39-4b6691517ac5",
    "url": "https://x.com/klinger66/status/2135680324302729241",
    "date": "2026-12-23",
@@ -186,6 +390,35 @@
    ]
   },
   {
+   "id": "g0ab9edb3-a6e8-45bb-aead-8529ee9ceefb",
+   "url": "https://x.com/GeoConfirmed/status/2135909370592473212",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "119th Separate Territorial Defense Brigade",
+   "unit_tr": "",
+   "place": "Pokrovka",
+   "oblast": "Sumy",
+   "lat": 50.805988,
+   "lon": 35.383136,
+   "coords_text": "50.805988, 35.383136",
+   "plus": "9G2QR94M+97",
+   "geolocator": "GeoConfirmed",
+   "links": [
+    "https://t.me/tro119ua/290",
+    "https://x.com/Vlad_23456/status/2135847535763664978",
+    "https://x.com/Vlad_23456/status/2135847699346063764",
+    "https://geoconfirmed.org/ukraine/0ab9edb3-a6e8-45bb-aead-8529ee9ceefb"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "0ab9edb3-a6e8-45bb-aead-8529ee9ceefb",
+   "desc": "0:50-0:53 - Soldiers of the 119th Separate Territorial Defense Brigade struck a claimed Russian position in the village of Pokrovka, Sumy Oblast.",
+   "src": [
+    "https://x.com/Vlad_23456/status/2135847699346063764",
+    "https://t.me/tro119ua/290"
+   ]
+  },
+  {
    "id": "gfc563b7a-c696-4003-912d-de600a66ec92",
    "url": "https://x.com/RoadtoMars9/status/2135492124397412528",
    "date": "2026-12-22",
@@ -211,6 +444,34 @@
    "src": [
     "https://t.me/AK9_ZSU/2316",
     "https://www.instagram.com/reel/DhQjx9ex-k0/"
+   ]
+  },
+  {
+   "id": "g93ef4084-74ff-40b6-9150-ad9c7a9abfb3",
+   "url": "https://x.com/jimmhelloman555/status/2135535292094480785",
+   "date": "2026-12-22",
+   "time": "",
+   "unit": "Unmanned Systems Battalion \"Slasher\" / \"Rubaka\"",
+   "unit_tr": "",
+   "place": "Kruhlyakivka",
+   "oblast": "Kharkiv",
+   "lat": 49.521685,
+   "lon": 37.724358,
+   "coords_text": "49.521685, 37.724358",
+   "plus": "8GXVGPCF+MP",
+   "geolocator": "jimmhelloman555",
+   "links": [
+    "https://t.me/oaembr77/1963",
+    "https://x.com/PuenteUribarri/status/2135362927943139726",
+    "https://geoconfirmed.org/ukraine/93ef4084-74ff-40b6-9150-ad9c7a9abfb3"
+   ],
+   "side": "ua",
+   "added": "2026-12-24",
+   "gc": "93ef4084-74ff-40b6-9150-ad9c7a9abfb3",
+   "desc": "0:19 - Presumed Russian position in Kruhlyakivka is attacked by a drone of the 77th Brigade",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2135362927943139726",
+    "https://t.me/oaembr77/1963"
    ]
   },
   {
