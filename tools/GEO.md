@@ -88,3 +88,13 @@ Saved records got the fixes the editor's GEO BOX / QUICK ADD form now makes:
 - empty unit (or "—") → GeoConfirmed's unit, in the site's own spelling when the unit list knows it.
 - Facebook / Instagram videos: the release address waits in the record's `_origVideo` field; the tg-release sweep
   copies it, then it replaces the X copy in `media`.
+
+## OWNCOVER-v1 (2026-12-24) — video covers
+Covers stay each video's OWN cover (the picture its original post shows), only sharper:
+- 237 archived Telegram covers had been blown up from Telegram's 320 px thumbnail: the same frame was found in the
+  1080p video (correlation >= 0.90) and saved at <= 1280 px, same file name.
+- 141 videos whose own Telegram cover is plain black got the clearest frame of the video instead (user's choice).
+- 130 posts with a designed cover of their own (not a frame of the video): state/cover_queue.json; tg-release
+  (tools/tg_release.py own_covers, started by a push of the queue and by every sweep) has the bot read the post's
+  video_cover at full size and writes it over the archived 320 px copy. A post the bot cannot read is tried 3 times.
+- YouTube thumbnails: maxresdefault (falls back to hqdefault in the site when a video has none).

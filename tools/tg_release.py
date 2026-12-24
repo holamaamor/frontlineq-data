@@ -321,6 +321,29 @@ class MT:
         return c
 
     async def download(self, ch, mid, slot, dst):
+        c, m = await self.video_message(ch, mid, slot)
+        log('  MTProto: message %s (%.1f MB)' % (m.id, ((m.file.size if m.file else 0) or 0) / 1048576))
+        got = await c.download_media(m, file=dst)
+        if not got or not os.path.exists(got):
+            raise ValueError('MTProto: download failed')
+        if got != dst:
+            os.replace(got, dst)
+
+    async def cover(self, ch, mid, slot, dst):
+        """OWNCOVER-v1: the post's own cover image (video_cover) at full size. False when the post has none
+        (then Telegram's cover is a frame of the video, which the site already has at full size)."""
+        c, m = await self.video_message(ch, mid, slot)
+        vc = getattr(m.media, 'video_cover', None)
+        if vc is None:
+            return False
+        got = await c.download_media(vc, file=dst)
+        if not got or not os.path.exists(got) or not os.path.getsize(got):
+            raise ValueError('MTProto: cover download failed')
+        if got != dst:
+            os.replace(got, dst)
+        return True
+
+    async def video_message(self, ch, mid, slot):
         if self.dead:                                    # a wait asked once holds for the rest of the run
             raise ValueError('MTProto unavailable: ' + self.dead)
         c = await self.open()
@@ -363,13 +386,7 @@ class MT:
                 if m.video or m.gif or (m.document and (m.document.mime_type or '').startswith('video/'))]
         if len(vids) < slot:
             raise ValueError('MTProto: the post has %d video(s), slot %d asked' % (len(vids), slot))
-        m = vids[slot - 1]
-        log('  MTProto: message %s (%.1f MB)' % (m.id, ((m.file.size if m.file else 0) or 0) / 1048576))
-        got = await c.download_media(m, file=dst)
-        if not got or not os.path.exists(got):
-            raise ValueError('MTProto: download failed')
-        if got != dst:
-            os.replace(got, dst)
+        return c, vids[slot - 1]
 
     async def close(self):
         if self.client:
@@ -446,6 +463,76 @@ def upgrade_cover(ch, mid, slot, video):
 
 
 COVERS_DONE = 'state/hires_done.json'
+COVER_QUEUE = 'state/cover_queue.json'
+COVER_PER_RUN = int(os.environ.get('COVER_PER_RUN', '40'))
+
+
+def put_repo_file(path, data, message):
+    """Writes a file of this repository through the contents API (the job has no media checkout)."""
+    import base64
+    r = gh('GET', API + '/contents/' + path + '?ref=main')
+    body = {'message': message, 'branch': 'main', 'content': base64.b64encode(data).decode()}
+    if r.status_code == 200:
+        body['sha'] = r.json()['sha']
+    r2 = gh('PUT', API + '/contents/' + path, json=body)
+    for _ in range(3):                                   # other jobs commit at the same moment: read the sha again
+        if r2.status_code not in (409, 422):
+            break
+        time.sleep(3)
+        r3 = gh('GET', API + '/contents/' + path + '?ref=main')
+        if r3.status_code != 200:
+            break
+        body['sha'] = r3.json()['sha']
+        r2 = gh('PUT', API + '/contents/' + path, json=body)
+    return r2.status_code in (200, 201)
+
+
+async def own_covers(mt, dry):
+    """OWNCOVER-v1: posts whose own cover is a designed picture (not a frame of the video) — Telegram's web page only
+    shows it at 320 px. The bot reads it at full size and it replaces the archived cover (same file name).
+    Queue: state/cover_queue.json {cover path: {"post": "channel/post", "slot": n, "tries": k}}."""
+    try:
+        q = json.load(open(COVER_QUEUE))
+    except Exception:
+        return 0
+    if not q:
+        return 0
+    n = got = 0
+    for path in sorted(q):
+        it = q[path]
+        if n >= COVER_PER_RUN or mt.dead:
+            break
+        if it.get('tries', 0) >= 3:
+            continue
+        n += 1
+        ch, mid = it['post'].split('/')
+        log('cover %s: t.me/%s' % (path, it['post']))
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                src, out = os.path.join(tmp, 'cover'), os.path.join(tmp, 'cover.jpg')
+                if not await mt.cover(ch, int(mid), int(it.get('slot', 1)), src):
+                    log('  the post has no cover image of its own: left as it is')
+                    q.pop(path); continue
+                subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-vf',
+                                "scale='if(gt(iw,ih),min(1280,iw),-2)':'if(gt(iw,ih),-2,min(1280,ih))'",
+                                '-q:v', '2', '-frames:v', '1', '-update', '1', out], check=True)
+                w = short_side(out)
+                if dry:
+                    log('  dry run: cover %s px (short side) not saved' % w)
+                elif put_repo_file(path, open(out, 'rb').read(), 'Own cover at full size for t.me/%s (OWNCOVER-v1)' % it['post']):
+                    log('  saved (short side %s px)' % w); got += 1
+                else:
+                    raise ValueError('could not save it')
+                q.pop(path)
+        except Exception as ex:
+            msg = str(ex)
+            log('  FAILED: %s' % msg[:200])
+            if not ('MTProto unavailable' in msg or 'asks to wait' in msg or 'asks the bot to wait' in msg):
+                it['tries'] = it.get('tries', 0) + 1          # the bot's own trouble does not count against the post
+    if not dry:
+        json.dump(q, open(COVER_QUEUE, 'w'), indent=0, sort_keys=True)
+    log('own covers: %d saved, %d still queued' % (got, len(q)))
+    return got
 
 
 def later_cover(tag, name, item, covers):
@@ -614,8 +701,11 @@ async def main_async():
         await requality(); return 0
     dry = '--dry-run' in sys.argv
     mt = MT()
+    if not os.environ.get('ITEMS'):
+        await own_covers(mt, dry)
     todo = work_list(os.environ.get('ITEMS', ''))
     if not todo:
+        await mt.close()
         log('nothing to do'); return 0
     done = failed = 0
     try:
