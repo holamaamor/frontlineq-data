@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:38:42Z",
+ "updated": "2026-12-25T21:39:11Z",
  "items": [
   {
    "id": "g1055e7cc-c661-4d47-bbac-0ccce4784b7b",
@@ -13288,6 +13288,93 @@
     "https://www.instagram.com/420_astur/reel/De_bXqptOIo/",
     "https://www.youtube.com/shorts/W4OrTnX1xqk",
     "https://t.me/corpsarmy16/4409"
+   ]
+  },
+  {
+   "id": "gc0ca035d-a0f2-482f-b997-6efbf39272ab",
+   "url": "https://x.com/klinger66/status/2114989068555591900",
+   "date": "2026-10-26",
+   "time": "",
+   "unit": "33rd Mechanized Brigade, 26th Guards Tank Regiment",
+   "unit_tr": "",
+   "place": "Krokhmal'ne",
+   "oblast": "Kharkiv",
+   "lat": 49.599672,
+   "lon": 37.935919,
+   "coords_text": "49.599672, 37.935919",
+   "plus": "8GXVHWXP+V9",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/mechanized33/1206",
+    "https://x.com/NOELreports/status/2114793397731086502",
+    "https://www.facebook.com/watch/?v=1758597978558972",
+    "https://geoconfirmed.org/ukraine/c0ca035d-a0f2-482f-b997-6efbf39272ab"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "c0ca035d-a0f2-482f-b997-6efbf39272ab",
+   "desc": "HIMARS strike, reportedly on a HQ of the 26th Guards Tank Regiment.",
+   "src": [
+    "https://x.com/NOELreports/status/2114793397731086502",
+    "https://www.facebook.com/watch/?v=1758597978558972",
+    "https://t.me/mechanized33/1206"
+   ]
+  },
+  {
+   "id": "g794ffd54-2fc3-4ad7-b737-53ccd6d6d664",
+   "url": "https://x.com/GeoConfirmed/status/2115196869219672238",
+   "date": "2026-10-26",
+   "time": "",
+   "unit": "Battalion \"Signum\"",
+   "unit_tr": "",
+   "place": "Kreminna",
+   "oblast": "Luhansk",
+   "lat": 49.067782,
+   "lon": 38.21576,
+   "coords_text": "49.067782, 38.21576",
+   "plus": "8GXW3698+48",
+   "geolocator": "GeoConfirmed",
+   "links": [
+    "https://t.me/umftteam/1153",
+    "https://x.com/neonhandrail/status/2114823254619873561",
+    "https://x.com/666_mancer/status/2114812191022964790",
+    "https://geoconfirmed.org/ukraine/794ffd54-2fc3-4ad7-b737-53ccd6d6d664"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "794ffd54-2fc3-4ad7-b737-53ccd6d6d664",
+   "desc": "0:00- 0:33 - Signum UAS drone attacks Russian vehicle",
+   "src": [
+    "https://t.me/umftteam/1153",
+    "https://x.com/666_mancer/status/2114812191022964790"
+   ]
+  },
+  {
+   "id": "g74fd5813-415d-43ea-a8ce-258b533a7800",
+   "url": "https://x.com/MikiValbuena/status/2114666349167583446",
+   "date": "2026-10-26",
+   "time": "",
+   "unit": "Battalion \"Signum\"",
+   "unit_tr": "",
+   "place": "Kreminna",
+   "oblast": "Luhansk",
+   "lat": 49.067803,
+   "lon": 38.215748,
+   "coords_text": "49.067803, 38.215748",
+   "plus": "8GXW3698+47",
+   "geolocator": "MikiValbuena",
+   "links": [
+    "https://t.me/umftteam/1153",
+    "https://x.com/MikiValbuena/status/2114666355874205936",
+    "https://geoconfirmed.org/ukraine/74fd5813-415d-43ea-a8ce-258b533a7800"
+   ],
+   "side": "ua",
+   "added": "2026-12-18",
+   "gc": "74fd5813-415d-43ea-a8ce-258b533a7800",
+   "desc": "0:00-0:33 - Russian vehicle attacked by drone from Battalion of unmanned strike aerial systems \"Signum\".",
+   "src": [
+    "https://x.com/MikiValbuena/status/2114666355874205936",
+    "https://t.me/umftteam/1153"
    ]
   }
  ]
