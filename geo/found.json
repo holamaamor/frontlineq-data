@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:43:25Z",
+ "updated": "2026-12-27T02:38:34Z",
  "items": [
   {
    "id": "g1055e7cc-c661-4d47-bbac-0ccce4784b7b",
@@ -294,6 +294,41 @@
    ]
   },
   {
+   "id": "gb504bcf4-c293-47de-b929-db6ee26703e3",
+   "url": "https://x.com/klinger66/status/2136101424279003297",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "412th Unmanned Systems Brigade \"Nemesis\" , 422nd Regiment of Unmanned Systems \"Luftwaffe\"",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.456299,
+   "lon": 35.847872,
+   "coords_text": "47.456299, 35.847872",
+   "plus": "8GVQFR4X+G4",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/luftwaffe422/1363",
+    "https://t.me/nemesis_412/1826",
+    "https://t.me/ZS42MSD/10337",
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://x.com/PuenteUribarri/status/2136232182020804764",
+    "https://x.com/moklasen/status/2136579713502191854",
+    "https://geoconfirmed.org/ukraine/b504bcf4-c293-47de-b929-db6ee26703e3"
+   ],
+   "side": "ua",
+   "added": "2026-12-27",
+   "gc": "b504bcf4-c293-47de-b929-db6ee26703e3",
+   "desc": "AFV hit by FPV, keeps going (yellow)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://t.me/luftwaffe422/1363",
+    "https://x.com/PuenteUribarri/status/2136232182020804764",
+    "https://t.me/nemesis_412/1826",
+    "https://x.com/moklasen/status/2136579713502191854"
+   ]
+  },
+  {
    "id": "ga0f35b6d-ef74-46f2-924d-c3e0759039eb",
    "url": "https://x.com/klinger66/status/2135839238281109862",
    "date": "2026-12-23",
@@ -382,6 +417,34 @@
    ]
   },
   {
+   "id": "g847cc684-77c0-4931-9d15-f0e0f79f0546",
+   "url": "https://x.com/klinger66/status/2136101424279003297",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "412th Unmanned Systems Brigade \"Nemesis\" , 422nd Regiment of Unmanned Systems \"Luftwaffe\"",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.456299,
+   "lon": 35.847872,
+   "coords_text": "47.456299, 35.847872",
+   "plus": "8GVQFR4X+G4",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/luftwaffe422/1363",
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://geoconfirmed.org/ukraine/847cc684-77c0-4931-9d15-f0e0f79f0546"
+   ],
+   "side": "ua",
+   "added": "2026-12-27",
+   "gc": "847cc684-77c0-4931-9d15-f0e0f79f0546",
+   "desc": "Burning AFV, static (red)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://t.me/luftwaffe422/1363"
+   ]
+  },
+  {
    "id": "g6a4849df-4663-465f-9787-8e6b237c5276",
    "url": "https://x.com/GeoConfirmed/status/2135847316443578812",
    "date": "2026-12-23",
@@ -411,6 +474,67 @@
    ]
   },
   {
+   "id": "g507d4588-f5e1-44c5-854f-9f8d53d0af34",
+   "url": "https://x.com/klinger66/status/2136101424279003297",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "412th Unmanned Systems Brigade \"Nemesis\" , 422nd Regiment of Unmanned Systems \"Luftwaffe\"",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.458286,
+   "lon": 35.847248,
+   "coords_text": "47.458286, 35.847248",
+   "plus": "8GVQFR5W+8V",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/luftwaffe422/1363",
+    "https://t.me/nemesis_412/1826",
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://x.com/PuenteUribarri/status/2136232182020804764",
+    "https://geoconfirmed.org/ukraine/507d4588-f5e1-44c5-854f-9f8d53d0af34"
+   ],
+   "side": "ua",
+   "added": "2026-12-27",
+   "gc": "507d4588-f5e1-44c5-854f-9f8d53d0af34",
+   "desc": "AFV hit by FPV, keeps going (yellow)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://t.me/luftwaffe422/1363",
+    "https://x.com/PuenteUribarri/status/2136232182020804764",
+    "https://t.me/nemesis_412/1826"
+   ]
+  },
+  {
+   "id": "g4eb33cce-5f9d-4c60-b0ac-0434f8e3ccf9",
+   "url": "https://x.com/klinger66/status/2136101424279003297",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "412th Unmanned Systems Brigade \"Nemesis\" , 422nd Regiment of Unmanned Systems \"Luftwaffe\"",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.457321,
+   "lon": 35.847463,
+   "coords_text": "47.457321, 35.847463",
+   "plus": "8GVQFR4W+WX",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/luftwaffe422/1363",
+    "https://x.com/klinger66/status/2136106132544365020",
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://geoconfirmed.org/ukraine/4eb33cce-5f9d-4c60-b0ac-0434f8e3ccf9"
+   ],
+   "side": "ua",
+   "added": "2026-12-27",
+   "gc": "4eb33cce-5f9d-4c60-b0ac-0434f8e3ccf9",
+   "desc": "(0:00-0:33&2:06-2:36) Static AFV, smoking",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://t.me/luftwaffe422/1363"
+   ]
+  },
+  {
    "id": "g3b09577d-6974-4307-a9fb-159a7ff28214",
    "url": "https://x.com/ZoamSc2/status/2135949901712515153",
    "date": "2026-12-23",
@@ -436,6 +560,35 @@
    "src": [
     "https://x.com/ZoamSc2/status/2135949904052928887",
     "https://t.me/operationall_space/14632"
+   ]
+  },
+  {
+   "id": "g38a3f9df-a0a0-4bb1-8906-510ab3dc173c",
+   "url": "https://x.com/klinger66/status/2136101424279003297",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "412th Unmanned Systems Brigade \"Nemesis\" , 422nd Regiment of Unmanned Systems \"Luftwaffe\"",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.457378,
+   "lon": 35.847435,
+   "coords_text": "47.457378, 35.847435",
+   "plus": "8GVQFR4W+XX",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/luftwaffe422/1363",
+    "https://x.com/klinger66/status/2136106132544365020",
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://geoconfirmed.org/ukraine/38a3f9df-a0a0-4bb1-8906-510ab3dc173c"
+   ],
+   "side": "ua",
+   "added": "2026-12-27",
+   "gc": "38a3f9df-a0a0-4bb1-8906-510ab3dc173c",
+   "desc": "(0:00-0:33&2:06-2:36) Static AFV, smoking",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://t.me/luftwaffe422/1363"
    ]
   },
   {
@@ -13225,69 +13378,6 @@
    "desc": "0:53 - Drone strike on a locomotive",
    "src": [
     "https://www.youtube.com/watch?v=0Zb7HBOrhBE"
-   ]
-  },
-  {
-   "id": "gd7af0eea-f138-476f-b763-09772b7241fb",
-   "url": "https://x.com/MVC_Dimamir/status/2131588171813331148",
-   "date": "2026-10-27",
-   "time": "",
-   "unit": "",
-   "unit_tr": "",
-   "place": "Nova Kakhovka",
-   "oblast": "Kherson",
-   "lat": 46.751339,
-   "lon": 33.359137,
-   "coords_text": "46.751339, 33.359137",
-   "plus": "8GRMQ925+GM",
-   "geolocator": "MVC_Dimamir",
-   "links": [
-    "https://t.me/region_22ua/68624",
-    "https://x.com/Zeldamices/status/2131677961292292203",
-    "https://geoconfirmed.org/ukraine/d7af0eea-f138-476f-b763-09772b7241fb"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "d7af0eea-f138-476f-b763-09772b7241fb",
-   "desc": "A minibus targeted by Ukrainian FPV.",
-   "src": [
-    "https://x.com/Zeldamices/status/2131677961292292203",
-    "https://t.me/region_22ua/68624"
-   ]
-  },
-  {
-   "id": "g449794c6-2fc6-4a97-b4b8-bee48a899f3a",
-   "url": "https://x.com/GeoConfirmed/status/2115213324799598830",
-   "date": "2026-10-27",
-   "time": "",
-   "unit": "420th Separate Unmanned Systems Regiment \"Astur\"",
-   "unit_tr": "",
-   "place": "Shebekino (Russia)",
-   "oblast": "Belgorod",
-   "lat": 50.40305,
-   "lon": 36.91412,
-   "coords_text": "50.40305, 36.91412",
-   "plus": "9G2RCW37+6J",
-   "geolocator": "GeoConfirmed",
-   "links": [
-    "https://t.me/corpsarmy16/4409",
-    "https://x.com/blinzka/status/2115205541253566958",
-    "https://x.com/PuenteUribarri/status/2115090719555920059",
-    "https://www.facebook.com/reel/1830492754645156",
-    "https://www.instagram.com/420_astur/reel/De_bXqptOIo/",
-    "https://www.youtube.com/shorts/W4OrTnX1xqk",
-    "https://geoconfirmed.org/ukraine/449794c6-2fc6-4a97-b4b8-bee48a899f3a"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "449794c6-2fc6-4a97-b4b8-bee48a899f3a",
-   "desc": "0:46-0:54 - A parked Russian truck is attacked with a drone by the 420th unmanned systems regiment 'Astur' of Ukraine.",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2115090719555920059",
-    "https://www.facebook.com/reel/1830492754645156",
-    "https://www.instagram.com/420_astur/reel/De_bXqptOIo/",
-    "https://www.youtube.com/shorts/W4OrTnX1xqk",
-    "https://t.me/corpsarmy16/4409"
    ]
   }
  ]
