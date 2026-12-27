@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-27T12:38:12Z",
+ "updated": "2026-12-27T17:38:36Z",
  "items": [
+  {
+   "id": "gae78ef14-56c7-4304-8bf5-42c5d5e68def",
+   "url": "https://x.com/meowqai/status/2136518910010929354",
+   "date": "2026-12-25",
+   "time": "",
+   "unit": "414th Separate Unmanned Systems Brigade \"Birds of the Magyar\"",
+   "unit_tr": "",
+   "place": "Rodyns'ke",
+   "oblast": "Donetsk",
+   "lat": 48.3685,
+   "lon": 37.20089,
+   "coords_text": "48.3685, 37.20089",
+   "plus": "8GWV9692+99",
+   "geolocator": "meowqai",
+   "links": [
+    "https://t.me/robert_magyar/3091",
+    "https://x.com/meowqai/status/2127069035611173236",
+    "https://geoconfirmed.org/ukraine/ae78ef14-56c7-4304-8bf5-42c5d5e68def"
+   ],
+   "side": "ua",
+   "added": "2026-12-27",
+   "gc": "ae78ef14-56c7-4304-8bf5-42c5d5e68def",
+   "desc": "1:03 - UA 414th Unmanned Strike Aviation Brigade “Birds of Magyar” FPV attacks three RU soliders in Rodynske, Donetska Region, Ukraine.",
+   "src": [
+    "https://x.com/meowqai/status/2136518910010929354",
+    "https://t.me/robert_magyar/3091"
+   ]
+  },
+  {
+   "id": "gc94993b3-ef81-4a69-a3d3-bccfe43d5dac",
+   "url": "https://x.com/LloydUkrYT/status/2136167304555647393",
+   "date": "2026-12-24",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Chernihivka",
+   "oblast": "Donetsk",
+   "lat": 48.422598,
+   "lon": 37.150715,
+   "coords_text": "48.422598, 37.150715",
+   "plus": "8GWVC5F2+27",
+   "geolocator": "LloydUkrYT",
+   "links": [
+    "https://t.me/soniah_hub/20045",
+    "https://x.com/LloydUkrYT/status/2136167016780194119",
+    "https://geoconfirmed.org/ukraine/c94993b3-ef81-4a69-a3d3-bccfe43d5dac"
+   ],
+   "side": "ua",
+   "added": "2026-12-27",
+   "gc": "c94993b3-ef81-4a69-a3d3-bccfe43d5dac",
+   "desc": "Ukrainian airstrike.",
+   "src": [
+    "https://x.com/LloydUkrYT/status/2136167016780194119",
+    "https://t.me/soniah_hub/20045"
+   ]
+  },
   {
    "id": "g1055e7cc-c661-4d47-bbac-0ccce4784b7b",
    "url": "https://x.com/richardzai38580/status/2136122270087278899",
@@ -1203,6 +1259,38 @@
    "src": [
     "https://x.com/PuenteUribarri/status/2134647926056165411",
     "https://t.me/perun_n/50"
+   ]
+  },
+  {
+   "id": "gc1c8715e-731d-4cd3-9c76-29d7a3431dd6",
+   "url": "https://x.com/juss_men/status/2136158089493541018",
+   "date": "2026-12-20",
+   "time": "",
+   "unit": "105th Seperate Territorial Defense Brigade",
+   "unit_tr": "",
+   "place": "Grayvoron (Russia)",
+   "oblast": "Belgorod",
+   "lat": 50.480437,
+   "lon": 35.682429,
+   "coords_text": "50.480437, 35.682429",
+   "plus": "9G2QFMJJ+5X",
+   "geolocator": "juss_men",
+   "links": [
+    "https://t.me/Corpsarmy/3441",
+    "https://x.com/PuenteUribarri/status/2134579302771679379",
+    "https://x.com/99Dominik_/status/2134591682926481563",
+    "https://www.facebook.com/watch/?v=1473361731129958",
+    "https://geoconfirmed.org/ukraine/c1c8715e-731d-4cd3-9c76-29d7a3431dd6"
+   ],
+   "side": "ua",
+   "added": "2026-12-27",
+   "gc": "c1c8715e-731d-4cd3-9c76-29d7a3431dd6",
+   "desc": "1:06 - UA 105th TDB hit RU vehicle in Grayvoron, Belgorod oblast",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2134579302771679379",
+    "https://x.com/99Dominik_/status/2134591682926481563",
+    "https://t.me/Corpsarmy/3441",
+    "https://www.facebook.com/watch/?v=1473361731129958"
    ]
   },
   {
