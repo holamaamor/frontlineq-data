@@ -1,0 +1,31 @@
+name: fire-fetch
+# temporary branch job: fetches InformNapalm's Fire database (My Maps KML + the db page) for the Ambargo update
+on:
+  push:
+    branches: [fire-fetch]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            .github
+            fire
+      - name: fetch
+        run: |
+          mkdir -p fire
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+          curl -sSL -A "$UA" -o fire/map.kml "https://www.google.com/maps/d/kml?mid=1S31Zj7-yzaFlLEhXaw7-wLE4hXjqGu3P&forcekml=1" || true
+          if head -c 2 fire/map.kml | grep -q PK; then mv fire/map.kml fire/map.kmz; (cd fire && unzip -o map.kmz && ls); fi
+          curl -sSL -A "$UA" -o fire/db.html "https://informnapalm.org/db/russia-on-fire/" || true
+          ls -la fire
+      - name: commit
+        run: |
+          git config user.name "fire-bot"; git config user.email "fire-bot@users.noreply.github.com"
+          git add fire
+          git commit -m "fire: InformNapalm Fire database fetched" || exit 0
+          git push origin HEAD:fire-fetch
