@@ -23,23 +23,34 @@ function cacheFor(key) {
    Only Telegram hosts, only GET/HEAD, and only for the site's own pages (a browser request from another origin is refused). */
 const PROXY_HOSTS = /^(?:t\.me|telegram\.me|[a-z0-9-]+\.telesco\.pe|[a-z0-9-]+\.cdn-telegram\.org|[a-z0-9-]+\.telegram-cdn\.org)$/i;
 const PROXY_ORIGINS = /^(?:https:\/\/holamaamor\.github\.io|https:\/\/frontlines\.hayuriag\.workers\.dev|http:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?|null)$/;
+/* TWPROXY-v1: pictures and videos on X's servers (the geolocation maps, X videos) for the site's own pages, as a second try when
+   they do not load straight from X (an X outage, or a viewer's network slowing X down). Pictures are kept in Cloudflare's cache. */
+const TW_HOSTS = /^(?:pbs|video)\.twimg\.com$/i;
+const allowedHost = h => PROXY_HOSTS.test(h) || TW_HOSTS.test(h);
 async function proxy(req, url) {
   const origin = req.headers.get('origin');
   if (origin && !PROXY_ORIGINS.test(origin)) return new Response('origin not allowed', { status: 403, headers: CORS });
   let target;
   try { target = new URL(url.searchParams.get('u') || ''); } catch (e) { target = null; }
-  if (!target || target.protocol !== 'https:' || !PROXY_HOSTS.test(target.hostname)) return new Response('host not allowed', { status: 400, headers: CORS });
+  if (!target || target.protocol !== 'https:' || !allowedHost(target.hostname)) return new Response('host not allowed', { status: 400, headers: CORS });
+  const tw = TW_HOSTS.test(target.hostname);
+  if (tw) {                                                    /* a picture on a page that is not the site's: refused */
+    const ref = req.headers.get('referer');
+    let refOrigin = null; try { refOrigin = ref ? new URL(ref).origin : null; } catch (e) {}
+    if (refOrigin && !PROXY_ORIGINS.test(refOrigin)) return new Response('referer not allowed', { status: 403, headers: CORS });
+  }
   let r;
   try {
     r = await fetch(target.href, { method: req.method, redirect: 'follow', headers: {
       'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
-      'accept-language': 'en-US,en;q=0.9', ...(req.headers.has('range') ? { range: req.headers.get('range') } : {}) } });
+      'accept-language': 'en-US,en;q=0.9', ...(req.headers.has('range') ? { range: req.headers.get('range') } : {}) },
+      ...(tw && /^pbs\./i.test(target.hostname) ? { cf: { cacheEverything: true, cacheTtl: 2592000 } } : {}) });
   } catch (e) { return new Response('upstream unreachable', { status: 502, headers: CORS }); }
   const final = new URL(r.url || target.href);
-  if (!PROXY_HOSTS.test(final.hostname)) return new Response('redirected off Telegram', { status: 502, headers: CORS });
+  if (!allowedHost(final.hostname) || TW_HOSTS.test(final.hostname) !== tw) return new Response('redirected elsewhere', { status: 502, headers: CORS });
   const h = new Headers(CORS);
   for (const k of ['content-type', 'content-length', 'content-range', 'accept-ranges', 'last-modified', 'etag']) { const v = r.headers.get(k); if (v) h.set(k, v); }
-  h.set('cache-control', /^(?:t\.me|telegram\.me)$/i.test(target.hostname) ? 'public, max-age=60' : 'public, max-age=3600');
+  h.set('cache-control', /^(?:t\.me|telegram\.me)$/i.test(target.hostname) ? 'public, max-age=60' : tw ? 'public, max-age=604800' : 'public, max-age=3600');
   h.set('x-content-type-options', 'nosniff');
   return new Response(req.method === 'HEAD' ? null : r.body, { status: r.status, headers: h });
 }
