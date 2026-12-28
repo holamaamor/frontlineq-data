@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-27T21:38:16Z",
+ "updated": "2026-12-28T02:38:09Z",
  "items": [
+  {
+   "id": "g9cd356ee-d754-4b73-b848-3db80c093642",
+   "url": "https://x.com/Vlad_23456/status/2136892513449603161",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "21st Unmanned Systems Regiment \"KRAKEN 1654\"",
+   "unit_tr": "",
+   "place": "Kolodyazi",
+   "oblast": "Donetsk",
+   "lat": 49.084824,
+   "lon": 37.874575,
+   "coords_text": "49.084824, 37.874575",
+   "plus": "8GXV3VMF+WR",
+   "geolocator": "Vlad_23456",
+   "links": [
+    "https://t.me/ab3army/7776",
+    "https://x.com/Vlad_23456/status/2136892885370880013",
+    "https://geoconfirmed.org/ukraine/9cd356ee-d754-4b73-b848-3db80c093642"
+   ],
+   "side": "ua",
+   "added": "2026-12-28",
+   "gc": "9cd356ee-d754-4b73-b848-3db80c093642",
+   "desc": "0:27-0:28 - The 21st Separate Unmanned Systems Regiment “Kraken” of the 3rd Army Corps strikes a presumed Russian shelter in Kolodiazky during “Vivaldi.” (date unclear)",
+   "src": [
+    "https://x.com/Vlad_23456/status/2136892885370880013",
+    "https://t.me/ab3army/7776"
+   ]
+  },
+  {
+   "id": "g141ea465-f557-46e8-97c3-8a3bb837f749",
+   "url": "https://x.com/Bielitzling/status/2136816237011255341",
+   "date": "2026-12-26",
+   "time": "",
+   "unit": "475th Assault Regiment",
+   "unit_tr": "",
+   "place": "Vil'khuvatka",
+   "oblast": "Kharkiv",
+   "lat": 50.186954,
+   "lon": 37.514883,
+   "coords_text": "50.186954, 37.514883",
+   "plus": "9G2V5GP7+QX",
+   "geolocator": "Bielitzling",
+   "links": [
+    "https://www.youtube.com/watch?v=qv1O20JpUmg",
+    "https://geoconfirmed.org/ukraine/141ea465-f557-46e8-97c3-8a3bb837f749"
+   ],
+   "side": "ua",
+   "added": "2026-12-28",
+   "gc": "141ea465-f557-46e8-97c3-8a3bb837f749",
+   "desc": "5:22 - 475th Assault Regiment \"Code 9.2\" operating in Vilkhuvatka, Kharkiv Oblast",
+   "src": [
+    "https://www.youtube.com/watch?v=qv1O20JpUmg"
+   ]
+  },
+  {
+   "id": "g0c13af0b-aa0f-478d-a359-01cefc364c50",
+   "url": "https://x.com/Bielitzling/status/2136816237011255341",
+   "date": "2026-12-26",
+   "time": "",
+   "unit": "475th Assault Regiment",
+   "unit_tr": "",
+   "place": "Vil'khuvatka",
+   "oblast": "Kharkiv",
+   "lat": 50.18843,
+   "lon": 37.513241,
+   "coords_text": "50.18843, 37.513241",
+   "plus": "9G2V5GQ7+97",
+   "geolocator": "Bielitzling",
+   "links": [
+    "https://www.youtube.com/watch?v=qv1O20JpUmg",
+    "https://geoconfirmed.org/ukraine/0c13af0b-aa0f-478d-a359-01cefc364c50"
+   ],
+   "side": "ua",
+   "added": "2026-12-28",
+   "gc": "0c13af0b-aa0f-478d-a359-01cefc364c50",
+   "desc": "6:06 - 475th Assault Regiment \"Code 9.2\" operating in Vilkhuvatka, Kharkiv Oblast",
+   "src": [
+    "https://www.youtube.com/watch?v=qv1O20JpUmg"
+   ]
+  },
   {
    "id": "gae78ef14-56c7-4304-8bf5-42c5d5e68def",
    "url": "https://x.com/meowqai/status/2136518910010929354",
