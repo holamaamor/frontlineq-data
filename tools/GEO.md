@@ -50,6 +50,9 @@ marks a placemark it had to leave out for that reason as `"<date>:wait"` in geo/
 every run while its date is inside the window (10 days). Russian-side points and strikes on cities are not looked at
 again. `--recheck` looks at every placemark of the window once more. geo/gc_dismissed.json lists placemarks removed
 from the Geo Box on purpose (2026-12-19: 113 strikes inside Russia and 18 Russian-side posts); they never come back.
+GEODISMISS-v1 (2026-12-28): the editor's DISMISS writes the entry's GeoConfirmed id into `ids` (an entry without one:
+its id into `other`) and BACK TO NEW takes it out, so a dismissed entry is hidden on every device and the scan never
+brings it back. Keep both lists when this file is edited by hand.
 
 ## geo/events.json — GeoConfirmed 2026 front-line geolocations as events (GEOEV-v1)
 
