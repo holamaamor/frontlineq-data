@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:38:37Z",
+ "updated": "2026-12-28T12:41:17Z",
  "items": [
   {
    "id": "g9cd356ee-d754-4b73-b848-3db80c093642",
@@ -27,6 +27,72 @@
    "src": [
     "https://x.com/Vlad_23456/status/2136892885370880013",
     "https://t.me/ab3army/7776"
+   ]
+  },
+  {
+   "id": "ga7579485-c3df-4816-8c61-a88f85357243",
+   "url": "https://x.com/ne_kotletka/status/2137317593983922226",
+   "date": "2026-12-27",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Smolensk (Russia)",
+   "oblast": "Smolensk",
+   "lat": 54.817632,
+   "lon": 32.048938,
+   "coords_text": "54.817632, 32.048938",
+   "plus": "9G6JR29X+3H",
+   "geolocator": "ne_kotletka",
+   "links": [
+    "https://t.me/exilenova_plus/36447",
+    "https://t.me/s/anohin67",
+    "https://x.com/ne_kotletka/status/2137330015486328906",
+    "https://www.pravda.com.ua/eng/news/2026/12/28/8069660/",
+    "https://www.opensanctions.org/entities/NK-o9Hva42nwRbGA25tvuKMAQ/",
+    "https://geoconfirmed.org/ukraine/a7579485-c3df-4816-8c61-a88f85357243"
+   ],
+   "side": "ua",
+   "added": "2026-12-28",
+   "gc": "a7579485-c3df-4816-8c61-a88f85357243",
+   "desc": "Point of view in west direction - Fire in Smolensk, towards the sanctioned Smolensk Aviation Plant following a reported warning on social media about Ukrainian drone and missile threats.",
+   "src": [
+    "https://x.com/ne_kotletka/status/2137330015486328906",
+    "https://t.me/exilenova_plus/36447",
+    "https://www.pravda.com.ua/eng/news/2026/12/28/8069660/",
+    "https://t.me/s/anohin67",
+    "https://www.opensanctions.org/entities/NK-o9Hva42nwRbGA25tvuKMAQ/"
+   ]
+  },
+  {
+   "id": "g6f7debfc-d48a-4d67-b51e-eeab6a5600bb",
+   "url": "https://x.com/neonhandrail/status/2137317329369543000",
+   "date": "2026-12-27",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Smolensk (Russia)",
+   "oblast": "Smolensk",
+   "lat": 54.815156,
+   "lon": 32.045571,
+   "coords_text": "54.815156, 32.045571",
+   "plus": "9G6JR28W+36",
+   "geolocator": "neonhandrail",
+   "links": [
+    "https://t.me/s/anohin67",
+    "https://x.com/VyshnyaOstap/status/2137312663122411811",
+    "https://www.pravda.com.ua/eng/news/2026/12/28/8069660/",
+    "https://www.opensanctions.org/entities/NK-o9Hva42nwRbGA25tvuKMAQ/",
+    "https://geoconfirmed.org/ukraine/6f7debfc-d48a-4d67-b51e-eeab6a5600bb"
+   ],
+   "side": "ua",
+   "added": "2026-12-28",
+   "gc": "6f7debfc-d48a-4d67-b51e-eeab6a5600bb",
+   "desc": "Point of view in norh direction - Fire in Smolensk, towards the sanctioned Smolensk Aviation Plant following a reported warning on social media about Ukrainian drone and missile threats.",
+   "src": [
+    "https://x.com/VyshnyaOstap/status/2137312663122411811",
+    "https://www.pravda.com.ua/eng/news/2026/12/28/8069660/",
+    "https://t.me/s/anohin67",
+    "https://www.opensanctions.org/entities/NK-o9Hva42nwRbGA25tvuKMAQ/"
    ]
   },
   {
