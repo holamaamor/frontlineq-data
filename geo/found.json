@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-28T21:43:43Z",
+ "updated": "2026-12-29T02:36:17Z",
  "items": [
+  {
+   "id": "gced05419-8b35-4dc2-9663-6e8a86bce94c",
+   "url": "https://x.com/moklasen/status/2137682522691506262",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "152nd Jaeger Brigade",
+   "unit_tr": "",
+   "place": "Kotlyne",
+   "oblast": "Donetsk",
+   "lat": 48.266055,
+   "lon": 37.076398,
+   "coords_text": "48.266055, 37.076398",
+   "plus": "8GWV738G+CH",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/AK9_ZSU/2433",
+    "https://x.com/moklasen/status/2137680622370132181",
+    "https://geoconfirmed.org/ukraine/ced05419-8b35-4dc2-9663-6e8a86bce94c"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "ced05419-8b35-4dc2-9663-6e8a86bce94c",
+   "desc": "1:03 - Light vehicle destroyed by Ukrainian strikes. (rough location)",
+   "src": [
+    "https://x.com/moklasen/status/2137680622370132181",
+    "https://t.me/AK9_ZSU/2433"
+   ]
+  },
   {
    "id": "gbead2190-5398-4ffd-9059-dea9cfa351f1",
    "url": "https://x.com/richardzai38580/status/2137602477973512348",
@@ -31,6 +59,34 @@
    ]
   },
   {
+   "id": "gb7244569-f97b-4caa-a957-9ce3123baecb",
+   "url": "https://x.com/moklasen/status/2137682522691506262",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "152nd Jaeger Brigade",
+   "unit_tr": "",
+   "place": "Kotlyne",
+   "oblast": "Donetsk",
+   "lat": 48.26808,
+   "lon": 37.0474347,
+   "coords_text": "48.26808, 37.0474347",
+   "plus": "8GWV729W+6X",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/AK9_ZSU/2433",
+    "https://x.com/moklasen/status/2137680622370132181",
+    "https://geoconfirmed.org/ukraine/b7244569-f97b-4caa-a957-9ce3123baecb"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "b7244569-f97b-4caa-a957-9ce3123baecb",
+   "desc": "0:46 - Lada Niva destroyed by Ukrainian strikes.",
+   "src": [
+    "https://x.com/moklasen/status/2137680622370132181",
+    "https://t.me/AK9_ZSU/2433"
+   ]
+  },
+  {
    "id": "g9cd356ee-d754-4b73-b848-3db80c093642",
    "url": "https://x.com/Vlad_23456/status/2136892513449603161",
    "date": "2026-12-28",
@@ -56,6 +112,96 @@
    "src": [
     "https://x.com/Vlad_23456/status/2136892885370880013",
     "https://t.me/ab3army/7776"
+   ]
+  },
+  {
+   "id": "g342154c3-45b2-4e3b-8680-89f3864f9dcc",
+   "url": "https://x.com/moklasen/status/2137682522691506262",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "152nd Jaeger Brigade",
+   "unit_tr": "",
+   "place": "Kotlyne",
+   "oblast": "Donetsk",
+   "lat": 48.265882,
+   "lon": 37.076103,
+   "coords_text": "48.265882, 37.076103",
+   "plus": "8GWV738G+9C",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/AK9_ZSU/2433",
+    "https://x.com/moklasen/status/2137680622370132181",
+    "https://geoconfirmed.org/ukraine/342154c3-45b2-4e3b-8680-89f3864f9dcc"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "342154c3-45b2-4e3b-8680-89f3864f9dcc",
+   "desc": "0:03 - Light vehicle destroyed by Ukrainian strikes. (rough location)",
+   "src": [
+    "https://x.com/moklasen/status/2137680622370132181",
+    "https://t.me/AK9_ZSU/2433"
+   ]
+  },
+  {
+   "id": "gc1709658-e4f8-4932-84fe-978c079bea87",
+   "url": "https://x.com/Grimm_Intel/status/2137301687375139261",
+   "date": "2026-12-27",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Smolensk (Russia)",
+   "oblast": "Smolensk",
+   "lat": 54.812674,
+   "lon": 32.042381,
+   "coords_text": "54.812674, 32.042381",
+   "plus": "9G6JR27R+3X",
+   "geolocator": "Grimm_Intel",
+   "links": [
+    "https://t.me/s/anohin67",
+    "https://x.com/FaytuksNetwork/status/2137301244268142677",
+    "https://x.com/Exilenova_plus/status/2137294215558369397",
+    "https://www.pravda.com.ua/eng/news/2026/12/28/8069660/",
+    "https://www.opensanctions.org/entities/NK-o9Hva42nwRbGA25tvuKMAQ/",
+    "https://geoconfirmed.org/ukraine/c1709658-e4f8-4932-84fe-978c079bea87"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "c1709658-e4f8-4932-84fe-978c079bea87",
+   "desc": "POV - Fire in Smolensk, at the Aircraft factory",
+   "src": [
+    "https://x.com/FaytuksNetwork/status/2137301244268142677",
+    "https://x.com/Exilenova_plus/status/2137294215558369397",
+    "https://www.pravda.com.ua/eng/news/2026/12/28/8069660/",
+    "https://t.me/s/anohin67",
+    "https://www.opensanctions.org/entities/NK-o9Hva42nwRbGA25tvuKMAQ/"
+   ]
+  },
+  {
+   "id": "gbb7c1faf-3008-4bba-8da0-a64ecb433c0a",
+   "url": "https://x.com/Kukulkan415/status/2137260906010591482",
+   "date": "2026-12-27",
+   "time": "",
+   "unit": "105th Seperate Territorial Defense Brigade",
+   "unit_tr": "",
+   "place": "Gora-Podol (Russia)",
+   "oblast": "Belgorod",
+   "lat": 50.457865,
+   "lon": 35.652661,
+   "coords_text": "50.457865, 35.652661",
+   "plus": "9G2QFM53+43",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/Corpsarmy/3502",
+    "https://x.com/PuenteUribarri/status/2137119120738951407",
+    "https://geoconfirmed.org/ukraine/bb7c1faf-3008-4bba-8da0-a64ecb433c0a"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "bb7c1faf-3008-4bba-8da0-a64ecb433c0a",
+   "desc": "0:00-0:25 - UAZ-452 destroyed by FPV strikes.",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2137119120738951407",
+    "https://t.me/Corpsarmy/3502"
    ]
   },
   {
@@ -121,6 +267,62 @@
    ]
   },
   {
+   "id": "g9864c45a-e1d7-494e-bf7e-854d86b9d92a",
+   "url": "https://x.com/Kukulkan415/status/2137272847852581362",
+   "date": "2026-12-27",
+   "time": "",
+   "unit": "105th Seperate Territorial Defense Brigade",
+   "unit_tr": "",
+   "place": "Grayvoron (Russia)",
+   "oblast": "Belgorod",
+   "lat": 50.486244,
+   "lon": 35.663448,
+   "coords_text": "50.486244, 35.663448",
+   "plus": "9G2QFMP7+F9",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/Corpsarmy/3502",
+    "https://x.com/PuenteUribarri/status/2137119120738951407",
+    "https://geoconfirmed.org/ukraine/9864c45a-e1d7-494e-bf7e-854d86b9d92a"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "9864c45a-e1d7-494e-bf7e-854d86b9d92a",
+   "desc": "0:31 - 0:41 - FPV Attack on a Russian soldier",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2137119120738951407",
+    "https://t.me/Corpsarmy/3502"
+   ]
+  },
+  {
+   "id": "g770ca011-dede-40f1-81d7-dad1d3f324fc",
+   "url": "https://x.com/ZoamSc2/status/2137305420381536637",
+   "date": "2026-12-27",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Lyman",
+   "oblast": "Donetsk",
+   "lat": 48.978071,
+   "lon": 37.808965,
+   "coords_text": "48.978071, 37.808965",
+   "plus": "8GWVXRH5+6H",
+   "geolocator": "ZoamSc2",
+   "links": [
+    "https://x.com/ZoamSc2/status/2137305422889660558",
+    "https://www.tiktok.com/@aleksey.rom/video/7723880769055132929",
+    "https://geoconfirmed.org/ukraine/770ca011-dede-40f1-81d7-dad1d3f324fc"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "770ca011-dede-40f1-81d7-dad1d3f324fc",
+   "desc": "UA infantry walks in central Lyman during a foggy morning near Nova",
+   "src": [
+    "https://x.com/ZoamSc2/status/2137305422889660558",
+    "https://www.tiktok.com/@aleksey.rom/video/7723880769055132929"
+   ]
+  },
+  {
    "id": "g6f7debfc-d48a-4d67-b51e-eeab6a5600bb",
    "url": "https://x.com/neonhandrail/status/2137317329369543000",
    "date": "2026-12-27",
@@ -150,6 +352,62 @@
     "https://www.pravda.com.ua/eng/news/2026/12/28/8069660/",
     "https://t.me/s/anohin67",
     "https://www.opensanctions.org/entities/NK-o9Hva42nwRbGA25tvuKMAQ/"
+   ]
+  },
+  {
+   "id": "g5b00e132-674f-4ece-ae16-e5c1c4c5de2f",
+   "url": "https://x.com/Vlad_23456/status/2137283962506490081",
+   "date": "2026-12-27",
+   "time": "",
+   "unit": "125th Separate Heavy Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Ivanivka",
+   "oblast": "Donetsk",
+   "lat": 49.105473,
+   "lon": 37.946434,
+   "coords_text": "49.105473, 37.946434",
+   "plus": "8GXV4W4W+5H",
+   "geolocator": "Vlad_23456",
+   "links": [
+    "https://t.me/ab3army/7779",
+    "https://x.com/Vlad_23456/status/2137284092177653897",
+    "https://geoconfirmed.org/ukraine/5b00e132-674f-4ece-ae16-e5c1c4c5de2f"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "5b00e132-674f-4ece-ae16-e5c1c4c5de2f",
+   "desc": "0:54-0:58 - The 125th Separate Mechanized Brigade’s UAV unit destroyed a presumed Russian troop shelter in the village of Ivanivka as part of “Vivaldi” (date unclear)",
+   "src": [
+    "https://x.com/Vlad_23456/status/2137284092177653897",
+    "https://t.me/ab3army/7779"
+   ]
+  },
+  {
+   "id": "g1bff77be-9613-40bf-abb7-de64ce7505b5",
+   "url": "https://x.com/Kukulkan415/status/2137280381313527822",
+   "date": "2026-12-27",
+   "time": "",
+   "unit": "105th Seperate Territorial Defense Brigade",
+   "unit_tr": "",
+   "place": "Grayvoron (Russia)",
+   "oblast": "Belgorod",
+   "lat": 50.486352,
+   "lon": 35.663626,
+   "coords_text": "50.486352, 35.663626",
+   "plus": "9G2QFMP7+GF",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/Corpsarmy/3502",
+    "https://x.com/PuenteUribarri/status/2137119120738951407",
+    "https://geoconfirmed.org/ukraine/1bff77be-9613-40bf-abb7-de64ce7505b5"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "1bff77be-9613-40bf-abb7-de64ce7505b5",
+   "desc": "0:25 - 0:31 - FPV Attack on a Russian soldier",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2137119120738951407",
+    "https://t.me/Corpsarmy/3502"
    ]
   },
   {
@@ -256,6 +514,36 @@
    "src": [
     "https://x.com/meowqai/status/2136518910010929354",
     "https://t.me/robert_magyar/3091"
+   ]
+  },
+  {
+   "id": "g7ea9bb74-98ef-4fa3-827d-b0202f3de4d8",
+   "url": "https://x.com/ZoamSc2/status/2137309166431764915",
+   "date": "2026-12-25",
+   "time": "",
+   "unit": "117th Territorial Defense Battalion",
+   "unit_tr": "",
+   "place": "Lyman",
+   "oblast": "Donetsk",
+   "lat": 48.965042,
+   "lon": 37.811526,
+   "coords_text": "48.965042, 37.811526",
+   "plus": "8GWVXR86+2J",
+   "geolocator": "ZoamSc2",
+   "links": [
+    "https://t.me/Sokill_117_tro/293",
+    "https://x.com/ZoamSc2/status/2137309168810045803",
+    "https://x.com/GirkinGirkin/status/2136528461124534539",
+    "https://geoconfirmed.org/ukraine/7ea9bb74-98ef-4fa3-827d-b0202f3de4d8"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "7ea9bb74-98ef-4fa3-827d-b0202f3de4d8",
+   "desc": "UA infantry from 1st Unmanned Systems Battalion \"Sokil\" of the 117th TDF Brigade raise the UA flag in Lyman",
+   "src": [
+    "https://x.com/ZoamSc2/status/2137309168810045803",
+    "https://t.me/Sokill_117_tro/293",
+    "https://x.com/GirkinGirkin/status/2136528461124534539"
    ]
   },
   {
@@ -13554,34 +13842,6 @@
    "src": [
     "https://x.com/Kukulkan415/status/2116250676481478889",
     "https://t.me/robert_magyar/2941"
-   ]
-  },
-  {
-   "id": "g40e61c0a-ca24-4144-a4aa-d60736a29c36",
-   "url": "https://x.com/MikiValbuena/status/2115843178142289971",
-   "date": "2026-10-29",
-   "time": "",
-   "unit": "UAV Interceptor Unit \"Posipaki\" / \"Minions\"",
-   "unit_tr": "",
-   "place": "Hryhorivs'ke",
-   "oblast": "Zaporizhia",
-   "lat": 47.75149,
-   "lon": 35.473978,
-   "coords_text": "47.75149, 35.473978",
-   "plus": "8GVQQF2F+HH",
-   "geolocator": "MikiValbuena",
-   "links": [
-    "https://t.me/posipaki2025/400",
-    "https://x.com/MikiValbuena/status/2115843184056012980",
-    "https://geoconfirmed.org/ukraine/40e61c0a-ca24-4144-a4aa-d60736a29c36"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "40e61c0a-ca24-4144-a4aa-d60736a29c36",
-   "desc": "Rough location - Presumed Russian Sarych-2 drone intercepted by FPV from UAV Interceptor Unit \"Posipaki\" / \"Minions\".",
-   "src": [
-    "https://x.com/MikiValbuena/status/2115843184056012980",
-    "https://t.me/posipaki2025/400"
    ]
   }
  ]
