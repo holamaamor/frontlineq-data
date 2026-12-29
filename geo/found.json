@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:36:33Z",
+ "updated": "2026-12-29T12:36:09Z",
  "items": [
   {
    "id": "gced05419-8b35-4dc2-9663-6e8a86bce94c",
@@ -1597,6 +1597,40 @@
    "src": [
     "https://x.com/PuenteUribarri/status/2135063695076024476",
     "https://t.me/brygada47/2801"
+   ]
+  },
+  {
+   "id": "g4b7a0d1a-e1d2-45b0-9103-3a9ed12ffa7c",
+   "url": "https://x.com/klinger66/status/2137878904451059998",
+   "date": "2026-12-21",
+   "time": "",
+   "unit": "42nd Guards Motorized Rifle Division, 65th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.457293,
+   "lon": 35.820001,
+   "coords_text": "47.457293, 35.820001",
+   "plus": "8GVQFR4C+W2",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/ZS42MSD/10309",
+    "https://t.me/ombr65/972",
+    "https://x.com/moklasen/status/2137870767983628710",
+    "https://ukr.warspotting.net/view/48670/315015/",
+    "https://x.com/moklasen/status/2137870773188751390",
+    "https://x.com/moklasen/status/2135020964832284874",
+    "https://geoconfirmed.org/ukraine/4b7a0d1a-e1d2-45b0-9103-3a9ed12ffa7c"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "4b7a0d1a-e1d2-45b0-9103-3a9ed12ffa7c",
+   "desc": "Tank stuck in the mud.",
+   "src": [
+    "https://x.com/moklasen/status/2137870773188751390",
+    "https://t.me/ZS42MSD/10309",
+    "https://x.com/moklasen/status/2135020964832284874",
+    "https://t.me/ombr65/972"
    ]
   },
   {
