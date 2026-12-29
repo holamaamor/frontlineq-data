@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-29T17:36:22Z",
+ "updated": "2026-12-29T21:36:48Z",
  "items": [
+  {
+   "id": "gdbb6d709-8bce-4c4a-abc1-7aa5e84d8fe1",
+   "url": "https://x.com/klinger66/status/2138009783940817183",
+   "date": "2026-12-29",
+   "time": "",
+   "unit": "65th Mechanized Brigade , 422nd Regiment of Unmanned Systems \"Luftwaffe\"",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.478596,
+   "lon": 35.84531,
+   "coords_text": "47.478596, 35.84531",
+   "plus": "8GVQFRHW+C4",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/luftwaffe422/1363",
+    "https://t.me/ombr65/984",
+    "https://ukr.warspotting.net/view/48646/",
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://geoconfirmed.org/ukraine/dbb6d709-8bce-4c4a-abc1-7aa5e84d8fe1"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "dbb6d709-8bce-4c4a-abc1-7aa5e84d8fe1",
+   "desc": "Destroyed Tigr-M (orange)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://t.me/luftwaffe422/1363",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://t.me/ombr65/984"
+   ]
+  },
+  {
+   "id": "g8cfcaed8-e782-4433-b686-bd7336eab1a2",
+   "url": "https://x.com/klinger66/status/2138009783940817183",
+   "date": "2026-12-29",
+   "time": "",
+   "unit": "65th Mechanized Brigade , 422nd Regiment of Unmanned Systems \"Luftwaffe\"",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.477354,
+   "lon": 35.845251,
+   "coords_text": "47.477354, 35.845251",
+   "plus": "8GVQFRGW+W4",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/luftwaffe422/1363",
+    "https://t.me/ombr65/984",
+    "https://x.com/klinger66/status/2138019198932779123",
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://geoconfirmed.org/ukraine/8cfcaed8-e782-4433-b686-bd7336eab1a2"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "8cfcaed8-e782-4433-b686-bd7336eab1a2",
+   "desc": "Static Tank hit by FPV (blue, rough location)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://t.me/luftwaffe422/1363",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://t.me/ombr65/984"
+   ]
+  },
+  {
+   "id": "g2f06e9f5-af6d-47f7-8416-d08d157496b6",
+   "url": "https://x.com/klinger66/status/2138009783940817183",
+   "date": "2026-12-29",
+   "time": "",
+   "unit": "65th Mechanized Brigade , 422nd Regiment of Unmanned Systems \"Luftwaffe\"",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.478819,
+   "lon": 35.845423,
+   "coords_text": "47.478819, 35.845423",
+   "plus": "8GVQFRHW+G5",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/luftwaffe422/1363",
+    "https://t.me/ombr65/984",
+    "https://ukr.warspotting.net/view/48650/314955/",
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://geoconfirmed.org/ukraine/2f06e9f5-af6d-47f7-8416-d08d157496b6"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "2f06e9f5-af6d-47f7-8416-d08d157496b6",
+   "desc": "Burning Tank (white)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://t.me/luftwaffe422/1363",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://t.me/ombr65/984"
+   ]
+  },
   {
    "id": "gced05419-8b35-4dc2-9663-6e8a86bce94c",
    "url": "https://x.com/moklasen/status/2137682522691506262",
@@ -776,6 +875,36 @@
    "src": [
     "https://x.com/PuenteUribarri/status/2135807667394208057",
     "https://t.me/ombr65/975"
+   ]
+  },
+  {
+   "id": "ge5b021aa-9ef7-4587-8312-15c8e81ef973",
+   "url": "https://x.com/klinger66/status/2138000731885945326",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "1st Seperate SBS Center",
+   "unit_tr": "",
+   "place": "Verbove",
+   "oblast": "Zaporizhia",
+   "lat": 47.440338,
+   "lon": 35.955516,
+   "coords_text": "47.440338, 35.955516",
+   "plus": "8GVQCXR4+46",
+   "geolocator": "klinger66",
+   "links": [
+    "https://x.com/1usc_army/status/2137636956355854638",
+    "https://x.com/Itarintama/status/2137837578896183545",
+    "https://www.instagram.com/reels/DhdtA8WtGxj/",
+    "https://geoconfirmed.org/ukraine/e5b021aa-9ef7-4587-8312-15c8e81ef973"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "e5b021aa-9ef7-4587-8312-15c8e81ef973",
+   "desc": "1:54 - FPV strike on a Tank in Verbove",
+   "src": [
+    "https://x.com/1usc_army/status/2137636956355854638",
+    "https://x.com/Itarintama/status/2137837578896183545",
+    "https://www.instagram.com/reels/DhdtA8WtGxj/"
    ]
   },
   {
@@ -1725,6 +1854,37 @@
     "https://x.com/blinzka/status/2134999710310273319",
     "https://united24media.com/war-in-ukraine/drones-target-russias-largest-caucasus-arsenal-a-key-hub-for-north-korean-ammunition-25404",
     "https://censor.net/en/news/4039707/68th-grau-ammunition-depot-has-been-attacked-in-north-ossetia-near-mozdok"
+   ]
+  },
+  {
+   "id": "g2b4ef833-9909-40ed-af25-b7b6e8ef84e9",
+   "url": "https://x.com/klinger66/status/2137976048029687851",
+   "date": "2026-12-21",
+   "time": "",
+   "unit": "422nd Regiment of Unmanned Systems \"Luftwaffe\"",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.456571,
+   "lon": 35.819848,
+   "coords_text": "47.456571, 35.819848",
+   "plus": "8GVQFR49+JW",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/luftwaffe422/1368",
+    "https://x.com/klinger66/status/2137981999675773028",
+    "https://x.com/klinger66/status/2137878904451059998",
+    "https://x.com/moklasen/status/2137870767983628710",
+    "https://x.com/moklasen/status/2137974213285715997",
+    "https://geoconfirmed.org/ukraine/2b4ef833-9909-40ed-af25-b7b6e8ef84e9"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "2b4ef833-9909-40ed-af25-b7b6e8ef84e9",
+   "desc": "Vid1 1:22-1:30 - Static Russian AFV hit by FPV, presumably damaged/destroyed",
+   "src": [
+    "https://x.com/moklasen/status/2137974213285715997",
+    "https://t.me/luftwaffe422/1368"
    ]
   },
   {
@@ -13825,120 +13985,6 @@
    "src": [
     "https://x.com/meowqai/status/2124557838651404301",
     "https://t.me/Khyzhak_brigade/3502"
-   ]
-  },
-  {
-   "id": "gd88db522-ef93-4d4d-9cb2-3fa1761bb917",
-   "url": "https://x.com/moklasen/status/2116624416247353376",
-   "date": "2026-10-30",
-   "time": "",
-   "unit": "1st Presidential Operational Brigade \"Bureva\"",
-   "unit_tr": "",
-   "place": "Malynivka",
-   "oblast": "Donetsk",
-   "lat": 48.33526,
-   "lon": 37.41945,
-   "coords_text": "48.33526, 37.41945",
-   "plus": "8GWV8CP9+4Q",
-   "geolocator": "moklasen",
-   "links": [
-    "https://t.me/bureviy_brigade/5574",
-    "https://x.com/moklasen/status/2116624420290605487",
-    "https://geoconfirmed.org/ukraine/d88db522-ef93-4d4d-9cb2-3fa1761bb917"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "d88db522-ef93-4d4d-9cb2-3fa1761bb917",
-   "desc": "0:16 - Drone strike on Quad",
-   "src": [
-    "https://x.com/moklasen/status/2116624420290605487",
-    "https://t.me/bureviy_brigade/5574"
-   ]
-  },
-  {
-   "id": "gb8b2aa1d-52a9-4f7a-851a-1e0cf90177bb",
-   "url": "https://x.com/moklasen/status/2116623464320971196",
-   "date": "2026-10-30",
-   "time": "",
-   "unit": "82nd Air Assault Brigade",
-   "unit_tr": "",
-   "place": "Yablukove",
-   "oblast": "Zaporizhia",
-   "lat": 47.73609,
-   "lon": 36.34835,
-   "coords_text": "47.73609, 36.34835",
-   "plus": "8GVRP8PX+C8",
-   "geolocator": "moklasen",
-   "links": [
-    "https://t.me/zsu82odshbr/3899",
-    "https://x.com/moklasen/status/2116623469203108193",
-    "https://geoconfirmed.org/ukraine/b8b2aa1d-52a9-4f7a-851a-1e0cf90177bb"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "b8b2aa1d-52a9-4f7a-851a-1e0cf90177bb",
-   "desc": "0:12 - Group of Russian soldiers hit by FPV",
-   "src": [
-    "https://x.com/moklasen/status/2116623469203108193",
-    "https://t.me/zsu82odshbr/3899"
-   ]
-  },
-  {
-   "id": "g9bb824cb-1157-4667-b090-d28dfaaa2f6d",
-   "url": "https://x.com/GeoConfirmed/status/2116311188057284727",
-   "date": "2026-10-30",
-   "time": "",
-   "unit": "Strike Wing Platoon \"SKYFOM\"",
-   "unit_tr": "",
-   "place": "Tarasivka",
-   "oblast": "Luhansk",
-   "lat": 49.658319,
-   "lon": 38.39872,
-   "coords_text": "49.658319, 38.39872",
-   "plus": "8GXWM95X+8F",
-   "geolocator": "GeoConfirmed",
-   "links": [
-    "https://t.me/kiber_boroshno/13666",
-    "https://t.me/ab3army/7627",
-    "https://x.com/99Dominik_/status/2116223011569467534",
-    "https://x.com/cyber_boroshno/status/2116221319834399052",
-    "https://x.com/99Dominik_/status/2116223449492513204",
-    "https://geoconfirmed.org/ukraine/9bb824cb-1157-4667-b090-d28dfaaa2f6d"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "9bb824cb-1157-4667-b090-d28dfaaa2f6d",
-   "desc": "A Russian Mi-8 helicopter was destroyed by Ukrainian forces.",
-   "src": [
-    "https://x.com/99Dominik_/status/2116223449492513204",
-    "https://t.me/ab3army/7627"
-   ]
-  },
-  {
-   "id": "g7b638211-4119-422a-b8d4-53ecb9830f32",
-   "url": "https://x.com/Kukulkan415/status/2116250676481478889",
-   "date": "2026-10-30",
-   "time": "",
-   "unit": "",
-   "unit_tr": "",
-   "place": "Razine",
-   "oblast": "Donetsk",
-   "lat": 48.373178,
-   "lon": 37.309199,
-   "coords_text": "48.373178, 37.309199",
-   "plus": "8GWV98F5+7M",
-   "geolocator": "Kukulkan415",
-   "links": [
-    "https://t.me/robert_magyar/2941",
-    "https://geoconfirmed.org/ukraine/7b638211-4119-422a-b8d4-53ecb9830f32"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "7b638211-4119-422a-b8d4-53ecb9830f32",
-   "desc": "2:45 - end FPV attack on Russian vehicle.",
-   "src": [
-    "https://x.com/Kukulkan415/status/2116250676481478889",
-    "https://t.me/robert_magyar/2941"
    ]
   }
  ]
