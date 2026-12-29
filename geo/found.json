@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:36:09Z",
+ "updated": "2026-12-29T17:36:22Z",
  "items": [
   {
    "id": "gced05419-8b35-4dc2-9663-6e8a86bce94c",
@@ -112,6 +112,35 @@
    "src": [
     "https://x.com/Vlad_23456/status/2136892885370880013",
     "https://t.me/ab3army/7776"
+   ]
+  },
+  {
+   "id": "g3c1dd523-ec8c-4dfe-b6a9-82d5d8f3eca1",
+   "url": "https://x.com/moklasen/status/2137694639549251727",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "32nd Mechanized Brigade \"Steel\", Unmanned Systems Battalion \"Umbrella\"",
+   "unit_tr": "",
+   "place": "Hryshyne",
+   "oblast": "Donetsk",
+   "lat": 48.296312,
+   "lon": 37.05634,
+   "coords_text": "48.296312, 37.05634",
+   "plus": "8GWV73W4+GG",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/rozvidka_noem/27559",
+    "https://x.com/klinger66/status/2137910307205038587",
+    "https://x.com/moklasen/status/2137694642254811368",
+    "https://geoconfirmed.org/ukraine/3c1dd523-ec8c-4dfe-b6a9-82d5d8f3eca1"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "3c1dd523-ec8c-4dfe-b6a9-82d5d8f3eca1",
+   "desc": "Drone strikes on Russian infantry.",
+   "src": [
+    "https://x.com/moklasen/status/2137694642254811368",
+    "https://t.me/rozvidka_noem/27559"
    ]
   },
   {
@@ -1454,6 +1483,40 @@
    "src": [
     "https://x.com/99Dominik_/status/2135027840391532797",
     "https://t.me/rubaka_77/373"
+   ]
+  },
+  {
+   "id": "gdac7fdec-9de8-42f5-bbc0-e77897ce96e7",
+   "url": "https://x.com/klinger66/status/2137878904451059998",
+   "date": "2026-12-21",
+   "time": "",
+   "unit": "42nd Guards Motorized Rifle Division, 65th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.457304,
+   "lon": 35.819883,
+   "coords_text": "47.457304, 35.819883",
+   "plus": "8GVQFR49+WX",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/ZS42MSD/10309",
+    "https://t.me/ombr65/972",
+    "https://x.com/moklasen/status/2137870767983628710",
+    "https://ukr.warspotting.net/view/48671/315015/",
+    "https://x.com/moklasen/status/2137870773188751390",
+    "https://x.com/moklasen/status/2135020964832284874",
+    "https://geoconfirmed.org/ukraine/dac7fdec-9de8-42f5-bbc0-e77897ce96e7"
+   ],
+   "side": "ua",
+   "added": "2026-12-29",
+   "gc": "dac7fdec-9de8-42f5-bbc0-e77897ce96e7",
+   "desc": "VPK-URAL stuck in the mud, hit by FPV in Vid2 (orange)",
+   "src": [
+    "https://x.com/moklasen/status/2137870773188751390",
+    "https://t.me/ZS42MSD/10309",
+    "https://x.com/moklasen/status/2135020964832284874",
+    "https://t.me/ombr65/972"
    ]
   },
   {
