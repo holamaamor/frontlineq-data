@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:36:58Z",
+ "updated": "2026-12-30T07:36:29Z",
  "items": [
   {
    "id": "gdbb6d709-8bce-4c4a-abc1-7aa5e84d8fe1",
@@ -101,6 +101,64 @@
    ]
   },
   {
+   "id": "ge008c41e-5bec-42b7-a86b-f2d697eff18e",
+   "url": "https://x.com/LloydUkrYT/status/2137647294799393164",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Luhove",
+   "oblast": "Zaporizhia",
+   "lat": 47.5082,
+   "lon": 35.369825,
+   "coords_text": "47.5082, 35.369825",
+   "plus": "8GVQG959+7W",
+   "geolocator": "LloydUkrYT",
+   "links": [
+    "https://t.me/WarArchive_ua/40108",
+    "https://t.me/soniah_hub/20123",
+    "https://x.com/LloydUkrYT/status/2137646611232944586",
+    "https://geoconfirmed.org/ukraine/e008c41e-5bec-42b7-a86b-f2d697eff18e"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "e008c41e-5bec-42b7-a86b-f2d697eff18e",
+   "desc": "0:10 - Ukrainian Airstrike.",
+   "src": [
+    "https://x.com/LloydUkrYT/status/2137646611232944586",
+    "https://t.me/soniah_hub/20123",
+    "https://t.me/WarArchive_ua/40108"
+   ]
+  },
+  {
+   "id": "gd1087c69-288d-4e40-bc37-f2ffbba61d56",
+   "url": "https://x.com/Kukulkan415/status/2137623854373621887",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Novaya Tavolzhanka (Russia)",
+   "oblast": "Belgorod",
+   "lat": 50.345222,
+   "lon": 36.849499,
+   "coords_text": "50.345222, 36.849499",
+   "plus": "9G2R8RWX+3Q",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/kharkivnapriamok/5801",
+    "https://x.com/PuenteUribarri/status/2137479849115594814",
+    "https://geoconfirmed.org/ukraine/d1087c69-288d-4e40-bc37-f2ffbba61d56"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "d1087c69-288d-4e40-bc37-f2ffbba61d56",
+   "desc": "Attack on a Russian mobile fire support vehicle",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2137479849115594814",
+    "https://t.me/kharkivnapriamok/5801"
+   ]
+  },
+  {
    "id": "gced05419-8b35-4dc2-9663-6e8a86bce94c",
    "url": "https://x.com/moklasen/status/2137682522691506262",
    "date": "2026-12-28",
@@ -126,6 +184,34 @@
    "src": [
     "https://x.com/moklasen/status/2137680622370132181",
     "https://t.me/AK9_ZSU/2433"
+   ]
+  },
+  {
+   "id": "gc5eebb58-ecaf-4b54-85f4-68592eacd979",
+   "url": "https://x.com/Kukulkan415/status/2137647441885462555",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "Unmanned Systems Battalion “Huntsmen”",
+   "unit_tr": "",
+   "place": "Korenevo (Russia)",
+   "oblast": "",
+   "lat": 51.405605,
+   "lon": 34.929908,
+   "coords_text": "51.405605, 34.929908",
+   "plus": "9G3PCW4H+6X",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/HUNTSMEN71/1932",
+    "https://x.com/PuenteUribarri/status/2137501754799579406",
+    "https://geoconfirmed.org/ukraine/c5eebb58-ecaf-4b54-85f4-68592eacd979"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "c5eebb58-ecaf-4b54-85f4-68592eacd979",
+   "desc": "0:12 - Drone Attack on a light vehicle.",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2137501754799579406",
+    "https://t.me/HUNTSMEN71/1932"
    ]
   },
   {
@@ -214,6 +300,62 @@
    ]
   },
   {
+   "id": "g8bf1c8da-6c4f-4a27-aa51-1b257a16de23",
+   "url": "https://x.com/Kukulkan415/status/2137652095012778062",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "Unmanned Systems Battalion “Huntsmen”",
+   "unit_tr": "",
+   "place": "Snagost' (Russia)",
+   "oblast": "Kursk",
+   "lat": 51.313591,
+   "lon": 34.892612,
+   "coords_text": "51.313591, 34.892612",
+   "plus": "9G3P8V7V+C2",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/HUNTSMEN71/1932",
+    "https://x.com/PuenteUribarri/status/2137501754799579406",
+    "https://geoconfirmed.org/ukraine/8bf1c8da-6c4f-4a27-aa51-1b257a16de23"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "8bf1c8da-6c4f-4a27-aa51-1b257a16de23",
+   "desc": "0:16 - Drone Attack on a light vehicle.",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2137501754799579406",
+    "https://t.me/HUNTSMEN71/1932"
+   ]
+  },
+  {
+   "id": "g812ce07a-4b09-49f3-9183-a7f234e1d012",
+   "url": "https://x.com/Kukulkan415/status/2137645339142443278",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "Unmanned Systems Battalion “Huntsmen”",
+   "unit_tr": "",
+   "place": "",
+   "oblast": "",
+   "lat": 51.415363,
+   "lon": 34.9064,
+   "coords_text": "51.415363, 34.9064",
+   "plus": "",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/HUNTSMEN71/1932",
+    "https://x.com/PuenteUribarri/status/2137501754799579406",
+    "https://geoconfirmed.org/ukraine/812ce07a-4b09-49f3-9183-a7f234e1d012"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "812ce07a-4b09-49f3-9183-a7f234e1d012",
+   "desc": "0:14 - Drone Attack on a light vehicle.",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2137501754799579406",
+    "https://t.me/HUNTSMEN71/1932"
+   ]
+  },
+  {
    "id": "g3c1dd523-ec8c-4dfe-b6a9-82d5d8f3eca1",
    "url": "https://x.com/moklasen/status/2137694639549251727",
    "date": "2026-12-28",
@@ -243,6 +385,36 @@
    ]
   },
   {
+   "id": "g38c97444-9109-4528-b6dc-f1a98c9f70b8",
+   "url": "https://x.com/LloydUkrYT/status/2137647586379206667",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Luhove",
+   "oblast": "Zaporizhia",
+   "lat": 47.498537,
+   "lon": 35.350997,
+   "coords_text": "47.498537, 35.350997",
+   "plus": "8GVQF9X2+C9",
+   "geolocator": "LloydUkrYT",
+   "links": [
+    "https://t.me/WarArchive_ua/40108",
+    "https://t.me/soniah_hub/20123",
+    "https://x.com/LloydUkrYT/status/2137646611232944586",
+    "https://geoconfirmed.org/ukraine/38c97444-9109-4528-b6dc-f1a98c9f70b8"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "38c97444-9109-4528-b6dc-f1a98c9f70b8",
+   "desc": "0:18 - Ukrainian Airstrike.",
+   "src": [
+    "https://x.com/LloydUkrYT/status/2137646611232944586",
+    "https://t.me/soniah_hub/20123",
+    "https://t.me/WarArchive_ua/40108"
+   ]
+  },
+  {
    "id": "g342154c3-45b2-4e3b-8680-89f3864f9dcc",
    "url": "https://x.com/moklasen/status/2137682522691506262",
    "date": "2026-12-28",
@@ -268,6 +440,34 @@
    "src": [
     "https://x.com/moklasen/status/2137680622370132181",
     "https://t.me/AK9_ZSU/2433"
+   ]
+  },
+  {
+   "id": "g13ff90b1-3c34-420e-bbc3-2c48a54091bd",
+   "url": "https://x.com/Kukulkan415/status/2137657554310500521",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "Unmanned Systems Battalion “Huntsmen”",
+   "unit_tr": "",
+   "place": "Korenevo (Russia)",
+   "oblast": "",
+   "lat": 51.399948,
+   "lon": 34.921205,
+   "coords_text": "51.399948, 34.921205",
+   "plus": "9G3P9WXC+XF",
+   "geolocator": "Kukulkan415",
+   "links": [
+    "https://t.me/HUNTSMEN71/1932",
+    "https://x.com/PuenteUribarri/status/2137501754799579406",
+    "https://geoconfirmed.org/ukraine/13ff90b1-3c34-420e-bbc3-2c48a54091bd"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "13ff90b1-3c34-420e-bbc3-2c48a54091bd",
+   "desc": "0:18 - Drone Attack on a light vehicle.",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2137501754799579406",
+    "https://t.me/HUNTSMEN71/1932"
    ]
   },
   {
@@ -1060,6 +1260,40 @@
    ]
   },
   {
+   "id": "gb0fbb23c-20d7-4205-92f2-0770c1f32ad0",
+   "url": "https://x.com/klinger66/status/2138105250758418738",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "65th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.46996,
+   "lon": 35.845611,
+   "coords_text": "47.46996, 35.845611",
+   "plus": "8GVQFR9W+X6",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/ombr65/975",
+    "https://t.me/ombr65/984",
+    "https://x.com/PuenteUribarri/status/2135807667394208057",
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://geoconfirmed.org/ukraine/b0fbb23c-20d7-4205-92f2-0770c1f32ad0"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "b0fbb23c-20d7-4205-92f2-0770c1f32ad0",
+   "desc": "Vid1 0:38 - BTR hit by FPV, unclear result (blue)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2135807667394208057",
+    "https://t.me/ombr65/975",
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://t.me/ombr65/984"
+   ]
+  },
+  {
    "id": "ga0f35b6d-ef74-46f2-924d-c3e0759039eb",
    "url": "https://x.com/klinger66/status/2135839238281109862",
    "date": "2026-12-23",
@@ -1388,6 +1622,40 @@
    ]
   },
   {
+   "id": "g2311d0ca-fd8d-49a9-bfec-d35ac5050d82",
+   "url": "https://x.com/klinger66/status/2138105250758418738",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "65th Mechanized Brigade , 422nd Regiment of Unmanned Systems \"Luftwaffe\"",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.470883,
+   "lon": 35.846047,
+   "coords_text": "47.470883, 35.846047",
+   "plus": "8GVQFRCW+9C",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/luftwaffe422/1363",
+    "https://t.me/ombr65/984",
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://geoconfirmed.org/ukraine/2311d0ca-fd8d-49a9-bfec-d35ac5050d82"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "2311d0ca-fd8d-49a9-bfec-d35ac5050d82",
+   "desc": "VPK Ural hit in Vid1, destroyed in Vid2 (rough location, yellow)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2136081553667277159",
+    "https://t.me/luftwaffe422/1363",
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://t.me/ombr65/984"
+   ]
+  },
+  {
    "id": "g207fb16b-bbdc-4ac3-a256-3fd0022ec3c4",
    "url": "https://x.com/GeoConfirmed/status/2135894522047480184",
    "date": "2026-12-23",
@@ -1571,6 +1839,34 @@
    ]
   },
   {
+   "id": "ge9836314-5f29-4573-ae54-160da8d36635",
+   "url": "https://x.com/moklasen/status/2137861564665663787",
+   "date": "2026-12-22",
+   "time": "",
+   "unit": "225th Assault Regiment, 7th Rapid Response Corps",
+   "unit_tr": "",
+   "place": "Hulyaipole",
+   "oblast": "Zaporizhia",
+   "lat": 47.689753,
+   "lon": 36.211066,
+   "coords_text": "47.689753, 36.211066",
+   "plus": "8GVRM6Q6+WC",
+   "geolocator": "moklasen",
+   "links": [
+    "https://x.com/7corpsDSHV/status/2135390394166710551",
+    "https://www.facebook.com/watch/?v=4140896206214959",
+    "https://geoconfirmed.org/ukraine/e9836314-5f29-4573-ae54-160da8d36635"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "e9836314-5f29-4573-ae54-160da8d36635",
+   "desc": "0:53 & 1:13 Destroyed MT-LB (orange)",
+   "src": [
+    "https://x.com/7corpsDSHV/status/2135390394166710551",
+    "https://www.facebook.com/watch/?v=4140896206214959"
+   ]
+  },
+  {
    "id": "g93ef4084-74ff-40b6-9150-ad9c7a9abfb3",
    "url": "https://x.com/jimmhelloman555/status/2135535292094480785",
    "date": "2026-12-22",
@@ -1684,6 +1980,62 @@
    "src": [
     "https://www.tiktok.com/@vitaliiboiko270/video/7722025139734416658",
     "https://x.com/GirkinGirkin/status/2135387993011564754"
+   ]
+  },
+  {
+   "id": "g57d86d2f-0480-41a6-bf45-3bd4d3774bed",
+   "url": "https://x.com/moklasen/status/2137861564665663787",
+   "date": "2026-12-22",
+   "time": "",
+   "unit": "225th Assault Regiment, 7th Rapid Response Corps",
+   "unit_tr": "",
+   "place": "Hulyaipole",
+   "oblast": "Zaporizhia",
+   "lat": 47.689717,
+   "lon": 36.211125,
+   "coords_text": "47.689717, 36.211125",
+   "plus": "8GVRM6Q6+VC",
+   "geolocator": "moklasen",
+   "links": [
+    "https://x.com/7corpsDSHV/status/2135390394166710551",
+    "https://www.facebook.com/watch/?v=4140896206214959",
+    "https://geoconfirmed.org/ukraine/57d86d2f-0480-41a6-bf45-3bd4d3774bed"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "57d86d2f-0480-41a6-bf45-3bd4d3774bed",
+   "desc": "0:53 & 1:13 Destroyed MT-LB (green)",
+   "src": [
+    "https://x.com/7corpsDSHV/status/2135390394166710551",
+    "https://www.facebook.com/watch/?v=4140896206214959"
+   ]
+  },
+  {
+   "id": "g2f496be9-ff92-45e2-bcea-8b668712d76b",
+   "url": "https://x.com/moklasen/status/2137861564665663787",
+   "date": "2026-12-22",
+   "time": "",
+   "unit": "225th Assault Regiment, 7th Rapid Response Corps",
+   "unit_tr": "",
+   "place": "Hulyaipole",
+   "oblast": "Zaporizhia",
+   "lat": 47.689302,
+   "lon": 36.210878,
+   "coords_text": "47.689302, 36.210878",
+   "plus": "8GVRM6Q6+P9",
+   "geolocator": "moklasen",
+   "links": [
+    "https://x.com/7corpsDSHV/status/2135390394166710551",
+    "https://www.facebook.com/watch/?v=4140896206214959",
+    "https://geoconfirmed.org/ukraine/2f496be9-ff92-45e2-bcea-8b668712d76b"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "2f496be9-ff92-45e2-bcea-8b668712d76b",
+   "desc": "0:53 & 1:13 Static AFV hit by FPV and drone dropped genade",
+   "src": [
+    "https://x.com/7corpsDSHV/status/2135390394166710551",
+    "https://www.facebook.com/watch/?v=4140896206214959"
    ]
   },
   {
