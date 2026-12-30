@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:36:48Z",
+ "updated": "2026-12-30T02:36:58Z",
  "items": [
   {
    "id": "gdbb6d709-8bce-4c4a-abc1-7aa5e84d8fe1",
@@ -1176,6 +1176,36 @@
    ]
   },
   {
+   "id": "g76dfcfc8-150f-409a-93ad-414a4c08d9a3",
+   "url": "https://x.com/klinger66/status/2138035351956635975",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "65th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Novodanylivka",
+   "oblast": "Zaporizhia",
+   "lat": 47.490223,
+   "lon": 35.842378,
+   "coords_text": "47.490223, 35.842378",
+   "plus": "8GVQFRRR+3X",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/ombr65/984",
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://geoconfirmed.org/ukraine/76dfcfc8-150f-409a-93ad-414a4c08d9a3"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "76dfcfc8-150f-409a-93ad-414a4c08d9a3",
+   "desc": "1:30 - FPV strike on AFV",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://t.me/ombr65/984"
+   ]
+  },
+  {
    "id": "g6a4849df-4663-465f-9787-8e6b237c5276",
    "url": "https://x.com/GeoConfirmed/status/2135847316443578812",
    "date": "2026-12-23",
@@ -1323,6 +1353,41 @@
    ]
   },
   {
+   "id": "g23cb1c10-25e5-4e49-8806-d2ac390c9a95",
+   "url": "https://x.com/klinger66/status/2138087116072714438",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "65th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.455589,
+   "lon": 35.820145,
+   "coords_text": "47.455589, 35.820145",
+   "plus": "8GVQFR4C+63",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/ombr65/984",
+    "https://t.me/ombr65/975",
+    "https://x.com/klinger66/status/2136026360112111636",
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://x.com/PuenteUribarri/status/2135807667394208057",
+    "https://geoconfirmed.org/ukraine/23cb1c10-25e5-4e49-8806-d2ac390c9a95"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "23cb1c10-25e5-4e49-8806-d2ac390c9a95",
+   "desc": "Vid1 1:21 /Vid2 0:28-0:33 - Static tank is hit by FPV (white)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://t.me/ombr65/984",
+    "https://x.com/PuenteUribarri/status/2135807667394208057",
+    "https://t.me/ombr65/975"
+   ]
+  },
+  {
    "id": "g207fb16b-bbdc-4ac3-a256-3fd0022ec3c4",
    "url": "https://x.com/GeoConfirmed/status/2135894522047480184",
    "date": "2026-12-23",
@@ -1411,6 +1476,41 @@
     "https://www.facebook.com/watch/?v=1747773683383826",
     "https://x.com/moklasen/status/2135839026967900513",
     "https://t.me/raid_413/2310"
+   ]
+  },
+  {
+   "id": "g0df33808-3e83-4300-9701-01c2d96b78ec",
+   "url": "https://x.com/klinger66/status/2138087116072714438",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "65th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.456015,
+   "lon": 35.820001,
+   "coords_text": "47.456015, 35.820001",
+   "plus": "8GVQFR4C+C2",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/ombr65/984",
+    "https://t.me/ombr65/975",
+    "https://x.com/klinger66/status/2136026360112111636",
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://x.com/PuenteUribarri/status/2135807667394208057",
+    "https://geoconfirmed.org/ukraine/0df33808-3e83-4300-9701-01c2d96b78ec"
+   ],
+   "side": "ua",
+   "added": "2026-12-30",
+   "gc": "0df33808-3e83-4300-9701-01c2d96b78ec",
+   "desc": "Vid1 1:21 /Vid2 0:28-0:33 - Static tank is hit by FPV (orange)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://t.me/ombr65/984",
+    "https://x.com/PuenteUribarri/status/2135807667394208057",
+    "https://t.me/ombr65/975"
    ]
   },
   {
