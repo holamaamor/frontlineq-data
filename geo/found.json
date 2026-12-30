@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-30T17:37:10Z",
+ "updated": "2026-12-30T21:39:31Z",
  "items": [
+  {
+   "id": "gcce611e1-174b-440b-80b3-b6bbbb3d9e64",
+   "url": "https://x.com/moklasen/status/2138345105039798675",
+   "date": "2026-12-30",
+   "time": "",
+   "unit": "421st Battalion of Unmanned Systems \"SAPSAN\"",
+   "unit_tr": "",
+   "place": "Nova Karakuba",
+   "oblast": "Donetsk",
+   "lat": 47.559326,
+   "lon": 37.074878,
+   "coords_text": "47.559326, 37.074878",
+   "plus": "8GVVH35F+PX",
+   "geolocator": "moklasen",
+   "links": [
+    "https://t.me/the421starmy/709",
+    "https://x.com/moklasen/status/2138345107636027725",
+    "https://geoconfirmed.org/ukraine/cce611e1-174b-440b-80b3-b6bbbb3d9e64"
+   ],
+   "side": "ua",
+   "added": "2026-12-31",
+   "gc": "cce611e1-174b-440b-80b3-b6bbbb3d9e64",
+   "desc": "0:05-0:15 - Drone strike on a claimed Russian position.",
+   "src": [
+    "https://x.com/moklasen/status/2138345107636027725",
+    "https://t.me/the421starmy/709"
+   ]
+  },
   {
    "id": "gdbb6d709-8bce-4c4a-abc1-7aa5e84d8fe1",
    "url": "https://x.com/klinger66/status/2138009783940817183",
@@ -14288,155 +14316,6 @@
    "src": [
     "https://x.com/Bielitzling/status/2116864968960127204",
     "https://t.me/ombr41/3434"
-   ]
-  },
-  {
-   "id": "ga697496b-16cf-402c-9aa3-ff605f758bdc",
-   "url": "https://x.com/Vlad_23456/status/2117020121784832346",
-   "date": "2026-10-31",
-   "time": "",
-   "unit": "Unmanned Systems Battalion \"STRIX\" / \"СТРІКС\"",
-   "unit_tr": "",
-   "place": "Masychevo (Russia)",
-   "oblast": "Belgorod",
-   "lat": 50.488533,
-   "lon": 35.75091,
-   "coords_text": "50.488533, 35.75091",
-   "plus": "9G2QFQQ2+C9",
-   "geolocator": "Vlad_23456",
-   "links": [
-    "https://t.me/ssternenko/65501",
-    "https://t.me/strix_kh_ua/689",
-    "https://x.com/Vlad_23456/status/2117020965997523446",
-    "https://geoconfirmed.org/ukraine/a697496b-16cf-402c-9aa3-ff605f758bdc"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "a697496b-16cf-402c-9aa3-ff605f758bdc",
-   "desc": "0:05 - Ukrainian FPV attack on several vehicles",
-   "src": [
-    "https://x.com/Vlad_23456/status/2117020965997523446",
-    "https://t.me/ssternenko/65501",
-    "https://t.me/strix_kh_ua/689"
-   ]
-  },
-  {
-   "id": "g9c5d7c6c-efe0-448f-9b50-c772cde5cfcb",
-   "url": "https://x.com/Vlad_23456/status/2117020121784832346",
-   "date": "2026-10-31",
-   "time": "",
-   "unit": "Unmanned Systems Battalion \"STRIX\" / \"СТРІКС\"",
-   "unit_tr": "",
-   "place": "Masychevo (Russia)",
-   "oblast": "Belgorod",
-   "lat": 50.492645,
-   "lon": 35.76018,
-   "coords_text": "50.492645, 35.76018",
-   "plus": "9G2QFQV6+33",
-   "geolocator": "Vlad_23456",
-   "links": [
-    "https://t.me/ssternenko/65501",
-    "https://t.me/strix_kh_ua/689",
-    "https://x.com/Vlad_23456/status/2117020965997523446",
-    "https://geoconfirmed.org/ukraine/9c5d7c6c-efe0-448f-9b50-c772cde5cfcb"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "9c5d7c6c-efe0-448f-9b50-c772cde5cfcb",
-   "desc": "0:01 - Ukrainian FPV strike on a Gazelle flatbed truck.",
-   "src": [
-    "https://x.com/Vlad_23456/status/2117020965997523446",
-    "https://t.me/ssternenko/65501",
-    "https://t.me/strix_kh_ua/689"
-   ]
-  },
-  {
-   "id": "g93de876e-83fb-43cc-9b53-882055b2d144",
-   "url": "https://x.com/Bielitzling/status/2116553538541404455",
-   "date": "2026-10-31",
-   "time": "",
-   "unit": "116th Mechanized Brigade",
-   "unit_tr": "",
-   "place": "Kup'yans'k-Vuzlovyi",
-   "oblast": "Kharkiv",
-   "lat": 49.680023,
-   "lon": 37.646673,
-   "coords_text": "49.680023, 37.646673",
-   "plus": "8GXVMJJW+2M",
-   "geolocator": "Bielitzling",
-   "links": [
-    "https://t.me/skyraders/1328",
-    "https://x.com/RoadtoMars9/status/2116638412820361474",
-    "https://x.com/Bielitzling/status/2116553542794109298",
-    "https://geoconfirmed.org/ukraine/93de876e-83fb-43cc-9b53-882055b2d144"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "93de876e-83fb-43cc-9b53-882055b2d144",
-   "desc": "0:10 - \"Sky Riders\" hit Russian soldier standing among others in Kupiansk-Vuzloviy, Kharkiv Oblast",
-   "src": [
-    "https://x.com/Bielitzling/status/2116553542794109298",
-    "https://t.me/skyraders/1328"
-   ]
-  },
-  {
-   "id": "g8f01dace-1785-440c-a735-c8310e49c755",
-   "url": "https://x.com/blinzka/status/2116521785533362570",
-   "date": "2026-10-31",
-   "time": "",
-   "unit": "Special Purpose Police Brigade \"Khyzhak\" / \"Predator\"",
-   "unit_tr": "",
-   "place": "Belaya (Russia)",
-   "oblast": "Kursk",
-   "lat": 51.05098,
-   "lon": 35.73857,
-   "coords_text": "51.05098, 35.73857",
-   "plus": "9G3Q3P2Q+9C",
-   "geolocator": "blinzka",
-   "links": [
-    "https://t.me/Khyzhak_brigade/3501",
-    "https://x.com/666_mancer/status/2116270887121076507",
-    "https://www.facebook.com/reel/1107432605525800",
-    "https://www.instagram.com/khyzhak.brigade/reel/DfHOOh_uLaz/",
-    "https://geoconfirmed.org/ukraine/8f01dace-1785-440c-a735-c8310e49c755"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "8f01dace-1785-440c-a735-c8310e49c755",
-   "desc": "0:24-0:30 - A reported Russian 'KOP-3' electronic warfare system is attacked with a drone by Khyzhak/Predator brigade, National Police of Ukraine.",
-   "src": [
-    "https://x.com/666_mancer/status/2116270887121076507",
-    "https://www.facebook.com/reel/1107432605525800",
-    "https://www.instagram.com/khyzhak.brigade/reel/DfHOOh_uLaz/",
-    "https://t.me/Khyzhak_brigade/3501"
-   ]
-  },
-  {
-   "id": "g61df0c95-6bac-4953-8785-10ae0399d945",
-   "url": "https://x.com/meowqai/status/2125209335793938937",
-   "date": "2026-10-31",
-   "time": "",
-   "unit": "Special Purpose Police Brigade \"Khyzhak\" / \"Predator\"",
-   "unit_tr": "",
-   "place": "Kostyantynivka",
-   "oblast": "Donetsk",
-   "lat": 48.50073,
-   "lon": 37.7098,
-   "coords_text": "48.50073, 37.7098",
-   "plus": "8GWVGP25+7W",
-   "geolocator": "meowqai",
-   "links": [
-    "https://t.me/Khyzhak_brigade/3502",
-    "https://x.com/meowqai/status/2124557838651404301",
-    "https://geoconfirmed.org/ukraine/61df0c95-6bac-4953-8785-10ae0399d945"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "61df0c95-6bac-4953-8785-10ae0399d945",
-   "desc": "1:47-2:00 - Khyzhak Patrol Police Brigade hits a destroyed residential apartment building with an FPV in Kostyantynivka, Donetska Region, Ukraine.",
-   "src": [
-    "https://x.com/meowqai/status/2124557838651404301",
-    "https://t.me/Khyzhak_brigade/3502"
    ]
   }
  ]
