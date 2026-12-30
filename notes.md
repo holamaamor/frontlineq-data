@@ -1,4 +1,2 @@
-Front line (CARGO200 map): added 1 day (bugun icin dosya yok, normal)
-Kayiplar: MoD 29 Ara bulteni ve Minfin okunamadi; Ukrinform+UA.news+Censor.net ayni degerler, MoD 28 Ara + artislarla tutarli.
-Mediazona: kontrol edilemedi (sayfa erisimi PROVENANCE_REQUIRED ile reddedildi).
-Militaryland: kontrol edilemedi (API erisimi PROVENANCE_REQUIRED ile reddedildi).
+Front line (CARGO200 map): added 1 day (no file for 2026-12-30 yet; normal).
+Not checked: Blood Loss of Russia (MoD page client_error; Minfin fetch refused PROVENANCE_REQUIRED), Mediazona (fetch refused PROVENANCE_REQUIRED), Militaryland (fetch refused PROVENANCE_REQUIRED).
