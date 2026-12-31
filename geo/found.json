@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:36:28Z",
+ "updated": "2026-12-31T17:44:28Z",
  "items": [
   {
    "id": "gcce611e1-174b-440b-80b3-b6bbbb3d9e64",
@@ -27,6 +27,68 @@
    "src": [
     "https://x.com/moklasen/status/2138345107636027725",
     "https://t.me/the421starmy/709"
+   ]
+  },
+  {
+   "id": "g965a782d-3b26-4363-9290-986000727a57",
+   "url": "https://x.com/99Dominik_/status/2138592817371034046",
+   "date": "2026-12-30",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Rodnikovyi (Russia)",
+   "oblast": "Adygea Republic",
+   "lat": 44.679373,
+   "lon": 40.03059,
+   "coords_text": "44.679373, 40.03059",
+   "plus": "8HP2M2HJ+P6",
+   "geolocator": "99Dominik_",
+   "links": [
+    "https://t.me/avivector/3751",
+    "https://x.com/RedIntelPanda/status/2138065355692273983",
+    "https://x.com/Maks_NAFO_FELLA/status/2138590874808328236",
+    "https://www.pravda.com.ua/eng/news/2026/12/31/8070238/",
+    "https://www.pravda.com.ua/eng/news/2026/12/30/8070112/",
+    "https://geoconfirmed.org/ukraine/965a782d-3b26-4363-9290-986000727a57"
+   ],
+   "side": "ua",
+   "added": "2026-12-31",
+   "gc": "965a782d-3b26-4363-9290-986000727a57",
+   "desc": "Debris at the Khanska military airfield , reportedly a destroyed Su-34 fighter-bomber following a Ukrainian Navy strike",
+   "src": [
+    "https://x.com/Maks_NAFO_FELLA/status/2138590874808328236",
+    "https://t.me/avivector/3751",
+    "https://www.pravda.com.ua/eng/news/2026/12/31/8070238/",
+    "https://www.pravda.com.ua/eng/news/2026/12/30/8070112/"
+   ]
+  },
+  {
+   "id": "g70f5f7df-69be-41b7-9bf1-4d4382b8efb9",
+   "url": "https://x.com/RedIntelPanda/status/2138065355692273983",
+   "date": "2026-12-30",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Gaverdovskii (Russia)",
+   "oblast": "Adygea Republic",
+   "lat": 44.637545,
+   "lon": 40.031917,
+   "coords_text": "44.637545, 40.031917",
+   "plus": "8HP2J2QJ+2Q",
+   "geolocator": "RedIntelPanda",
+   "links": [
+    "https://t.me/supernova_plus/64413",
+    "https://x.com/99Dominik_/status/2138592817371034046",
+    "https://x.com/NotWoofers/status/2138053541461676470",
+    "https://geoconfirmed.org/ukraine/70f5f7df-69be-41b7-9bf1-4d4382b8efb9"
+   ],
+   "side": "ua",
+   "added": "2026-12-31",
+   "gc": "70f5f7df-69be-41b7-9bf1-4d4382b8efb9",
+   "desc": "POV - Fire at the Khanskaya Air Base.",
+   "src": [
+    "https://x.com/NotWoofers/status/2138053541461676470",
+    "https://t.me/supernova_plus/64413"
    ]
   },
   {
@@ -126,6 +188,34 @@
     "https://t.me/luftwaffe422/1363",
     "https://www.facebook.com/watch/?v=1198315993156719",
     "https://t.me/ombr65/984"
+   ]
+  },
+  {
+   "id": "gf00e2889-fbb2-45ee-a69d-4cf47f45c12c",
+   "url": "https://x.com/MikiValbuena/status/2137556811234558451",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "237th Separate Unmanned Systems Battalion \"Apachi\" / \"Апачі\"",
+   "unit_tr": "",
+   "place": "Novobohdanivka",
+   "oblast": "Zaporizhia",
+   "lat": 47.07983,
+   "lon": 35.35844,
+   "coords_text": "47.07983, 35.35844",
+   "plus": "8GVQ39H5+W9",
+   "geolocator": "MikiValbuena",
+   "links": [
+    "https://t.me/apachi_fpv/1031",
+    "https://x.com/MikiValbuena/status/2137556814765965384",
+    "https://geoconfirmed.org/ukraine/f00e2889-fbb2-45ee-a69d-4cf47f45c12c"
+   ],
+   "side": "ua",
+   "added": "2026-12-31",
+   "gc": "f00e2889-fbb2-45ee-a69d-4cf47f45c12c",
+   "desc": "1:04-1:08 - Russian Comms antenna attacked by FPV",
+   "src": [
+    "https://x.com/MikiValbuena/status/2137556814765965384",
+    "https://t.me/apachi_fpv/1031"
    ]
   },
   {
@@ -438,6 +528,34 @@
    ]
   },
   {
+   "id": "g7ca0b3f2-c2ce-413a-97b9-523518188f39",
+   "url": "https://x.com/MikiValbuena/status/2137556807015104538",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "237th Separate Unmanned Systems Battalion \"Apachi\" / \"Апачі\"",
+   "unit_tr": "",
+   "place": "Tokmak",
+   "oblast": "Zaporizhia",
+   "lat": 47.249282,
+   "lon": 35.71766,
+   "coords_text": "47.249282, 35.71766",
+   "plus": "8GVQ6PX9+P3",
+   "geolocator": "MikiValbuena",
+   "links": [
+    "https://t.me/apachi_fpv/1031",
+    "https://x.com/MikiValbuena/status/2137556814765965384",
+    "https://geoconfirmed.org/ukraine/7ca0b3f2-c2ce-413a-97b9-523518188f39"
+   ],
+   "side": "ua",
+   "added": "2026-12-31",
+   "gc": "7ca0b3f2-c2ce-413a-97b9-523518188f39",
+   "desc": "0:36-0:52 - Russian Comms antenna attacked by FPV",
+   "src": [
+    "https://x.com/MikiValbuena/status/2137556814765965384",
+    "https://t.me/apachi_fpv/1031"
+   ]
+  },
+  {
    "id": "g3c1dd523-ec8c-4dfe-b6a9-82d5d8f3eca1",
    "url": "https://x.com/moklasen/status/2137694639549251727",
    "date": "2026-12-28",
@@ -578,6 +696,34 @@
    "src": [
     "https://x.com/PuenteUribarri/status/2137501754799579406",
     "https://t.me/HUNTSMEN71/1932"
+   ]
+  },
+  {
+   "id": "g122a8d4d-93d8-47bb-ae58-87f71f368d73",
+   "url": "https://x.com/meowqai/status/2137572983518675080",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "Assault Brigade \"Lyut\"",
+   "unit_tr": "",
+   "place": "Kostyantynivka",
+   "oblast": "Donetsk",
+   "lat": 48.52103,
+   "lon": 37.67844,
+   "coords_text": "48.52103, 37.67844",
+   "plus": "8GWVGMCH+C9",
+   "geolocator": "meowqai",
+   "links": [
+    "https://t.me/liut_npu/2233",
+    "https://x.com/meowqai/status/2137573106525032725",
+    "https://geoconfirmed.org/ukraine/122a8d4d-93d8-47bb-ae58-87f71f368d73"
+   ],
+   "side": "ua",
+   "added": "2026-12-31",
+   "gc": "122a8d4d-93d8-47bb-ae58-87f71f368d73",
+   "desc": "0:24 - UA Assault Brigade “Lyut” of the National Police FPV hits something in Kostyantynivka, Donetska Region, Ukraine.",
+   "src": [
+    "https://x.com/meowqai/status/2137572983518675080",
+    "https://t.me/liut_npu/2233"
    ]
   },
   {
