@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:39:31Z",
+ "updated": "2026-12-31T02:36:08Z",
  "items": [
   {
    "id": "gcce611e1-174b-440b-80b3-b6bbbb3d9e64",
@@ -353,6 +353,32 @@
    "src": [
     "https://x.com/PuenteUribarri/status/2137501754799579406",
     "https://t.me/HUNTSMEN71/1932"
+   ]
+  },
+  {
+   "id": "g8b2f8f05-f6b5-4276-a0f7-41f992723787",
+   "url": "https://x.com/ZoamSc2/status/2137744214733799929",
+   "date": "2026-12-28",
+   "time": "",
+   "unit": "2nd Assault Infantry Battalion, 59th Guards Tank Regiment",
+   "unit_tr": "",
+   "place": "Novolyubivka",
+   "oblast": "Luhansk",
+   "lat": 49.170208,
+   "lon": 37.927748,
+   "coords_text": "49.170208, 37.927748",
+   "plus": "8GXV5WCH+33",
+   "geolocator": "ZoamSc2",
+   "links": [
+    "https://www.youtube.com/watch?v=a49M_0NJzxo",
+    "https://geoconfirmed.org/ukraine/8b2f8f05-f6b5-4276-a0f7-41f992723787"
+   ],
+   "side": "ua",
+   "added": "2026-12-31",
+   "gc": "8b2f8f05-f6b5-4276-a0f7-41f992723787",
+   "desc": "The UA 2nd Assault Battalion of the 3rd Assault Brigade reportedly killed the RU commander of the 59th Tank Regiment, call sign \"Lifter\", with FPV drones. (Late Summer 2026)",
+   "src": [
+    "https://www.youtube.com/watch?v=a49M_0NJzxo"
    ]
   },
   {
@@ -790,6 +816,34 @@
    "desc": "Ukrainian Soldier filming Druzhkivka",
    "src": [
     "https://x.com/GirkinGirkin/status/2136707518805996002"
+   ]
+  },
+  {
+   "id": "g56462e91-3dcd-4055-b625-7bf392438074",
+   "url": "https://x.com/99Dominik_/status/2137653233216582079",
+   "date": "2026-12-26",
+   "time": "",
+   "unit": "65th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Tavriiske",
+   "oblast": "Zaporizhia",
+   "lat": 47.646472,
+   "lon": 35.704539,
+   "coords_text": "47.646472, 35.704539",
+   "plus": "8GVQJPW3+HR",
+   "geolocator": "99Dominik_",
+   "links": [
+    "https://t.me/ombr65/979",
+    "https://x.com/99Dominik_/status/2137653589585658028",
+    "https://geoconfirmed.org/ukraine/56462e91-3dcd-4055-b625-7bf392438074"
+   ],
+   "side": "ua",
+   "added": "2026-12-31",
+   "gc": "56462e91-3dcd-4055-b625-7bf392438074",
+   "desc": "A Russian FPV drone hit a car, reportedly during a ceasefire, killing a woman and injuring two men.",
+   "src": [
+    "https://x.com/99Dominik_/status/2137653589585658028",
+    "https://t.me/ombr65/979"
    ]
   },
   {
