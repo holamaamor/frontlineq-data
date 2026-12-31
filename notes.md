@@ -1,2 +1,4 @@
-Front line (CARGO200 map): added 1 day (no file for 2026-12-30 yet; normal).
-Not checked: Blood Loss of Russia (MoD page client_error; Minfin fetch refused PROVENANCE_REQUIRED), Mediazona (fetch refused PROVENANCE_REQUIRED), Militaryland (fetch refused PROVENANCE_REQUIRED).
+Front line (CARGO200 map): added 1 day (no file for 2026-12-31 yet - normal)
+Mediazona: kontrol edilemedi (WebFetch PROVENANCE_REQUIRED, izin verilmedi).
+Militaryland: kontrol edilemedi (WebFetch PROVENANCE_REQUIRED, izin verilmedi).
+Kayıplar: MoD sayfası (client error) ve Minfin (PROVENANCE_REQUIRED) okunamadı; Ukrinform + Censor.net aynı 15 değeri verdi, bunlarla yazıldı.
