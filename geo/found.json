@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-31T17:44:28Z",
+ "updated": "2026-12-31T21:36:22Z",
  "items": [
+  {
+   "id": "gdf866669-5f76-4ac4-8e23-ce3934b5dd07",
+   "url": "https://x.com/Kharkovsky73765/status/2138193208601350651",
+   "date": "2026-12-30",
+   "time": "",
+   "unit": "Fire Support Company \"Rug\"",
+   "unit_tr": "",
+   "place": "Alisivka",
+   "oblast": "Kharkiv",
+   "lat": 50.262673862461355,
+   "lon": 36.304314243243965,
+   "coords_text": "50.262673862461355, 36.304314243243965",
+   "plus": "9G2R7873+3P",
+   "geolocator": "Kharkovsky73765",
+   "links": [
+    "https://t.me/rug_international/788",
+    "https://geoconfirmed.org/ukraine/df866669-5f76-4ac4-8e23-ce3934b5dd07"
+   ],
+   "side": "ua",
+   "added": "2026-12-31",
+   "gc": "df866669-5f76-4ac4-8e23-ce3934b5dd07",
+   "desc": "0:33 - Ukrainian soldiers attacked a Russian position near Alisovka (area)",
+   "src": [
+    "https://x.com/Kharkovsky73765/status/2138193208601350651",
+    "https://t.me/rug_international/788"
+   ]
+  },
   {
    "id": "gcce611e1-174b-440b-80b3-b6bbbb3d9e64",
    "url": "https://x.com/moklasen/status/2138345105039798675",
@@ -27,6 +54,34 @@
    "src": [
     "https://x.com/moklasen/status/2138345107636027725",
     "https://t.me/the421starmy/709"
+   ]
+  },
+  {
+   "id": "gb824e359-ebc1-4acb-bb30-69c3a4adaf72",
+   "url": "https://x.com/Kharkovsky73765/status/2138194299296907333",
+   "date": "2026-12-30",
+   "time": "",
+   "unit": "Fire Support Company \"Rug\"",
+   "unit_tr": "",
+   "place": "Hoptivka",
+   "oblast": "Kharkiv",
+   "lat": 50.286950034857156,
+   "lon": 36.26938583315356,
+   "coords_text": "50.286950034857156, 36.26938583315356",
+   "plus": "9G2R77P9+QQ",
+   "geolocator": "Kharkovsky73765",
+   "links": [
+    "https://t.me/rug_international/788",
+    "https://x.com/Kharkovsky73765/status/2138193208601350651",
+    "https://geoconfirmed.org/ukraine/b824e359-ebc1-4acb-bb30-69c3a4adaf72"
+   ],
+   "side": "ua",
+   "added": "2026-12-31",
+   "gc": "b824e359-ebc1-4acb-bb30-69c3a4adaf72",
+   "desc": "2:15 - Ukrainian soldiers attacked a Russian position near Alisovka (area)",
+   "src": [
+    "https://x.com/Kharkovsky73765/status/2138193208601350651",
+    "https://t.me/rug_international/788"
    ]
   },
   {
@@ -89,6 +144,62 @@
    "src": [
     "https://x.com/NotWoofers/status/2138053541461676470",
     "https://t.me/supernova_plus/64413"
+   ]
+  },
+  {
+   "id": "g54a588b0-b6eb-4fb4-8883-44acff42539b",
+   "url": "https://x.com/jimmhelloman555/status/2138260446767726715",
+   "date": "2026-12-30",
+   "time": "",
+   "unit": "414th Separate Unmanned Systems Brigade \"Birds of the Magyar\"",
+   "unit_tr": "",
+   "place": "Chernihivka",
+   "oblast": "Donetsk",
+   "lat": 48.420799,
+   "lon": 37.154027,
+   "coords_text": "48.420799, 37.154027",
+   "plus": "8GWVC5C3+8J",
+   "geolocator": "jimmhelloman555",
+   "links": [
+    "https://t.me/robert_magyar/3100",
+    "https://x.com/PuenteUribarri/status/2138179667119296898",
+    "https://geoconfirmed.org/ukraine/54a588b0-b6eb-4fb4-8883-44acff42539b"
+   ],
+   "side": "ua",
+   "added": "2026-12-31",
+   "gc": "54a588b0-b6eb-4fb4-8883-44acff42539b",
+   "desc": "The 414th Brigade “Magyar’s Birds” attack Russian soldier with an FPV Drone",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2138179667119296898",
+    "https://t.me/robert_magyar/3100"
+   ]
+  },
+  {
+   "id": "g07e1081e-2ddc-4873-95ca-14ee1b772974",
+   "url": "https://x.com/Kharkovsky73765/status/2138194537520459855",
+   "date": "2026-12-30",
+   "time": "",
+   "unit": "Fire Support Company \"Rug\"",
+   "unit_tr": "",
+   "place": "Hoptivka",
+   "oblast": "Kharkiv",
+   "lat": 50.285206492164605,
+   "lon": 36.26455580414677,
+   "coords_text": "50.285206492164605, 36.26455580414677",
+   "plus": "9G2R77P7+3R",
+   "geolocator": "Kharkovsky73765",
+   "links": [
+    "https://t.me/rug_international/788",
+    "https://x.com/Kharkovsky73765/status/2138193208601350651",
+    "https://geoconfirmed.org/ukraine/07e1081e-2ddc-4873-95ca-14ee1b772974"
+   ],
+   "side": "ua",
+   "added": "2026-12-31",
+   "gc": "07e1081e-2ddc-4873-95ca-14ee1b772974",
+   "desc": "2:53 - Ukrainian soldiers raised the flag in Hoptivka",
+   "src": [
+    "https://x.com/Kharkovsky73765/status/2138193208601350651",
+    "https://t.me/rug_international/788"
    ]
   },
   {
