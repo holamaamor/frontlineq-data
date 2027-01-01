@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:37:35Z",
+ "updated": "2027-01-01T21:36:59Z",
  "items": [
   {
    "id": "g3e6a2a7d-31b1-4273-90d4-bc59fbd07373",
@@ -1788,6 +1788,36 @@
    ]
   },
   {
+   "id": "gd6698b95-043c-4e05-8949-bf66f8dce58a",
+   "url": "https://x.com/klinger66/status/2139078711274086472",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "412th Unmanned Systems Brigade \"Nemesis\" , 65th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Novodanylivka",
+   "oblast": "Zaporizhia",
+   "lat": 47.498089,
+   "lon": 35.843961,
+   "coords_text": "47.498089, 35.843961",
+   "plus": "8GVQFRXV+6H",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/ombr65/984",
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://geoconfirmed.org/ukraine/d6698b95-043c-4e05-8949-bf66f8dce58a"
+   ],
+   "side": "ua",
+   "added": "2027-01-01",
+   "gc": "d6698b95-043c-4e05-8949-bf66f8dce58a",
+   "desc": "1:19 - Explosion (rough location)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://t.me/ombr65/984"
+   ]
+  },
+  {
    "id": "gd4138b6c-ad9f-4160-822f-f4f271c0bc5e",
    "url": "https://x.com/klinger66/status/2135897836143395257",
    "date": "2026-12-23",
@@ -1874,6 +1904,40 @@
     "https://x.com/moklasen/status/2135841564333088772",
     "https://t.me/corps7DSHV/2027",
     "https://www.facebook.com/watch/?v=1484044253282792"
+   ]
+  },
+  {
+   "id": "gbd0964b8-45c8-462c-9979-42f79e085045",
+   "url": "https://x.com/klinger66/status/2139088246499913861",
+   "date": "2026-12-23",
+   "time": "",
+   "unit": "412th Unmanned Systems Brigade \"Nemesis\" , 65th Mechanized Brigade",
+   "unit_tr": "",
+   "place": "Novodanylivka",
+   "oblast": "Zaporizhia",
+   "lat": 47.49737,
+   "lon": 35.842817,
+   "coords_text": "47.49737, 35.842817",
+   "plus": "8GVQFRWV+W4",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/nemesis_412/1826",
+    "https://t.me/ombr65/984",
+    "https://x.com/PuenteUribarri/status/2136232182020804764",
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://geoconfirmed.org/ukraine/bd0964b8-45c8-462c-9979-42f79e085045"
+   ],
+   "side": "ua",
+   "added": "2027-01-01",
+   "gc": "bd0964b8-45c8-462c-9979-42f79e085045",
+   "desc": "0:21 - Static AFV attacked by FPV (rough location), unclear result",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2136232182020804764",
+    "https://t.me/nemesis_412/1826",
+    "https://x.com/PuenteUribarri/status/2138010248212349394",
+    "https://www.facebook.com/watch/?v=1198315993156719",
+    "https://t.me/ombr65/984"
    ]
   },
   {
