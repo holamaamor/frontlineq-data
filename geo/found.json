@@ -1,6 +1,34 @@
 {
- "updated": "2027-01-01T02:35:57Z",
+ "updated": "2027-01-01T07:36:11Z",
  "items": [
+  {
+   "id": "g3e6a2a7d-31b1-4273-90d4-bc59fbd07373",
+   "url": "https://x.com/neonhandrail/status/2138816348411269246",
+   "date": "2026-12-31",
+   "time": "",
+   "unit": "UAS Company \"Aerobomber\"",
+   "unit_tr": "",
+   "place": "Vesela Tarasivka",
+   "oblast": "Luhansk",
+   "lat": 48.511876,
+   "lon": 39.087529,
+   "coords_text": "48.511876, 39.087529",
+   "plus": "8GWXG36Q+Q2",
+   "geolocator": "neonhandrail",
+   "links": [
+    "https://t.me/aerobomber_ua/511",
+    "https://x.com/Aerobomber_UA/status/2138732423739298198",
+    "https://geoconfirmed.org/ukraine/3e6a2a7d-31b1-4273-90d4-bc59fbd07373"
+   ],
+   "side": "ua",
+   "added": "2027-01-01",
+   "gc": "3e6a2a7d-31b1-4273-90d4-bc59fbd07373",
+   "desc": "0:08-0:12 - An Aerobomber drone attacks a Russian Kamaz truck",
+   "src": [
+    "https://x.com/Aerobomber_UA/status/2138732423739298198",
+    "https://t.me/aerobomber_ua/511"
+   ]
+  },
   {
    "id": "g2044ab47-ad5a-4cf0-9c42-deaf5a0f42bf",
    "url": "https://x.com/neonhandrail/status/2138814031096164678",
@@ -24,6 +52,34 @@
    "added": "2027-01-01",
    "gc": "2044ab47-ad5a-4cf0-9c42-deaf5a0f42bf",
    "desc": "Aerobomber drone attacks fuel truck",
+   "src": [
+    "https://x.com/Aerobomber_UA/status/2138732423739298198",
+    "https://t.me/aerobomber_ua/511"
+   ]
+  },
+  {
+   "id": "g06be9f29-a084-46c6-9c6a-4eb5e1d560c2",
+   "url": "https://x.com/neonhandrail/status/2138821327377305795",
+   "date": "2026-12-31",
+   "time": "",
+   "unit": "UAS Company \"Aerobomber\"",
+   "unit_tr": "",
+   "place": "Vesela Tarasivka",
+   "oblast": "Luhansk",
+   "lat": 48.524047,
+   "lon": 39.108015,
+   "coords_text": "48.524047, 39.108015",
+   "plus": "8GWXG4F5+J6",
+   "geolocator": "neonhandrail",
+   "links": [
+    "https://t.me/aerobomber_ua/511",
+    "https://x.com/Aerobomber_UA/status/2138732423739298198",
+    "https://geoconfirmed.org/ukraine/06be9f29-a084-46c6-9c6a-4eb5e1d560c2"
+   ],
+   "side": "ua",
+   "added": "2027-01-01",
+   "gc": "06be9f29-a084-46c6-9c6a-4eb5e1d560c2",
+   "desc": "0:23-0:27 - An Aerobomber drone attacks a Russian military truck",
    "src": [
     "https://x.com/Aerobomber_UA/status/2138732423739298198",
     "https://t.me/aerobomber_ua/511"
