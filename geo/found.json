@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-31T21:36:22Z",
+ "updated": "2027-01-01T02:35:57Z",
  "items": [
+  {
+   "id": "g2044ab47-ad5a-4cf0-9c42-deaf5a0f42bf",
+   "url": "https://x.com/neonhandrail/status/2138814031096164678",
+   "date": "2026-12-31",
+   "time": "",
+   "unit": "UAS Company \"Aerobomber\"",
+   "unit_tr": "",
+   "place": "Mykhailivka",
+   "oblast": "Luhansk",
+   "lat": 48.49507,
+   "lon": 38.914829,
+   "coords_text": "48.49507, 38.914829",
+   "plus": "8GWWFWW7+2W",
+   "geolocator": "neonhandrail",
+   "links": [
+    "https://t.me/aerobomber_ua/511",
+    "https://x.com/Aerobomber_UA/status/2138732423739298198",
+    "https://geoconfirmed.org/ukraine/2044ab47-ad5a-4cf0-9c42-deaf5a0f42bf"
+   ],
+   "side": "ua",
+   "added": "2027-01-01",
+   "gc": "2044ab47-ad5a-4cf0-9c42-deaf5a0f42bf",
+   "desc": "Aerobomber drone attacks fuel truck",
+   "src": [
+    "https://x.com/Aerobomber_UA/status/2138732423739298198",
+    "https://t.me/aerobomber_ua/511"
+   ]
+  },
+  {
+   "id": "ged93e1a5-e5e7-4731-a388-3c9cffa59619",
+   "url": "https://x.com/MikiValbuena/status/2138318074826670473",
+   "date": "2026-12-30",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Rzhavets (Russia)",
+   "oblast": "Belgorod",
+   "lat": 50.432756,
+   "lon": 36.798053,
+   "coords_text": "50.432756, 36.798053",
+   "plus": "9G2RCQMX+46",
+   "geolocator": "MikiValbuena",
+   "links": [
+    "https://t.me/kharkivnapriamok/5844",
+    "https://x.com/PuenteUribarri/status/2138287634069766612",
+    "https://geoconfirmed.org/ukraine/ed93e1a5-e5e7-4731-a388-3c9cffa59619"
+   ],
+   "side": "ua",
+   "added": "2027-01-01",
+   "gc": "ed93e1a5-e5e7-4731-a388-3c9cffa59619",
+   "desc": "A Ukrainian drone attacking a Russian UAZ-452 (rough location)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2138287634069766612",
+    "https://t.me/kharkivnapriamok/5844"
+   ]
+  },
   {
    "id": "gdf866669-5f76-4ac4-8e23-ce3934b5dd07",
    "url": "https://x.com/Kharkovsky73765/status/2138193208601350651",
@@ -82,6 +138,34 @@
    "src": [
     "https://x.com/Kharkovsky73765/status/2138193208601350651",
     "https://t.me/rug_international/788"
+   ]
+  },
+  {
+   "id": "g9f80d597-a977-4a33-96e9-30add23a3944",
+   "url": "https://x.com/Vlad_23456/status/2138413118858367077",
+   "date": "2026-12-30",
+   "time": "",
+   "unit": "10th Mountain Assault Brigade \"Edelweiss\"",
+   "unit_tr": "",
+   "place": "Soledar",
+   "oblast": "Donetsk",
+   "lat": 48.695036,
+   "lon": 38.070966,
+   "coords_text": "48.695036, 38.070966",
+   "plus": "8GWWM3WC+29",
+   "geolocator": "Vlad_23456",
+   "links": [
+    "https://t.me/edelweiss10tg/3181",
+    "https://x.com/Vlad_23456/status/2138413324102496451",
+    "https://geoconfirmed.org/ukraine/9f80d597-a977-4a33-96e9-30add23a3944"
+   ],
+   "side": "ua",
+   "added": "2027-01-01",
+   "gc": "9f80d597-a977-4a33-96e9-30add23a3944",
+   "desc": "0:36-0:37 - FPV attack on a light vehicle",
+   "src": [
+    "https://x.com/Vlad_23456/status/2138413324102496451",
+    "https://t.me/edelweiss10tg/3181"
    ]
   },
   {
@@ -172,6 +256,37 @@
    "src": [
     "https://x.com/PuenteUribarri/status/2138179667119296898",
     "https://t.me/robert_magyar/3100"
+   ]
+  },
+  {
+   "id": "g19b692a8-bdaf-4e1a-956c-fd6f6c81a17d",
+   "url": "https://x.com/Vlad_23456/status/2138413118858367077",
+   "date": "2026-12-30",
+   "time": "",
+   "unit": "10th Mountain Assault Brigade \"Edelweiss\"",
+   "unit_tr": "",
+   "place": "Soledar",
+   "oblast": "Donetsk",
+   "lat": 48.679548,
+   "lon": 38.092894,
+   "coords_text": "48.679548, 38.092894",
+   "plus": "8GWWM3HV+R5",
+   "geolocator": "Vlad_23456",
+   "links": [
+    "https://t.me/edelweiss10tg/3181",
+    "https://x.com/moklasen/status/2138423505117131085",
+    "https://x.com/Vlad_23456/status/2138413324102496451",
+    "https://x.com/moklasen/status/2138423508824666200",
+    "https://geoconfirmed.org/ukraine/19b692a8-bdaf-4e1a-956c-fd6f6c81a17d"
+   ],
+   "side": "ua",
+   "added": "2027-01-01",
+   "gc": "19b692a8-bdaf-4e1a-956c-fd6f6c81a17d",
+   "desc": "0:17-0:19 - FPV attack on a light vehicle",
+   "src": [
+    "https://x.com/Vlad_23456/status/2138413324102496451",
+    "https://t.me/edelweiss10tg/3181",
+    "https://x.com/moklasen/status/2138423508824666200"
    ]
   },
   {
@@ -299,6 +414,34 @@
     "https://t.me/luftwaffe422/1363",
     "https://www.facebook.com/watch/?v=1198315993156719",
     "https://t.me/ombr65/984"
+   ]
+  },
+  {
+   "id": "g06f1e85a-4007-4eb9-bde8-e561fca34d3b",
+   "url": "https://x.com/Vlad_23456/status/2138329278861238737",
+   "date": "2026-12-29",
+   "time": "",
+   "unit": "422nd Regiment of Unmanned Systems \"Luftwaffe\"",
+   "unit_tr": "",
+   "place": "Enerhodar",
+   "oblast": "Zaporizhia",
+   "lat": 47.490892,
+   "lon": 34.64475,
+   "coords_text": "47.490892, 34.64475",
+   "plus": "8GVPFJRV+9V",
+   "geolocator": "Vlad_23456",
+   "links": [
+    "https://t.me/luftwaffe422/1368",
+    "https://x.com/Vlad_23456/status/2138329674128253142",
+    "https://geoconfirmed.org/ukraine/06f1e85a-4007-4eb9-bde8-e561fca34d3b"
+   ],
+   "side": "ua",
+   "added": "2027-01-01",
+   "gc": "06f1e85a-4007-4eb9-bde8-e561fca34d3b",
+   "desc": "0:37-0:44 - FPV attack on a Russian Soldier",
+   "src": [
+    "https://x.com/Vlad_23456/status/2138329674128253142",
+    "https://t.me/luftwaffe422/1368"
    ]
   },
   {
@@ -14513,234 +14656,6 @@
    "src": [
     "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
     "https://x.com/NOELreports/status/2117244474334085314"
-   ]
-  },
-  {
-   "id": "geb462e87-3a29-4812-9d7f-2f8e71a27240",
-   "url": "https://x.com/moklasen/status/2116849346557730994",
-   "date": "2026-11-01",
-   "time": "",
-   "unit": "93rd Mechanized Brigade \"ХОЛОДНИЙ ЯР\" / \"KHOLODNYYAR\"",
-   "unit_tr": "",
-   "place": "Rusyn Yar",
-   "oblast": "Donetsk",
-   "lat": 48.477914,
-   "lon": 37.527854,
-   "coords_text": "48.477914, 37.527854",
-   "plus": "8GWVFGHH+54",
-   "geolocator": "moklasen",
-   "links": [
-    "https://t.me/HolodniyYar_93ombr/3808",
-    "https://x.com/93OMBr1/status/2116804152235856097",
-    "https://www.facebook.com/watch/?v=1129036642828455",
-    "https://geoconfirmed.org/ukraine/eb462e87-3a29-4812-9d7f-2f8e71a27240"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "eb462e87-3a29-4812-9d7f-2f8e71a27240",
-   "desc": "0:16 - Russian soldier hit by FPV",
-   "src": [
-    "https://x.com/93OMBr1/status/2116804152235856097",
-    "https://t.me/HolodniyYar_93ombr/3808",
-    "https://www.facebook.com/watch/?v=1129036642828455"
-   ]
-  },
-  {
-   "id": "gd4b1a2ff-82bd-431a-b8b3-36f5dd25606f",
-   "url": "https://x.com/meowqai/status/2119564814565433700",
-   "date": "2026-11-01",
-   "time": "",
-   "unit": "Unmanned Systems Regiment \"Phoenix\" / \"Фенікс\"",
-   "unit_tr": "",
-   "place": "Dobropillya",
-   "oblast": "Donetsk",
-   "lat": 48.44889,
-   "lon": 37.09257,
-   "coords_text": "48.44889, 37.09257",
-   "plus": "8GWVC3XV+H2",
-   "geolocator": "meowqai",
-   "links": [
-    "https://t.me/feniksdpsu/2579",
-    "https://x.com/PuenteUribarri/status/2117011879042134079",
-    "https://geoconfirmed.org/ukraine/d4b1a2ff-82bd-431a-b8b3-36f5dd25606f"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "d4b1a2ff-82bd-431a-b8b3-36f5dd25606f",
-   "desc": "2:37 - Russian soldier hit by Drone strike, presumably injured",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2117011879042134079",
-    "https://t.me/feniksdpsu/2579"
-   ]
-  },
-  {
-   "id": "gad815663-4c3b-4313-a16a-7f71fced9cfc",
-   "url": "https://x.com/Bielitzling/status/2117004767126073736",
-   "date": "2026-11-01",
-   "time": "",
-   "unit": "39th Coastal Defense Brigade",
-   "unit_tr": "",
-   "place": "Kup'yans'k",
-   "oblast": "Kharkiv",
-   "lat": 49.737026,
-   "lon": 37.616731,
-   "coords_text": "49.737026, 37.616731",
-   "plus": "8GXVPJP8+RM",
-   "geolocator": "Bielitzling",
-   "links": [
-    "https://x.com/Bielitzling/status/2117004772847067376",
-    "https://www.instagram.com/reels/DfNO0g5NzOg/",
-    "https://geoconfirmed.org/ukraine/ad815663-4c3b-4313-a16a-7f71fced9cfc"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "ad815663-4c3b-4313-a16a-7f71fced9cfc",
-   "desc": "\"Bambi\" of the 39nd Marine Brigade attacks Russian soldier with a drone in Kupiansk, Kharkiv Oblast",
-   "src": [
-    "https://x.com/Bielitzling/status/2117004772847067376",
-    "https://www.instagram.com/reels/DfNO0g5NzOg/"
-   ]
-  },
-  {
-   "id": "gad77bdd7-0791-4e9a-a77e-6bbfc9e77523",
-   "url": "https://x.com/ne_kotletka/status/2116810882990686606",
-   "date": "2026-11-01",
-   "time": "",
-   "unit": "3rd Mechanized Battalion",
-   "unit_tr": "",
-   "place": "Yablunivka",
-   "oblast": "Donetsk",
-   "lat": 48.414379,
-   "lon": 37.556308,
-   "coords_text": "48.414379, 37.556308",
-   "plus": "8GWVCH74+QG",
-   "geolocator": "ne_kotletka",
-   "links": [
-    "https://t.me/blak93/15990",
-    "https://t.me/Radisnyi_93/729",
-    "https://x.com/PuenteUribarri/status/2116871518898811256",
-    "https://geoconfirmed.org/ukraine/ad77bdd7-0791-4e9a-a77e-6bbfc9e77523"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "ad77bdd7-0791-4e9a-a77e-6bbfc9e77523",
-   "desc": "0:00-0:08 - FPV attack on Russian soldier. (rough location)",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2116871518898811256",
-    "https://t.me/blak93/15990",
-    "https://t.me/Radisnyi_93/729"
-   ]
-  },
-  {
-   "id": "g600c6b4d-0bc2-49f3-b3ef-f9c354b166ff",
-   "url": "https://x.com/meowqai/status/2119949402227785815",
-   "date": "2026-11-01",
-   "time": "",
-   "unit": "Unmanned Systems Regiment \"Phoenix\" / \"Фенікс\"",
-   "unit_tr": "",
-   "place": "Malynivka",
-   "oblast": "Donetsk",
-   "lat": 48.33012,
-   "lon": 37.45824,
-   "coords_text": "48.33012, 37.45824",
-   "plus": "8GWV8FJ5+27",
-   "geolocator": "meowqai",
-   "links": [
-    "https://t.me/feniksdpsu/2579",
-    "https://x.com/PuenteUribarri/status/2117011879042134079",
-    "https://geoconfirmed.org/ukraine/600c6b4d-0bc2-49f3-b3ef-f9c354b166ff"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "600c6b4d-0bc2-49f3-b3ef-f9c354b166ff",
-   "desc": "1:56-1:59 - Feniks Unmanned Regiment of Border Guards UAV attacks a presumable Russian vehicle in Myrnohrad, Donetska Region, Ukraine.",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2117011879042134079",
-    "https://t.me/feniksdpsu/2579"
-   ]
-  },
-  {
-   "id": "g3f140f14-600b-4161-aa37-6faf36454005",
-   "url": "https://x.com/meowqai/status/2119944793694552535",
-   "date": "2026-11-01",
-   "time": "",
-   "unit": "Unmanned Systems Regiment \"Phoenix\" / \"Фенікс\"",
-   "unit_tr": "",
-   "place": "Myrnohrad",
-   "oblast": "Donetsk",
-   "lat": 48.27597,
-   "lon": 37.27085,
-   "coords_text": "48.27597, 37.27085",
-   "plus": "8GWV77GC+98",
-   "geolocator": "meowqai",
-   "links": [
-    "https://t.me/feniksdpsu/2579",
-    "https://x.com/PuenteUribarri/status/2117011879042134079",
-    "https://geoconfirmed.org/ukraine/3f140f14-600b-4161-aa37-6faf36454005"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "3f140f14-600b-4161-aa37-6faf36454005",
-   "desc": "1:06-1:09 - Feniks Unmanned Regiment of Border Guards UAV attacks a presumable Russian vehicle in Myrnohrad, Donetska Region, Ukraine.",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2117011879042134079",
-    "https://t.me/feniksdpsu/2579"
-   ]
-  },
-  {
-   "id": "g374196bf-4a95-4c73-b3dd-5bb08b21a33c",
-   "url": "https://x.com/meowqai/status/2119959548991582473",
-   "date": "2026-11-01",
-   "time": "",
-   "unit": "Unmanned Systems Regiment \"Phoenix\" / \"Фенікс\"",
-   "unit_tr": "",
-   "place": "Myrnohrad",
-   "oblast": "Donetsk",
-   "lat": 48.34443,
-   "lon": 37.40709,
-   "coords_text": "48.34443, 37.40709",
-   "plus": "8GWV77GC+98",
-   "geolocator": "meowqai",
-   "links": [
-    "https://t.me/feniksdpsu/2579",
-    "https://x.com/PuenteUribarri/status/2117011879042134079",
-    "https://geoconfirmed.org/ukraine/374196bf-4a95-4c73-b3dd-5bb08b21a33c"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "374196bf-4a95-4c73-b3dd-5bb08b21a33c",
-   "desc": "1:11-1:15 - Feniks Unmanned Regiment of Border Guards UAV attacks a presumable Russian vehicle in Myrnohrad, Donetska Region, Ukraine.",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2117011879042134079",
-    "https://t.me/feniksdpsu/2579"
-   ]
-  },
-  {
-   "id": "g184d14ff-f63a-4241-a520-1e2729695e58",
-   "url": "https://x.com/Bielitzling/status/2116864964443214319",
-   "date": "2026-11-01",
-   "time": "",
-   "unit": "41st Separate Mechanized Brigade",
-   "unit_tr": "",
-   "place": "Kup'yans'k",
-   "oblast": "Kharkiv",
-   "lat": 49.696293,
-   "lon": 37.598417,
-   "coords_text": "49.696293, 37.598417",
-   "plus": "8GXVMHWX+G9",
-   "geolocator": "Bielitzling",
-   "links": [
-    "https://t.me/ombr41/3434",
-    "https://x.com/Bielitzling/status/2116864968960127204",
-    "https://geoconfirmed.org/ukraine/184d14ff-f63a-4241-a520-1e2729695e58"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "184d14ff-f63a-4241-a520-1e2729695e58",
-   "desc": "41st Mechanized Brigade hits claimed Russian soldier after spotting his flashlight in Kupiansk, Kharkiv Oblast",
-   "src": [
-    "https://x.com/Bielitzling/status/2116864968960127204",
-    "https://t.me/ombr41/3434"
    ]
   }
  ]
