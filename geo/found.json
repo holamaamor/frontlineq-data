@@ -1,6 +1,168 @@
 {
- "updated": "2027-01-01T21:36:59Z",
+ "updated": "2027-01-02T02:36:37Z",
  "items": [
+  {
+   "id": "gd95f781c-6885-4ad1-a1bd-f93fe9fded3c",
+   "url": "https://x.com/LostWarBot/status/2139121014370127939",
+   "date": "2027-01-02",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Druzhkivka",
+   "oblast": "Donetsk",
+   "lat": 48.638131,
+   "lon": 37.514157,
+   "coords_text": "48.638131, 37.514157",
+   "plus": "8GWVJGQ7+7M",
+   "geolocator": "LostWarBot",
+   "links": [
+    "https://x.com/klinger66/status/2139157365207257140",
+    "https://geoconfirmed.org/ukraine/d95f781c-6885-4ad1-a1bd-f93fe9fded3c"
+   ],
+   "side": "ua",
+   "added": "2027-01-02",
+   "gc": "d95f781c-6885-4ad1-a1bd-f93fe9fded3c",
+   "desc": "0:16 - Destroyed armoured vehicle visible",
+   "src": [
+    "https://x.com/LostWarBot/status/2139121014370127939"
+   ]
+  },
+  {
+   "id": "g9dcb5e06-d9a2-4373-ae32-bb7f73fead73",
+   "url": "https://x.com/LostWarBot/status/2139121014370127939",
+   "date": "2027-01-02",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Druzhkivka",
+   "oblast": "Donetsk",
+   "lat": 48.637805,
+   "lon": 37.513899,
+   "coords_text": "48.637805, 37.513899",
+   "plus": "8GWVJGQ7+4H",
+   "geolocator": "LostWarBot",
+   "links": [
+    "https://x.com/klinger66/status/2139157365207257140",
+    "https://geoconfirmed.org/ukraine/9dcb5e06-d9a2-4373-ae32-bb7f73fead73"
+   ],
+   "side": "ua",
+   "added": "2027-01-02",
+   "gc": "9dcb5e06-d9a2-4373-ae32-bb7f73fead73",
+   "desc": "0:27 - Destroyed armoured vehicle blocks an M113",
+   "src": [
+    "https://x.com/LostWarBot/status/2139121014370127939"
+   ]
+  },
+  {
+   "id": "g980a4308-512b-4e83-9495-2e2e8704e044",
+   "url": "https://x.com/LostWarBot/status/2139121014370127939",
+   "date": "2027-01-02",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Druzhkivka",
+   "oblast": "Donetsk",
+   "lat": 48.637881,
+   "lon": 37.513996,
+   "coords_text": "48.637881, 37.513996",
+   "plus": "8GWVJGQ7+5H",
+   "geolocator": "LostWarBot",
+   "links": [
+    "https://x.com/klinger66/status/2139157365207257140",
+    "https://geoconfirmed.org/ukraine/980a4308-512b-4e83-9495-2e2e8704e044"
+   ],
+   "side": "ua",
+   "added": "2027-01-02",
+   "gc": "980a4308-512b-4e83-9495-2e2e8704e044",
+   "desc": "M113 destroyed by FPV strikes.",
+   "src": [
+    "https://x.com/LostWarBot/status/2139121014370127939"
+   ]
+  },
+  {
+   "id": "g7e17824e-dfc9-4448-b7da-33806051a252",
+   "url": "https://x.com/klinger66/status/2139139510684516806",
+   "date": "2026-12-31",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.473896,
+   "lon": 35.823025,
+   "coords_text": "47.473896, 35.823025",
+   "plus": "8GVQFRFF+H6",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/Ronins_65/1551",
+    "https://x.com/PuenteUribarri/status/2138631690558083114",
+    "https://geoconfirmed.org/ukraine/7e17824e-dfc9-4448-b7da-33806051a252"
+   ],
+   "side": "ua",
+   "added": "2027-01-02",
+   "gc": "7e17824e-dfc9-4448-b7da-33806051a252",
+   "desc": "0:27 - FPV strike on a Russian soldier hiding between 3 old Ukrainian wrecks.",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2138631690558083114",
+    "https://t.me/Ronins_65/1551"
+   ]
+  },
+  {
+   "id": "g5459a9f2-56b8-436f-9e2b-4401fa932939",
+   "url": "https://x.com/klinger66/status/2139139510684516806",
+   "date": "2026-12-31",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.473881,
+   "lon": 35.823006,
+   "coords_text": "47.473881, 35.823006",
+   "plus": "8GVQFRFF+H6",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/Ronins_65/1551",
+    "https://x.com/PuenteUribarri/status/2138631690558083114",
+    "https://geoconfirmed.org/ukraine/5459a9f2-56b8-436f-9e2b-4401fa932939"
+   ],
+   "side": "ua",
+   "added": "2027-01-02",
+   "gc": "5459a9f2-56b8-436f-9e2b-4401fa932939",
+   "desc": "0:27 - Destroyed Varta MRAP visible. (blue, wreck from 2023)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2138631690558083114",
+    "https://t.me/Ronins_65/1551"
+   ]
+  },
+  {
+   "id": "g41bde7e0-0640-4447-8f48-23bae6a74f67",
+   "url": "https://x.com/klinger66/status/2139139510684516806",
+   "date": "2026-12-31",
+   "time": "",
+   "unit": "",
+   "unit_tr": "",
+   "place": "Robotyne",
+   "oblast": "Zaporizhia",
+   "lat": 47.473843,
+   "lon": 35.823022,
+   "coords_text": "47.473843, 35.823022",
+   "plus": "8GVQFRFF+G6",
+   "geolocator": "klinger66",
+   "links": [
+    "https://t.me/Ronins_65/1551",
+    "https://x.com/PuenteUribarri/status/2138631690558083114",
+    "https://geoconfirmed.org/ukraine/41bde7e0-0640-4447-8f48-23bae6a74f67"
+   ],
+   "side": "ua",
+   "added": "2027-01-02",
+   "gc": "41bde7e0-0640-4447-8f48-23bae6a74f67",
+   "desc": "0:27 - Destroyed M113 visible. (red, wreck from 2023)",
+   "src": [
+    "https://x.com/PuenteUribarri/status/2138631690558083114",
+    "https://t.me/Ronins_65/1551"
+   ]
+  },
   {
    "id": "g3e6a2a7d-31b1-4273-90d4-bc59fbd07373",
    "url": "https://x.com/neonhandrail/status/2138816348411269246",
@@ -14385,397 +14547,6 @@
    "desc": "Ukraine 414th Unmanned Strike Aviation Brigade “Birds of Magyar” FPV hit a Russian soldier in Uspenivka, Donetska Region, Ukraine.",
    "src": [
     "https://x.com/meowqai/status/2117726174931742841"
-   ]
-  },
-  {
-   "id": "gf9199bfe-5062-48c8-8af7-83666c064c4f",
-   "url": "https://x.com/neonhandrail/status/2117252450428326179",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "Special Operations Center \"East\", 3rd Special Operations Detachment",
-   "unit_tr": "",
-   "place": "Osypenko",
-   "oblast": "Zaporizhia",
-   "lat": 46.939393,
-   "lon": 36.825922,
-   "coords_text": "46.939393, 36.825922",
-   "plus": "8GRRWRQG+Q9",
-   "geolocator": "neonhandrail",
-   "links": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314",
-    "https://geoconfirmed.org/ukraine/f9199bfe-5062-48c8-8af7-83666c064c4f"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "f9199bfe-5062-48c8-8af7-83666c064c4f",
-   "desc": "0:12-0:13 - Ukrainian 3rd SOF hornet drone attacks truck",
-   "src": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314"
-   ]
-  },
-  {
-   "id": "gf3e98dd0-4d28-4850-b002-2e6efcd538d3",
-   "url": "https://x.com/Kharkovsky73765/status/2117276846094008401",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "34th Marine Brigade",
-   "unit_tr": "",
-   "place": "Kardashynka",
-   "oblast": "Kherson",
-   "lat": 46.58009968334311,
-   "lon": 32.60281433727066,
-   "coords_text": "46.58009968334311, 32.60281433727066",
-   "plus": "8GRJHJJ3+24",
-   "geolocator": "Kharkovsky73765",
-   "links": [
-    "https://t.me/forpost_34/427",
-    "https://geoconfirmed.org/ukraine/f3e98dd0-4d28-4850-b002-2e6efcd538d3"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "f3e98dd0-4d28-4850-b002-2e6efcd538d3",
-   "desc": "0:47&1:14 - Ukrainian drone strikes (rough location)",
-   "src": [
-    "https://x.com/Kharkovsky73765/status/2117276846094008401",
-    "https://t.me/forpost_34/427"
-   ]
-  },
-  {
-   "id": "gf25ee340-c8cf-44dc-ba17-a9056cbb78fe",
-   "url": "https://x.com/neonhandrail/status/2117290859461042564",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "Special Operations Center \"East\", 3rd Special Operations Detachment",
-   "unit_tr": "",
-   "place": "Osypenko",
-   "oblast": "Zaporizhia",
-   "lat": 46.920288,
-   "lon": 36.786498,
-   "coords_text": "46.920288, 36.786498",
-   "plus": "8GRRWQCP+4H",
-   "geolocator": "neonhandrail",
-   "links": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314",
-    "https://geoconfirmed.org/ukraine/f25ee340-c8cf-44dc-ba17-a9056cbb78fe"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "f25ee340-c8cf-44dc-ba17-a9056cbb78fe",
-   "desc": "0:24-0:26 - Ukrainian 3rd SOF hornet drone attacks truck",
-   "src": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314"
-   ]
-  },
-  {
-   "id": "geb22a05f-7328-4411-b24b-ce88eb979037",
-   "url": "https://x.com/neonhandrail/status/2117249790472073295",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "Special Operations Center \"East\", 3rd Special Operations Detachment",
-   "unit_tr": "",
-   "place": "Osypenko",
-   "oblast": "Zaporizhia",
-   "lat": 46.920028,
-   "lon": 36.786493,
-   "coords_text": "46.920028, 36.786493",
-   "plus": "8GRRWQCP+2H",
-   "geolocator": "neonhandrail",
-   "links": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314",
-    "https://geoconfirmed.org/ukraine/eb22a05f-7328-4411-b24b-ce88eb979037"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "eb22a05f-7328-4411-b24b-ce88eb979037",
-   "desc": "0:44-0:46 - Ukrainian 3rd SOF hornet drone attacks truck",
-   "src": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314"
-   ]
-  },
-  {
-   "id": "gcc937224-2f50-4f2d-8c2a-5037d33c4a17",
-   "url": "https://x.com/Kukulkan415/status/2117321372880060837",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "",
-   "unit_tr": "",
-   "place": "Novaya Tavolzhanka (Russia)",
-   "oblast": "Belgorod",
-   "lat": 50.33654,
-   "lon": 36.8286,
-   "coords_text": "50.33654, 36.8286",
-   "plus": "9G2R8RPH+JC",
-   "geolocator": "Kukulkan415",
-   "links": [
-    "https://t.me/kharkivnapriamok/5074",
-    "https://x.com/PuenteUribarri/status/2117180524775059667",
-    "https://geoconfirmed.org/ukraine/cc937224-2f50-4f2d-8c2a-5037d33c4a17"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "cc937224-2f50-4f2d-8c2a-5037d33c4a17",
-   "desc": "Ukrainian drone attacking a Russian on a quad in the Novaya Tavolzhanka area, Belgorod",
-   "src": [
-    "https://x.com/PuenteUribarri/status/2117180524775059667",
-    "https://t.me/kharkivnapriamok/5074"
-   ]
-  },
-  {
-   "id": "g9e18feab-0f69-41fb-9d3b-0e2a0025389f",
-   "url": "https://x.com/99Dominik_/status/2117233765689049462",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "UAV Company \"Svarog Team\"",
-   "unit_tr": "",
-   "place": "Byakhovo (Russia)",
-   "oblast": "Kursk",
-   "lat": 51.261161,
-   "lon": 34.888736,
-   "coords_text": "51.261161, 34.888736",
-   "plus": "9G3P7V6Q+FF",
-   "geolocator": "99Dominik_",
-   "links": [
-    "https://t.me/svarog_team_35/639",
-    "https://x.com/99Dominik_/status/2117233973416067125",
-    "https://geoconfirmed.org/ukraine/9e18feab-0f69-41fb-9d3b-0e2a0025389f"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "9e18feab-0f69-41fb-9d3b-0e2a0025389f",
-   "desc": "Fire, presumably a Russian Grad-1 destroyed by Ukrainian FPV drones.",
-   "src": [
-    "https://x.com/99Dominik_/status/2117233973416067125",
-    "https://t.me/svarog_team_35/639"
-   ]
-  },
-  {
-   "id": "g97aec2d7-4a2a-4912-8f85-bbfeedd4a0ea",
-   "url": "https://x.com/neonhandrail/status/2117382617662447712",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "Special Operations Center \"East\", 3rd Special Operations Detachment",
-   "unit_tr": "",
-   "place": "Ostrykivka",
-   "oblast": "Zaporizhia",
-   "lat": 47.219433,
-   "lon": 35.871193,
-   "coords_text": "47.219433, 35.871193",
-   "plus": "8GVQ6V9C+QF",
-   "geolocator": "neonhandrail",
-   "links": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314",
-    "https://geoconfirmed.org/ukraine/97aec2d7-4a2a-4912-8f85-bbfeedd4a0ea"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "97aec2d7-4a2a-4912-8f85-bbfeedd4a0ea",
-   "desc": "0:11-0:12 - Ukrainian 3rd SOF hornet drone attacks locomotive",
-   "src": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314"
-   ]
-  },
-  {
-   "id": "g7bdb5d44-bd15-4ce7-b78d-6ff40945b151",
-   "url": "https://x.com/meowqai/status/2123377036379267109",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "Unmanned Systems Battalion \"Hunter\" / \"Хантер\"",
-   "unit_tr": "",
-   "place": "Donetsk",
-   "oblast": "Donetsk",
-   "lat": 47.93926,
-   "lon": 37.86248,
-   "coords_text": "47.93926, 37.86248",
-   "plus": "8GVVWVQ6+PX",
-   "geolocator": "meowqai",
-   "links": [
-    "https://t.me/ChervonaKalynaBrigade/4495",
-    "https://x.com/meowqai/status/2123385790839611565",
-    "https://geoconfirmed.org/ukraine/7bdb5d44-bd15-4ce7-b78d-6ff40945b151"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "7bdb5d44-bd15-4ce7-b78d-6ff40945b151",
-   "desc": "0:08-0:09 - Russian military truck attacked by FPV",
-   "src": [
-    "https://x.com/meowqai/status/2123385790839611565",
-    "https://t.me/ChervonaKalynaBrigade/4495"
-   ]
-  },
-  {
-   "id": "g7218206e-5f90-42e9-a46f-7b2363f5132d",
-   "url": "https://x.com/neonhandrail/status/2117296137581551733",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "Special Operations Center \"East\", 3rd Special Operations Detachment",
-   "unit_tr": "",
-   "place": "Chervone Pole",
-   "oblast": "Zaporizhia",
-   "lat": 47.01682,
-   "lon": 37.00897,
-   "coords_text": "47.01682, 37.00897",
-   "plus": "8GVV2285+PH",
-   "geolocator": "neonhandrail",
-   "links": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314",
-    "https://geoconfirmed.org/ukraine/7218206e-5f90-42e9-a46f-7b2363f5132d"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "7218206e-5f90-42e9-a46f-7b2363f5132d",
-   "desc": "0:33-0:34 - Ukrainian 3rd SOF hornet drone attacks truck",
-   "src": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314"
-   ]
-  },
-  {
-   "id": "g59679e11-5ed6-4279-b6c6-3410c5399ec1",
-   "url": "https://x.com/neonhandrail/status/2117384701493305424",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "Special Operations Center \"East\", 3rd Special Operations Detachment",
-   "unit_tr": "",
-   "place": "Osypenko",
-   "oblast": "Zaporizhia",
-   "lat": 46.938309,
-   "lon": 36.796758,
-   "coords_text": "46.938309, 36.796758",
-   "plus": "8GRRWQQW+8P",
-   "geolocator": "neonhandrail",
-   "links": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314",
-    "https://geoconfirmed.org/ukraine/59679e11-5ed6-4279-b6c6-3410c5399ec1"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "59679e11-5ed6-4279-b6c6-3410c5399ec1",
-   "desc": "0:39-0:40 - Ukrainian 3rd SOF hornet drone attacks truck",
-   "src": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314"
-   ]
-  },
-  {
-   "id": "g564806fe-82fa-47a6-835e-141312a4bbc0",
-   "url": "https://x.com/neonhandrail/status/2117288142604739058",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "Special Operations Center \"East\", 3rd Special Operations Detachment",
-   "unit_tr": "",
-   "place": "Bohdanivka",
-   "oblast": "Zaporizhia",
-   "lat": 46.72016,
-   "lon": 35.887946,
-   "coords_text": "46.72016, 35.887946",
-   "plus": "8GRQPVCQ+35",
-   "geolocator": "neonhandrail",
-   "links": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314",
-    "https://geoconfirmed.org/ukraine/564806fe-82fa-47a6-835e-141312a4bbc0"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "564806fe-82fa-47a6-835e-141312a4bbc0",
-   "desc": "0:22 - Ukrainian 3rd SOF hornet drone attacks truck",
-   "src": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314"
-   ]
-  },
-  {
-   "id": "g2bc10ca8-9f17-4a2b-9c16-d4949d85a429",
-   "url": "https://x.com/neonhandrail/status/2117298632324239444",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "Special Operations Center \"East\", 3rd Special Operations Detachment",
-   "unit_tr": "",
-   "place": "Azovske",
-   "oblast": "Zaporizhia",
-   "lat": 46.818332,
-   "lon": 36.67514,
-   "coords_text": "46.818332, 36.67514",
-   "plus": "8GRRRM9G+83",
-   "geolocator": "neonhandrail",
-   "links": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314",
-    "https://geoconfirmed.org/ukraine/2bc10ca8-9f17-4a2b-9c16-d4949d85a429"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "2bc10ca8-9f17-4a2b-9c16-d4949d85a429",
-   "desc": "0:30-0:31 - Ukrainian 3rd SOF hornet drone attacks truck",
-   "src": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314"
-   ]
-  },
-  {
-   "id": "g25da4ba2-09db-457b-9e70-8cfb0ee2da5d",
-   "url": "https://x.com/neonhandrail/status/2117271543055364162",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "Special Operations Center \"East\", 3rd Special Operations Detachment",
-   "unit_tr": "",
-   "place": "Vyshneve",
-   "oblast": "Zaporizhia",
-   "lat": 46.725709,
-   "lon": 35.731221,
-   "coords_text": "46.725709, 35.731221",
-   "plus": "8GRQPPGJ+7F",
-   "geolocator": "neonhandrail",
-   "links": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314",
-    "https://geoconfirmed.org/ukraine/25da4ba2-09db-457b-9e70-8cfb0ee2da5d"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "25da4ba2-09db-457b-9e70-8cfb0ee2da5d",
-   "desc": "0:01-0:03 - Ukrainian 3rd SOF hornet drone attacks truck",
-   "src": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314"
-   ]
-  },
-  {
-   "id": "g14db3cd1-1421-4c39-a22c-28db80e35071",
-   "url": "https://x.com/neonhandrail/status/2117257408166895926",
-   "date": "2026-11-02",
-   "time": "",
-   "unit": "Special Operations Center \"East\", 3rd Special Operations Detachment",
-   "unit_tr": "",
-   "place": "Azovske",
-   "oblast": "Zaporizhia",
-   "lat": 46.832404,
-   "lon": 36.701998,
-   "coords_text": "46.832404, 36.701998",
-   "plus": "8GRRRPJ2+XQ",
-   "geolocator": "neonhandrail",
-   "links": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314",
-    "https://geoconfirmed.org/ukraine/14db3cd1-1421-4c39-a22c-28db80e35071"
-   ],
-   "side": "ua",
-   "added": "2026-12-18",
-   "gc": "14db3cd1-1421-4c39-a22c-28db80e35071",
-   "desc": "0:06-0:08 - Ukrainian 3rd SOF hornet drone attacks truck",
-   "src": [
-    "https://x.com/Maks_NAFO_FELLA/status/2117245343838396730",
-    "https://x.com/NOELreports/status/2117244474334085314"
    ]
   }
  ]
